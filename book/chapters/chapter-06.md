@@ -380,26 +380,26 @@ Answer from memory before checking back through the chapter.
 
 ### Part 2: Application (Aligns with Objective 6.3)
 
-1. Build a summary block beside the data. In J2 through J7, type these labels: Devices in stock, Total inventory value, Average price, Cheapest device, Most expensive device, Battery readings counted.
-2. In K2 through K7, write the formulas: `=COUNTA(A2:A55)`, `=SUM(H2:H55)`, `=AVERAGE(H2:H55)`, `=MIN(H2:H55)`, `=MAX(H2:H55)`, `=COUNT(G2:G55)`. Format the three money results as currency. Record all six results for Questions & Analysis.
-3. Two of your six results describe the same two devices. Sort the table by price, largest first (the price column's header arrow), and identify by name the device behind your `MAX` and the device behind your `MIN`. Then re-sort by Device ID, A to Z, to restore the original order.
-4. Add one more summary row: label J8 as Average battery health and write `=AVERAGE(G2:G55)` in K8. Compare the count it used (your K7 result) against the count in K2, and note the gap for Questions & Analysis.
-5. Prove the grid is alive: note the total in K3, then change one price (pick any device, raise it by $10), watch K3 move, and undo the change (++ctrl+z++ or ++cmd+z++). The whiteboard never did that.
+6. Build a summary block beside the data. In J2 through J7, type these labels: Devices in stock, Total inventory value, Average price, Cheapest device, Most expensive device, Battery readings counted.
+7. In K2 through K7, write the formulas: `=COUNTA(A2:A55)`, `=SUM(H2:H55)`, `=AVERAGE(H2:H55)`, `=MIN(H2:H55)`, `=MAX(H2:H55)`, `=COUNT(G2:G55)`. Format the three money results as currency. Record all six results for Questions & Analysis.
+8. Two of your six results describe the same two devices. Sort the table by price, largest first (the price column's header arrow), and identify by name the device behind your `MAX` and the device behind your `MIN`. Then re-sort by Device ID, A to Z, to restore the original order.
+9. Add one more summary row: label J8 as Average battery health and write `=AVERAGE(G2:G55)` in K8. Compare the count it used (your K7 result) against the count in K2, and note the gap for Questions & Analysis.
+10. Prove the grid is alive: note the total in K3, then change one price (pick any device, raise it by $10), watch K3 move, and undo the change (++ctrl+z++ or ++cmd+z++). The whiteboard never did that.
 
 ### Part 3: Extension (Aligns with Objectives 6.1 and 6.2)
 
-1. Answer Maya's question with filters. Desert Bloom needs a counter tablet customers will tap all day: category Tablet, price under $400, battery health 85 or better. Use the header arrows (filter Category to Tablet, then Number Filters for price and battery) and record the Device IDs that survive.
-2. Recommend one. In cell J11, type a two-sentence recommendation to Maya. Name the winning device by name and ID, and give the reasoning in customer terms (touch input for the counter, battery health for the full shift). Wrap the text (Home > Wrap Text) and widen the cell so it reads cleanly.
-3. Clear all filters (each header arrow > Clear Filter) and confirm all 54 rows return.
-4. Practice what Section 6.3 preached, on this exact file: save the workbook, then place a second copy in a genuinely different location (your OneDrive folder, a USB drive, or both). In cell J13, state where your copies now live and which one is the offsite copy.
-5. Add the answers sheet. Click the + button beside the `DeviceInventory` tab and name the new worksheet `Questions & Analysis` (semantic names, always). Answer the two questions below in cells A1 and A3 of that sheet, with Wrap Text on.
+11. Answer Maya's question with filters. Desert Bloom needs a counter tablet customers will tap all day: category Tablet, price under $400, battery health 85 or better. Use the header arrows (filter Category to Tablet, then Number Filters for price and battery) and record the Device IDs that survive.
+12. Recommend one. In cell J11, type a two-sentence recommendation to Maya. Name the winning device by name and ID, and give the reasoning in customer terms (touch input for the counter, battery health for the full shift). Wrap the text (Home > Wrap Text) and widen the cell so it reads cleanly.
+13. Clear all filters (each header arrow > Clear Filter) and confirm all 54 rows return.
+14. Practice what Section 6.3 preached, on this exact file: save the workbook, then place a second copy in a genuinely different location (your OneDrive folder, a USB drive, or both). In cell J13, state where your copies now live and which one is the offsite copy.
+15. Add the answers sheet. Click the + button beside the `DeviceInventory` tab and name the new worksheet `Questions & Analysis` (semantic names, always). Answer the two questions below in cells A1 and A3 of that sheet, with Wrap Text on.
 
 ### Questions & Analysis 🤔
 
 Answer both questions on your `Questions & Analysis` worksheet. These answers carry significant rubric weight.
 
 1. Your battery average (K8) used fewer cells than your device count (K2), and the gap matches the desktop rows. Explain what `AVERAGE` did with the blank cells, why that behavior gives the honest answer for this column, and describe one dataset where the same silent skipping would hide a real problem. Cite your own K2, K7, and K8 values as evidence.
-2. Amir asks why the workbook beats the whiteboard "when the whiteboard never crashed." Answer with evidence from your own file: cite the recalculating total from Part 2 step 5 and the filter question from Part 3 step 1. Then give the workbook its 3-2-1 plan, naming which of your copies from Part 3 step 4 is the sync, which is the backup, and the one failure sync alone would not survive.
+2. Amir asks why the workbook beats the whiteboard "when the whiteboard never crashed." Answer with evidence from your own file: cite the recalculating total from Part 2 step 10 and the filter question from Part 3 step 11. Then give the workbook its 3-2-1 plan, naming which of your copies from Part 3 step 14 is the sync, which is the backup, and the one failure sync alone would not survive.
 
 **Submission:** Submit one file: your workbook `skills-lab-6a-lastname.xlsx` with the formatted `DeviceInventory` table, the summary block, your recommendation to Maya, and the `Questions & Analysis` worksheet. The file name uses your own last name.
 

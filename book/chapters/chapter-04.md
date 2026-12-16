@@ -477,20 +477,20 @@ Answer from memory before checking back through the chapter.
 
 ### Part 2: Application (Aligns with Objective 4.3)
 
-1. Fix the order. The outline presents pricing before it presents what a booking includes, which asks the audience to judge a number before they know what it buys. Drag "The Numbers" (in the slide thumbnail pane, or View > Slide Sorter) so it follows "What a Booking Includes."
-2. Fix the overloaded slide. "Why Saguaro Hall Works" carries nine bullets, which is a document pretending to be a slide. Split it into two slides with titles you write yourself, grouping the bullets by a logic you can defend. Record your two new titles and your grouping rule for Questions & Analysis.
-3. Fix the script. One bullet on "What a Booking Includes" is a full spoken sentence. Find it, move it to that slide's notes pane, and replace it on the slide with a bullet of eight words or fewer, using Section 4.4's working test.
-4. Run one Designer pass (Design tab > Designer) on any two slides, if your setup offers it. Accept a suggestion only if it serves the pitch, and reject freely: Chapter 3's rule (the tool drafts, you decide) applies to layout suggestions too.
-5. Proof the deck with the Chapter 1 inspection, adapted to slides. Check every name (Saguaro Hall, Darnell Brooks, the partner businesses), consistent capitalization in titles, and one theme throughout. Finish with a read-aloud pass of every slide.
+6. Fix the order. The outline presents pricing before it presents what a booking includes, which asks the audience to judge a number before they know what it buys. Drag "The Numbers" (in the slide thumbnail pane, or View > Slide Sorter) so it follows "What a Booking Includes."
+7. Fix the overloaded slide. "Why Saguaro Hall Works" carries nine bullets, which is a document pretending to be a slide. Split it into two slides with titles you write yourself, grouping the bullets by a logic you can defend. Record your two new titles and your grouping rule for Questions & Analysis.
+8. Fix the script. One bullet on "What a Booking Includes" is a full spoken sentence. Find it, move it to that slide's notes pane, and replace it on the slide with a bullet of eight words or fewer, using Section 4.4's working test.
+9. Run one Designer pass (Design tab > Designer) on any two slides, if your setup offers it. Accept a suggestion only if it serves the pitch, and reject freely: Chapter 3's rule (the tool drafts, you decide) applies to layout suggestions too.
+10. Proof the deck with the Chapter 1 inspection, adapted to slides. Check every name (Saguaro Hall, Darnell Brooks, the partner businesses), consistent capitalization in titles, and one theme throughout. Finish with a read-aloud pass of every slide.
 
 ### Part 3: Extension (Aligns with Objectives 4.1 and 4.2)
 
-1. Write speaker notes for three content slides of your choice: 2-3 sentences each, in Darnell's voice, saying what the slide does not. (The partners slide is a strong pick: the names on it are the story of a venue rooted in its neighborhood.)
-2. Choose one audience in the showcase room: a nonprofit director, a business owner planning a launch, or a wedding planner. Add ONE new slide aimed at that audience, placed where it lands hardest in the pitch spine, built from facts already in the outline. Give it the layout its job needs.
-3. Rehearse once with Presenter View (Slide Show tab > From Beginning, with Presenter View on). Confirm your notes appear on your screen only. This is Objective 4.1's lesson made visible: one machine is driving two displays with two different views, and the OS is juggling both.
-4. Plan the deck's travels. The showcase's house machine could be Windows or a Mac, and a partner may ask for a copy afterward. In the notes pane of the "Book Your Date" slide, state in two sentences which files Darnell should carry (the `.pptx`, the PDF, or both) and why. Use Section 4.2's app-decides logic, plus one limitation this lab already taught you about PowerPoint for the web.
-5. Export the finished deck as `skills-lab-4a-lastname.pdf` (File > Save As or File > Export, choose PDF). Do this before the next step so the PDF stays a clean leave-behind: PDF export captures slides, not notes.
-6. Add a final slide titled "Questions & Analysis" using the Section Header layout. Type your answers to the two questions below into that slide's NOTES pane, not onto the slide itself. You are practicing the split you just learned, and your instructor reads the notes pane.
+11. Write speaker notes for three content slides of your choice: 2-3 sentences each, in Darnell's voice, saying what the slide does not. (The partners slide is a strong pick: the names on it are the story of a venue rooted in its neighborhood.)
+12. Choose one audience in the showcase room: a nonprofit director, a business owner planning a launch, or a wedding planner. Add ONE new slide aimed at that audience, placed where it lands hardest in the pitch spine, built from facts already in the outline. Give it the layout its job needs.
+13. Rehearse once with Presenter View (Slide Show tab > From Beginning, with Presenter View on). Confirm your notes appear on your screen only. This is Objective 4.1's lesson made visible: one machine is driving two displays with two different views, and the OS is juggling both.
+14. Plan the deck's travels. The showcase's house machine could be Windows or a Mac, and a partner may ask for a copy afterward. In the notes pane of the "Book Your Date" slide, state in two sentences which files Darnell should carry (the `.pptx`, the PDF, or both) and why. Use Section 4.2's app-decides logic, plus one limitation this lab already taught you about PowerPoint for the web.
+15. Export the finished deck as `skills-lab-4a-lastname.pdf` (File > Save As or File > Export, choose PDF). Do this before the next step so the PDF stays a clean leave-behind: PDF export captures slides, not notes.
+16. Add a final slide titled "Questions & Analysis" using the Section Header layout. Type your answers to the two questions below into that slide's NOTES pane, not onto the slide itself. You are practicing the split you just learned, and your instructor reads the notes pane.
 
 ### Questions & Analysis 🤔
 

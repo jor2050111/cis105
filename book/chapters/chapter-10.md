@@ -238,20 +238,20 @@ Answer from memory before checking back through the chapter.
 
 ### Part 2: Application (Aligns with Objectives 10.1 and 10.2)
 
-1. Add a second table to the base by importing `saguaro-customers.csv`. Rename it `Customers`, and make Organization its primary field. This is the one place each customer's details will live.
-2. Build the relationship. In the Bookings table, change the Organization field's type to Link to another record, and point it at the Customers table. Airtable matches each booking's organization name to a customer and links them. Because the names match exactly, no duplicate customer records are created. Spot-check that the links resolved cleanly.
-3. See the relationship pay off. Open the City of Phoenix Parks and Rec record in the Customers table and confirm its six linked bookings appear together. This is the question a worksheet could not answer, now answered by the base.
-4. Retire the copies. In the Bookings table, delete the Contact Email and Contact Phone fields. Those facts now live once, in Customers, reached through the link. Confirm that `SH-1005`'s drifted phone is gone, because the number now exists in exactly one place.
-5. Answer a repeat-customer query. Group or scan the Customers table to list the organizations with more than one linked booking, and record how many there are (you are looking for 17 of the 24).
+6. Add a second table to the base by importing `saguaro-customers.csv`. Rename it `Customers`, and make Organization its primary field. This is the one place each customer's details will live.
+7. Build the relationship. In the Bookings table, change the Organization field's type to Link to another record, and point it at the Customers table. Airtable matches each booking's organization name to a customer and links them. Because the names match exactly, no duplicate customer records are created. Spot-check that the links resolved cleanly.
+8. See the relationship pay off. Open the City of Phoenix Parks and Rec record in the Customers table and confirm its six linked bookings appear together. This is the question a worksheet could not answer, now answered by the base.
+9. Retire the copies. In the Bookings table, delete the Contact Email and Contact Phone fields. Those facts now live once, in Customers, reached through the link. Confirm that `SH-1005`'s drifted phone is gone, because the number now exists in exactly one place.
+10. Answer a repeat-customer query. Group or scan the Customers table to list the organizations with more than one linked booking, and record how many there are (you are looking for 17 of the 24).
 
 ### Part 3: Extension (Aligns with Objectives 10.2 and 10.3)
 
-1. Build the views Darnell runs his week on. Create a Grid view filtered to Status is Pending (record the count), a second Grid view grouped by Space, and a Calendar view on Event Date so the month's bookings show on a calendar.
-2. Add a Kanban view with Status as the stacking field, so bookings move through Confirmed, Pending, Completed, and Cancelled columns like cards. Note how a view rearranges the same records without changing them.
-3. Flag the over-capacity bookings. Filter one space at a time and look for a Guest Count larger than that space holds (the Meeting Room seats 40, the Courtyard 150, the Main Hall 300). Two bookings break the rule. Record their Booking IDs, and note each one's Status: one was Cancelled, and one was Completed. Decide which is the real warning.
-4. Set up honest intake. Create a Form view on the Bookings table for a client to request a date. Include only the fields an outsider should fill: event date, space, event type, guest count, and hours. Leave the linked Organization field off the form, because on a form a linked field lets an outsider search your customer list, the opposite of least privilege. Add one plain text field for the client to type their organization name instead. This is least privilege built into a screen.
-5. Write the access plan. In a short document, name the Airtable access level you would give each of three people: Darnell, a weekend front-desk hire, and an event client. Justify each in one sentence against the least-privilege principle.
-6. Assemble your deliverable (see Submission) with your share link, three screenshots, and your written answers.
+11. Build the views Darnell runs his week on. Create a Grid view filtered to Status is Pending (record the count), a second Grid view grouped by Space, and a Calendar view on Event Date so the month's bookings show on a calendar.
+12. Add a Kanban view with Status as the stacking field, so bookings move through Confirmed, Pending, Completed, and Cancelled columns like cards. Note how a view rearranges the same records without changing them.
+13. Flag the over-capacity bookings. Filter one space at a time and look for a Guest Count larger than that space holds (the Meeting Room seats 40, the Courtyard 150, the Main Hall 300). Two bookings break the rule. Record their Booking IDs, and note each one's Status: one was Cancelled, and one was Completed. Decide which is the real warning.
+14. Set up honest intake. Create a Form view on the Bookings table for a client to request a date. Include only the fields an outsider should fill: event date, space, event type, guest count, and hours. Leave the linked Organization field off the form, because on a form a linked field lets an outsider search your customer list, the opposite of least privilege. Add one plain text field for the client to type their organization name instead. This is least privilege built into a screen.
+15. Write the access plan. In a short document, name the Airtable access level you would give each of three people: Darnell, a weekend front-desk hire, and an event client. Justify each in one sentence against the least-privilege principle.
+16. Assemble your deliverable (see Submission) with your share link, three screenshots, and your written answers.
 
 ### Questions & Analysis 🤔
 

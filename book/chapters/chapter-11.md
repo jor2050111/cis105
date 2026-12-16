@@ -291,19 +291,19 @@ Answer from memory before checking back through the chapter.
 
 ### Part 2: Application (Aligns with Objectives 11.2 and 11.3)
 
-1. Build a Kanban view with Status as the stacking field, so tasks sit in columns by status. Airtable orders the stacks by how the values first appear in the data, so drag them into workflow order (Not Started, In Progress, Blocked, Done). This is the board a team runs its week on.
-2. Build a filtered Grid view showing only High-priority tasks that are not Done. This is the attention list. Record how many tasks it holds.
-3. Filter for Blocked tasks (you are looking for 2), and read their Notes to see what each is waiting on.
-4. Find the overdue work. Filter for tasks whose Due Date is before the status date of July 11, 2026, and whose Status is not Done. Record the count (you are looking for 11) and how many are High priority.
-5. Add a Calendar view on Due Date, so the deadlines spread across the year. Note how many crowd into the months the project is behind on.
+6. Build a Kanban view with Status as the stacking field, so tasks sit in columns by status. Airtable orders the stacks by how the values first appear in the data, so drag them into workflow order (Not Started, In Progress, Blocked, Done). This is the board a team runs its week on.
+7. Build a filtered Grid view showing only High-priority tasks that are not Done. This is the attention list. Record how many tasks it holds.
+8. Filter for Blocked tasks (you are looking for 2), and read their Notes to see what each is waiting on.
+9. Find the overdue work. Filter for tasks whose Due Date is before the status date of July 11, 2026, and whose Status is not Done. Record the count (you are looking for 11) and how many are High priority.
+10. Add a Calendar view on Due Date, so the deadlines spread across the year. Note how many crowd into the months the project is behind on.
 
 ### Part 3: Extension (Aligns with Objective 11.3)
 
-1. Hunt the impossible task. Somewhere in the tracker, one task is marked In Progress while the task it depends on is still Not Started. Use the Depends On column to find it (compare each In Progress task to the status of the task in its Depends On field). Record the two Task IDs and explain in one line why that pairing cannot be true.
-2. Total the remaining effort. Group by Phase and sum Estimated Hours, then note which phases still hold the most unfinished work.
-3. Write the status readout. In a short document addressed to Darnell, state where the project stands (the current phase and roughly how much is done). Then name the top three risks you found in the data: the overdue High-priority work, the at-risk task, and the blocked tasks. Give a clear go or no-go recommendation for cutting over now.
-4. Recommend a conversion strategy. In the same document, name which of the four strategies (direct, parallel, phased, pilot) Saguaro Hall should use, and defend it in two sentences against the venue's low tolerance for lost bookings.
-5. Assemble your deliverable (see Submission) with your share link, three screenshots, your status readout, and your two Questions and Analysis answers.
+11. Hunt the impossible task. Somewhere in the tracker, one task is marked In Progress while the task it depends on is still Not Started. Use the Depends On column to find it (compare each In Progress task to the status of the task in its Depends On field). Record the two Task IDs and explain in one line why that pairing cannot be true.
+12. Total the remaining effort. Group by Phase and sum Estimated Hours, then note which phases still hold the most unfinished work.
+13. Write the status readout. In a short document addressed to Darnell, state where the project stands (the current phase and roughly how much is done). Then name the top three risks you found in the data: the overdue High-priority work, the at-risk task, and the blocked tasks. Give a clear go or no-go recommendation for cutting over now.
+14. Recommend a conversion strategy. In the same document, name which of the four strategies (direct, parallel, phased, pilot) Saguaro Hall should use, and defend it in two sentences against the venue's low tolerance for lost bookings.
+15. Assemble your deliverable (see Submission) with your share link, three screenshots, your status readout, and your two Questions and Analysis answers.
 
 ### Questions & Analysis 🤔
 

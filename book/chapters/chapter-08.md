@@ -299,19 +299,19 @@ Answer from memory before checking back through the chapter.
 
 ### Part 2: Application (Aligns with Objectives 8.2 and 8.3)
 
-1. Build the comparison table. In I1, J1, and K1 type the headers `Category`, `My Score`, `Class Average`. In I2 through I6 type the five category names in checklist order: Accounts, Devices, Network, Backups, Privacy.
-2. Fill My Score with SUMs of your five-row category blocks: J2 is `=SUM(G2:G6)` for Accounts, J3 is `=SUM(G7:G11)` for Devices, and so on down to J6 for Privacy (rows 22-26).
-3. Fill Class Average with your first cross-sheet formulas. A reference can point at another worksheet by naming it before an exclamation point: K2 is `=AVERAGE(ClassResults!B2:B55)`. Build the matching formula for each category column (C through F), and read the five results. They should land near 6.4, 7.0, 5.7, 3.5, and 4.4.
-4. Count your zeros: in I8 type `My zero items`, and in J8 use COUNTIF (Chapter 7's counting-with-a-test) across G2:G26 to count the 0 scores. Those items are your to-do list, and Questions & Analysis will ask about them by ID.
-5. Format the table's numbers to one decimal place (Home tab, number group) so your scores and the class averages read cleanly side by side.
+5. Build the comparison table. In I1, J1, and K1 type the headers `Category`, `My Score`, `Class Average`. In I2 through I6 type the five category names in checklist order: Accounts, Devices, Network, Backups, Privacy.
+6. Fill My Score with SUMs of your five-row category blocks: J2 is `=SUM(G2:G6)` for Accounts, J3 is `=SUM(G7:G11)` for Devices, and so on down to J6 for Privacy (rows 22-26).
+7. Fill Class Average with your first cross-sheet formulas. A reference can point at another worksheet by naming it before an exclamation point: K2 is `=AVERAGE(ClassResults!B2:B55)`. Build the matching formula for each category column (C through F), and read the five results. They should land near 6.4, 7.0, 5.7, 3.5, and 4.4.
+8. Count your zeros: in I8 type `My zero items`, and in J8 use COUNTIF (Chapter 7's counting-with-a-test) across G2:G26 to count the 0 scores. Those items are your to-do list, and Questions & Analysis will ask about them by ID.
+9. Format the table's numbers to one decimal place (Home tab, number group) so your scores and the class averages read cleanly side by side.
 
 ### Part 3: Extension (Aligns with Objectives 8.3 and 8.1)
 
-1. Build the honest chart. Select the comparison table (I1 through K6) and Insert > Recommended Charts > clustered column. Title it with a finding, not a label: name the category where you trail the class most (or lead it, if you do). Confirm the value axis starts at 0, and add data labels.
-2. Build the confession chart. Copy the chart (Ctrl+C, Ctrl+V on Windows, Cmd+C, Cmd+V on a Mac), and on the copy set the vertical axis Minimum to 3 (double-click the axis, Axis Options). Retitle the copy `Distorted: axis starts at 3. Do not trust`. Note that any bar whose value sits under 3 vanishes from the copy entirely, which is part of the lie. You have now built the truncated-axis trick on your own data and labeled it as one.
-3. Read what the distortion did to YOUR story: which of your gaps grew, which shrank, and whether the doctored version flatters you or indicts you. Keep the answer for Questions & Analysis.
-4. Write the priority plan. In I11, write a two-sentence recommendation to yourself naming the two fixes you will make first, each citing a specific item ID from the checklist (for example, SA-03 before SA-13). Wrap the text and widen the cell so it reads cleanly.
-5. Add a new worksheet named `Questions & Analysis` (the + beside the sheet tabs). Answer the two questions below in cells A1 and A3 with Wrap Text on.
+10. Build the honest chart. Select the comparison table (I1 through K6) and Insert > Recommended Charts > clustered column. Title it with a finding, not a label: name the category where you trail the class most (or lead it, if you do). Confirm the value axis starts at 0, and add data labels.
+11. Build the confession chart. Copy the chart (Ctrl+C, Ctrl+V on Windows, Cmd+C, Cmd+V on a Mac), and on the copy set the vertical axis Minimum to 3 (double-click the axis, Axis Options). Retitle the copy `Distorted: axis starts at 3. Do not trust`. Note that any bar whose value sits under 3 vanishes from the copy entirely, which is part of the lie. You have now built the truncated-axis trick on your own data and labeled it as one.
+12. Read what the distortion did to YOUR story: which of your gaps grew, which shrank, and whether the doctored version flatters you or indicts you. Keep the answer for Questions & Analysis.
+13. Write the priority plan. In I11, write a two-sentence recommendation to yourself naming the two fixes you will make first, each citing a specific item ID from the checklist (for example, SA-03 before SA-13). Wrap the text and widen the cell so it reads cleanly.
+14. Add a new worksheet named `Questions & Analysis` (the + beside the sheet tabs). Answer the two questions below in cells A1 and A3 with Wrap Text on.
 
 ### Questions & Analysis 🤔
 

@@ -318,17 +318,17 @@ Answer from memory before checking back through the chapter.
 
 ### Part 2: Application (Aligns with Objective 3.3)
 
-1. Put your cursor at the start of the first section heading and insert a page break (Insert > Page Break), so the report body starts on its own page below the title block.
-2. On the title page, below the subtitle, insert a table of contents: References > Table of Contents, any automatic style. Watch it assemble itself from your headings, page numbers included.
-3. Add page numbers in the footer (Insert > Page Number) and run Editor once, the Chapter 1 habit.
-4. Now collect the payoff. Modify the Heading 1 style once (right-click Heading 1 in the Styles gallery > Modify, change the color to a professional dark blue): every section heading updates together. Direct formatting would have made you do that five times, and miss one.
+6. Put your cursor at the start of the first section heading and insert a page break (Insert > Page Break), so the report body starts on its own page below the title block.
+7. On the title page, below the subtitle, insert a table of contents: References > Table of Contents, any automatic style. Watch it assemble itself from your headings, page numbers included.
+8. Add page numbers in the footer (Insert > Page Number) and run Editor once, the Chapter 1 habit.
+9. Now collect the payoff. Modify the Heading 1 style once (right-click Heading 1 in the Styles gallery > Modify, change the color to a professional dark blue): every section heading updates together. Direct formatting would have made you do that five times, and miss one.
 
 ### Part 3: Extension (Aligns with Objectives 3.1 and 3.2)
 
-1. Elena wants Recommendations for Spring where the business office will see it early. Move that entire section (heading and body) to sit right after Overview. Select it in one sweep, cut, and paste, or drag its heading in the Navigation Pane, which moves the whole section in one motion.
-2. The table of contents is now wrong, and this is the moment the lab exists for. Click the table and choose Update Table > Update entire table. One click, correct again. Write one sentence, as a comment attached to the table of contents (Review > New Comment), telling Elena how to update it next semester.
-3. Add a second comment on the Recommendations for Spring heading. In two or three sentences, advise Elena whether an AI copilot should draft next semester's first version of this report, and what she must verify if it does. Ground your advice in Section 3.4's pattern.
-4. Run one full pass of Chapter 1's pre-send inspection (names, dates, one font family, Editor, read-aloud), then export `skills-lab-3a-lastname.pdf`. Export before adding the Questions & Analysis page, so the PDF stays a clean deliverable.
+10. Elena wants Recommendations for Spring where the business office will see it early. Move that entire section (heading and body) to sit right after Overview. Select it in one sweep, cut, and paste, or drag its heading in the Navigation Pane, which moves the whole section in one motion.
+11. The table of contents is now wrong, and this is the moment the lab exists for. Click the table and choose Update Table > Update entire table. One click, correct again. Write one sentence, as a comment attached to the table of contents (Review > New Comment), telling Elena how to update it next semester.
+12. Add a second comment on the Recommendations for Spring heading. In two or three sentences, advise Elena whether an AI copilot should draft next semester's first version of this report, and what she must verify if it does. Ground your advice in Section 3.4's pattern.
+13. Run one full pass of Chapter 1's pre-send inspection (names, dates, one font family, Editor, read-aloud), then export `skills-lab-3a-lastname.pdf`. Export before adding the Questions & Analysis page, so the PDF stays a clean deliverable.
 
 ### Questions & Analysis 🤔
 

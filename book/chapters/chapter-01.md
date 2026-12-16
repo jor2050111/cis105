@@ -455,18 +455,18 @@ Answer from memory before checking back through the chapter.
 
 ### Part 2: Application (Aligns with Objective 1.3)
 
-1. The shop's registered name is "Desert Bloom Coffee," but the draft slips into an older name in places. Use Find and Replace to change every "Desert Bloom Cafe" to "Desert Bloom Coffee." Use Replace All, and record how many replacements Word reports (you will need the number for your Questions & Analysis answers).
-2. Run Editor from the Review tab and fix every spelling error it finds. The draft ships with three.
-3. Now read the letter aloud once, slowly. One word in the draft is spelled correctly but wrong for its sentence. Find it and fix it, and note whether Editor had flagged it for you.
-4. Make two deliberate emphasis choices: bold the app name and the launch date (and nothing else). Then set line spacing so the letter breathes: 1.15 spacing with space after paragraphs reads well on screen and paper.
+6. The shop's registered name is "Desert Bloom Coffee," but the draft slips into an older name in places. Use Find and Replace to change every "Desert Bloom Cafe" to "Desert Bloom Coffee." Use Replace All, and record how many replacements Word reports (you will need the number for your Questions & Analysis answers).
+7. Run Editor from the Review tab and fix every spelling error it finds. The draft ships with three.
+8. Now read the letter aloud once, slowly. One word in the draft is spelled correctly but wrong for its sentence. Find it and fix it, and note whether Editor had flagged it for you.
+9. Make two deliberate emphasis choices: bold the app name and the launch date (and nothing else). Then set line spacing so the letter breathes: 1.15 spacing with space after paragraphs reads well on screen and paper.
 
 ### Part 3: Extension (Aligns with Objectives 1.1 and 1.2)
 
-1. Open `app-fact-sheet.docx` and read all twelve facts. The fact sheet was written for staff, not customers.
-2. The draft contains a placeholder paragraph marked `[HOW IT WORKS...]`. Replace it with a short section of your own: 3-4 sentences in plain customer language explaining how Bloom Ahead works, built from at least three facts you select from the sheet. Translate, do not copy: "iOS 16 or later" is a staff fact, "works on most phones" is customer language.
-3. Your new section must mention, in everyday words, at least three of the six system parts from Section 1.1 (for example: the phone, the app, the Internet connection, the baristas). No need to name them technically. The reader should simply see the system working.
-4. Proofread your added section with the full Part 2 toolkit: Editor, then one read-aloud pass.
-5. Export the finished letter as a PDF named `skills-lab-1a-lastname.pdf` using File > Save As or File > Export. This PDF is the deliverable Maya would put in the mail.
+10. Open `app-fact-sheet.docx` and read all twelve facts. The fact sheet was written for staff, not customers.
+11. The draft contains a placeholder paragraph marked `[HOW IT WORKS...]`. Replace it with a short section of your own: 3-4 sentences in plain customer language explaining how Bloom Ahead works, built from at least three facts you select from the sheet. Translate, do not copy: "iOS 16 or later" is a staff fact, "works on most phones" is customer language.
+12. Your new section must mention, in everyday words, at least three of the six system parts from Section 1.1 (for example: the phone, the app, the Internet connection, the baristas). No need to name them technically. The reader should simply see the system working.
+13. Proofread your added section with the full Part 2 toolkit: Editor, then one read-aloud pass.
+14. Export the finished letter as a PDF named `skills-lab-1a-lastname.pdf` using File > Save As or File > Export. This PDF is the deliverable Maya would put in the mail.
 
 ### Questions & Analysis 🤔
 

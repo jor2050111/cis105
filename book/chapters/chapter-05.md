@@ -428,18 +428,18 @@ Answer from memory before checking back through the chapter.
 
 ### Part 2: Application (Aligns with Objectives 5.2 and 5.3)
 
-1. Fix the wrong name. Your Part 1 audit should have flagged one spec bullet wearing the wrong name (check every memory and storage line against `spec-sheets.docx` and Section 5.3's desk-versus-cabinet distinction). Correct the label on the slide, and record the device, the wrong wording, and your fix for Questions & Analysis.
-2. Cut what no customer needs. One bullet among the device slides is true, technical, and useless to a walk-in shopper. Delete it from the slide and paste it into that slide's notes pane instead, so the fine print survives where a professional can find it.
-3. Transform each of the three device slides into a "show" slide. Each gets ONE big number with a plain-language label, chosen for the device's likeliest buyer from the customer profiles. Keep at most three short supporting lines, and add one icon from Insert > Icons beside the big number. Every remaining value must appear under its correct name.
-4. Rebuild the "Side by Side" slide, which arrived as a wall of numbers. Choose one of two visuals. Either build a small comparison table with a header row: price, memory, storage, and one more row you select. Or insert a bar chart of the three prices via Insert > Chart, with bars starting at zero. Delete whatever the visual now makes redundant.
-5. Add alt text to every icon, image, and chart in the deck (right-click > Edit Alt Text): what it shows and the value it carries, written for a listener who cannot see the slide.
+5. Fix the wrong name. Your Part 1 audit should have flagged one spec bullet wearing the wrong name (check every memory and storage line against `spec-sheets.docx` and Section 5.3's desk-versus-cabinet distinction). Correct the label on the slide, and record the device, the wrong wording, and your fix for Questions & Analysis.
+6. Cut what no customer needs. One bullet among the device slides is true, technical, and useless to a walk-in shopper. Delete it from the slide and paste it into that slide's notes pane instead, so the fine print survives where a professional can find it.
+7. Transform each of the three device slides into a "show" slide. Each gets ONE big number with a plain-language label, chosen for the device's likeliest buyer from the customer profiles. Keep at most three short supporting lines, and add one icon from Insert > Icons beside the big number. Every remaining value must appear under its correct name.
+8. Rebuild the "Side by Side" slide, which arrived as a wall of numbers. Choose one of two visuals. Either build a small comparison table with a header row: price, memory, storage, and one more row you select. Or insert a bar chart of the three prices via Insert > Chart, with bars starting at zero. Delete whatever the visual now makes redundant.
+9. Add alt text to every icon, image, and chart in the deck (right-click > Edit Alt Text): what it shows and the value it carries, written for a listener who cannot see the slide.
 
 ### Part 3: Extension (Aligns with Objectives 5.1 and 5.2)
 
-1. Finish the "Which One Fits You" slide: match each of the three customer profiles to one device. Then write speaker notes in Amir's voice for that slide, justifying each match with exactly two specs per customer. Use Section 5.2's shape-of-work rule instead of "it is more powerful."
-2. One profile mentions wanting to "add more memory next year." In the notes of the device you matched to that customer, add two sentences a professional would say across the counter. State whether that plan works on this device's packaging, and what to buy instead if it does not (Sections 5.1 and 5.3).
-3. Rehearse once with Presenter View, checking each slide against the accuracy rule: could you trace every displayed number back to `spec-sheets.docx` under its correct name? Fix anything that fails.
-4. Export `skills-lab-5a-lastname.pdf` for the shop's records, then add the final "Questions & Analysis" slide (Section Header layout) with your answers in its notes pane, the Chapter 4 convention.
+10. Finish the "Which One Fits You" slide: match each of the three customer profiles to one device. Then write speaker notes in Amir's voice for that slide, justifying each match with exactly two specs per customer. Use Section 5.2's shape-of-work rule instead of "it is more powerful."
+11. One profile mentions wanting to "add more memory next year." In the notes of the device you matched to that customer, add two sentences a professional would say across the counter. State whether that plan works on this device's packaging, and what to buy instead if it does not (Sections 5.1 and 5.3).
+12. Rehearse once with Presenter View, checking each slide against the accuracy rule: could you trace every displayed number back to `spec-sheets.docx` under its correct name? Fix anything that fails.
+13. Export `skills-lab-5a-lastname.pdf` for the shop's records, then add the final "Questions & Analysis" slide (Section Header layout) with your answers in its notes pane, the Chapter 4 convention.
 
 ### Questions & Analysis 🤔
 

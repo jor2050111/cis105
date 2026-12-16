@@ -386,18 +386,18 @@ Answer from memory before checking back through the chapter.
 
 ### Part 2: Application (Aligns with Objective 2.2)
 
-1. Choose five of the eight claims. Your five must include at least one claim you suspect is true and at least one you suspect is false.
-2. In the Findings section, insert a table (Insert > Table) with three columns and six rows. Type the header row: Claim, Verdict, Evidence and source. Bold the header row.
-3. Run the five-step lateral reading method from Section 2.2 on each chosen claim. For each, record: the claim (shortened to its testable core), your verdict (Confirmed, Refuted, or Unverified), and the evidence with its source. Name the source and include enough detail that Maya could find it: the organization, the page title, and the address.
-4. Verdict discipline: at least two unrelated, credible sources for every Confirmed or Refuted verdict. If ninety seconds of honest searching per source leaves a claim unsettled, Unverified is the correct verdict. Say so plainly.
+5. Choose five of the eight claims. Your five must include at least one claim you suspect is true and at least one you suspect is false.
+6. In the Findings section, insert a table (Insert > Table) with three columns and six rows. Type the header row: Claim, Verdict, Evidence and source. Bold the header row.
+7. Run the five-step lateral reading method from Section 2.2 on each chosen claim. For each, record: the claim (shortened to its testable core), your verdict (Confirmed, Refuted, or Unverified), and the evidence with its source. Name the source and include enough detail that Maya could find it: the organization, the page title, and the address.
+8. Verdict discipline: at least two unrelated, credible sources for every Confirmed or Refuted verdict. If ninety seconds of honest searching per source leaves a claim unsettled, Unverified is the correct verdict. Say so plainly.
 
 ### Part 3: Extension (Aligns with Objectives 2.1 and 2.3)
 
-1. Write the Recommendation section: 3-5 sentences advising Maya how to use AI briefings in the future, grounded in your table. Base every general statement on a specific row.
-2. Maya will soon choose a platform for the bean store, and she should know what she is buying. Add one short paragraph to the Recommendation explaining what happens between a customer typing her future site's address and the order page appearing. Use the round trip from Section 2.1 without technical jargon: name what the browser, the server, and HTML each contribute in words Maya would use.
-3. Now write the Summary at the top: 2-3 sentences with the bottom line up front. How many claims held, how many fell, and your one-sentence verdict on the briefing.
-4. Add a footer with a page number (Insert > Page Number), run Editor, and read the memo aloud once, the Chapter 1 habit.
-5. Export the memo as `skills-lab-2a-lastname.pdf`. Export before adding the Questions & Analysis page below, so the PDF stays a clean deliverable.
+9. Write the Recommendation section: 3-5 sentences advising Maya how to use AI briefings in the future, grounded in your table. Base every general statement on a specific row.
+10. Maya will soon choose a platform for the bean store, and she should know what she is buying. Add one short paragraph to the Recommendation explaining what happens between a customer typing her future site's address and the order page appearing. Use the round trip from Section 2.1 without technical jargon: name what the browser, the server, and HTML each contribute in words Maya would use.
+11. Now write the Summary at the top: 2-3 sentences with the bottom line up front. How many claims held, how many fell, and your one-sentence verdict on the briefing.
+12. Add a footer with a page number (Insert > Page Number), run Editor, and read the memo aloud once, the Chapter 1 habit.
+13. Export the memo as `skills-lab-2a-lastname.pdf`. Export before adding the Questions & Analysis page below, so the PDF stays a clean deliverable.
 
 ### Questions & Analysis 🤔
 
