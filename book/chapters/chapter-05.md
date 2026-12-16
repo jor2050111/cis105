@@ -132,7 +132,7 @@ Then the GPU got a second career. Researchers noticed that training AI models is
 
 The newest worker completes the set you met in Chapter 1's AI PC preview. The **NPU** (neural processing unit) runs AI models on the device with a fraction of the power the CPU or GPU would burn. Where the GPU is a specialist in massive parallel math, the NPU is a specialist in exactly one family of it: the calculations AI models run when they recognize, transcribe, translate, and generate.
 
-The NPU's virtue is efficiency, not raw force. The features it enables run all day in the background without flattening the battery or hijacking the cores your apps need. Think of Chapter 4's live captions, background blur on calls, and the on-device processing behind screen-history search. NPU performance is measured in **TOPS**, trillions of operations per second, and the number now defines a marketing tier. Microsoft's Copilot+ PC label requires an NPU of at least 40 TOPS, alongside minimums for memory and storage. Apple builds the equivalent (its Neural Engine) into every current Mac, iPhone, and iPad, and the AI-PC-class chips from Intel, AMD, and Qualcomm all clear the 40-TOPS bar. When a spec sheet says "AI PC," the honest translation is: this machine has a third processor, and some AI features will run locally, fast, and privately instead of in the cloud.
+The NPU's virtue is efficiency, not raw force. The features it enables run all day in the background without flattening the battery or hijacking the cores your apps need. Think of Chapter 4's live captions, background blur on calls, and the on-device processing behind screen-history search. NPU performance is measured in **TOPS**, trillions of operations per second, and the number now defines a marketing tier. Microsoft's Copilot+ PC label requires an NPU of at least 40 TOPS, alongside minimums for memory and storage. Apple builds the equivalent (its Neural Engine) into every current Mac, iPhone, and iPad, and Intel, AMD, and Qualcomm all sell chips that clear the 40-TOPS bar. Some chips sold as "AI PC" fall short of it, so read the TOPS number, not the sticker. When a spec sheet says "AI PC," the honest translation is: this machine has a third processor, and some AI features will run locally, fast, and privately instead of in the cloud.
 
 Keep the claim exactly that size. An NPU does not make a laptop smarter, and its absence does not lock you out of AI. Cloud chatbots and answer engines run fine on any machine with a browser, because the heavy lifting happens in a data center. What the NPU changes is where on-device AI work happens and what it costs in battery, and Chapter 4 already showed you why "where" matters for privacy.
 
@@ -162,7 +162,7 @@ The table is a diagnostic tool too, and Amir's bench uses it daily. A customer r
 
 **Predict:** Chapter 1 had you glance at your machine's About page. Now commit three specifics in writing: your machine's chip name, its core count, and whether it contains an NPU (yes or no).
 
-**Run:** Check all three. On Windows: Settings > System > About for the chip, then Task Manager > Performance, where an NPU appears in the left column if you have one. On a Mac: Apple menu > About This Mac (every Apple silicon Mac includes the Neural Engine). On a phone, search Settings for "About."
+**Run:** Check all three. On Windows: Settings > System > About for the chip, then Task Manager > Performance. Select CPU to read the core count, and look for an NPU in the left column. On a Mac: Apple menu > About This Mac names the chip (every Apple silicon Mac includes the Neural Engine), and System Report lists the core count. On a phone, search Settings for "About" to get the model name, then look up its chip on the maker's specs page.
 
 **Explain:** In 1-2 sentences, state which prediction missed and what your machine's chip set means for where its AI features run: on the device, or in the cloud.
 
@@ -215,7 +215,7 @@ flowchart TD
     B --> C[Storage: hundreds of gigabytes, permanent, slowest]
 ```
 
-Two more residents complete the ladder. **ROM** (read-only memory) is a small permanent chip holding the firmware from Chapter 4's boot story. That code must exist before any drive is readable, and it is unchangeable by design, so the machine can always wake. And **flash memory** is the technology that made modern devices possible: chips that keep their contents without power yet can be rewritten, filling every phone, every memory card, and every SSD. Flash sits at the boundary of this chapter and the next. Chapter 6 is where it becomes storage you choose and buy.
+Two more residents complete the ladder. **ROM** (read-only memory) is a small permanent chip holding the firmware from Chapter 4's boot story. That code must exist before any drive is readable, so it stays put when the power goes off. Early ROM could never be changed. On today's machines, the maker can update the firmware, but your apps and files never touch it. And **flash memory** is the technology that made modern devices possible: chips that keep their contents without power yet can be rewritten, filling every phone, every memory card, and every SSD. Flash sits at the boundary of this chapter and the next. Chapter 6 is where it becomes storage you choose and buy.
 
 ### One Pool for All Three Workers
 
@@ -241,7 +241,7 @@ A browser-and-Office day runs comfortably at the floor. Heavy multitaskers, edit
 
 **Predict:** Write down your machine's two numbers from memory: gigabytes of RAM and gigabytes of storage. Then commit a ratio guess: how many times bigger is the cabinet than the desk?
 
-**Run:** Check both numbers (Settings > System > About on Windows, About This Mac on a Mac, Settings > About on a phone) and do the division.
+**Run:** Check both numbers (Settings > System > About on Windows, About This Mac on a Mac) and do the division. On a phone, Settings shows the storage. Many phones, iPhones included, do not list RAM there, so search the model name plus "RAM."
 
 **Explain:** In 1-2 sentences, state your real ratio, and explain why a manufacturer pairs a small fast desk with a huge slower cabinet instead of making everything RAM.
 
@@ -289,7 +289,7 @@ Battery: up to 14 hours. Weight: 1.7 kg
 $679
 ```
 
-Walk it with this chapter's map. Line two is Section 5.2: eight capable workers, with the generation question worth asking. Line three says the third processor is present and clears the 40-TOPS AI PC bar, so captions, transcription, and on-device assistants run locally. Lines four and five are the desk and the cabinet, at a healthy 16-to-512 pairing. The port line is Section 5.1, including the warning that only one of the two USB-C doors carries Thunderbolt speeds. Nothing on the sheet is jargon anymore. It is a machine described in parts you can name.
+Walk it with this chapter's map. Line two is Section 5.2: eight capable workers, with the generation question worth asking. Line three says the third processor is present and clears the 40-TOPS Copilot+ bar, so captions, transcription, and on-device assistants run locally. Lines four and five are the desk and the cabinet, at a healthy 16-to-512 pairing. The port line is Section 5.1, including the warning that only one of the two USB-C doors carries Thunderbolt speeds. Nothing on the sheet is jargon anymore. It is a machine described in parts you can name.
 
 The last step of a decode is the verdict, and the rule for verdicts came from Section 5.2's table: match the machine to the task's shape, not to the biggest number on the page. For a nursing student running a browser, Office, and a proctored-exam app, this machine is comfortably more than enough. For a game design student, the missing discrete GPU is the whole story, and no other line rescues it. Same sheet, two honest verdicts, because the verdict lives in the match, not the machine.
 
@@ -302,8 +302,8 @@ Customer: Is this Desert Falcon good?
 Amir:     Good for what? What will it do all day?
 Customer: Notes and browsing at school, shows at night.
           I forget my charger a lot.
-Amir:     Then read the battery line with me: fourteen
-          hours, tested. The eight cores are more than
+Amir:     Then read the battery line with me: up to
+          fourteen hours. The eight cores are more than
           notes need, and you can skip the gaming rig's
           graphics card entirely. This one, done.
 ```
@@ -312,7 +312,7 @@ Notice the order: task first, then the one line that decides, then permission to
 
 ### Show, Don't Tell
 
-Amir's customers do not want the decode. They want the decision, and they want to see it. Walk past his counter and the sign for the Desert Falcon does not list eight specs. It says, in type visible from the door, "14 hours of battery," with three small lines under it. That is the whole craft: choose the one number that answers the customer's question, make it enormous, and let the detail wait underneath.
+Amir's customers do not want the decode. They want the decision, and they want to see it. Walk past his counter and the sign for the Desert Falcon does not list eight specs. It says, in type visible from the door, "Up to 14 hours of battery," with three small lines under it. That is the whole craft: choose the one number that answers the customer's question, make it enormous, and let the detail wait underneath.
 
 The deck skills from Chapter 4 carry the same principle onto slides, with three tools doing the showing:
 
@@ -330,20 +330,20 @@ Before (the outline's bullet list):
 * 512 GB SSD storage
 * Up to 14 hours of battery
 
-After (the show slide, for the Note-Taker):
-      14 HOURS
-   of battery, tested
+After (the show slide):
+   UP TO 14 HOURS
+     of battery
 * AI PC class: captions and transcription on the device
 * 16 GB RAM and 512 GB storage
 Speaker notes: full spec table lives here, with the
-battery test method and the warranty terms.
+warranty terms.
 ```
 
 Selection is the half of the craft nobody teaches. Every element you show costs attention, so a spec earns its place on a slide only if the audience's decision changes because of it. The BIOS version is true and useless to a shopper. The battery life is the sale. Cutting accurately is not dumbing down. It is Chapter 4's slide-versus-notes split, applied to numbers: the slide carries what the customer must remember, and the fine print rides in the notes, where the professional can still find it.
 
 Size is part of honesty too. Amir's counter screen is read from three meters away, and a slide that cannot be read is a slide that lied about being communication. The working rule: if the audience must squint, the slide holds too much, so the big number goes enormous, supporting lines stay few and large, and everything smaller than comfortable belongs in the notes. Test it by standing back from your own screen, or shrink the slide thumbnail and see what survives.
 
-One more habit makes the visuals professional. Every icon, image, and chart you add gets **alt text**: the short written description a screen reader speaks aloud when it reaches the graphic. You met the screen reader in Chapter 4 as an OS door for every body. Alt text is you, the author, building your content's side of that door (right-click the object > Edit Alt Text, on either platform). A battery icon's alt text is not "icon." It is "battery icon: 14 hours of battery life." Write it as if reading the slide to someone on the phone, because functionally, that is exactly what it is.
+One more habit makes the visuals professional. Every icon, image, and chart you add gets **alt text**: the short written description a screen reader speaks aloud when it reaches the graphic. You met the screen reader in Chapter 4 as an OS door for every body. Alt text is you, the author, building your content's side of that door (right-click the object > Edit Alt Text, on either platform). A battery icon's alt text is not "icon." It is "battery icon: up to 14 hours of battery life." Write it as if reading the slide to someone on the phone, because functionally, that is exactly what it is.
 
 ### The Refurbished Question
 
@@ -373,7 +373,7 @@ A warning before the lab, because this is where enthusiasm meets ethics. When yo
 
 1. Decode this line for a customer in one sentence of plain words: "12-core CPU, 32 GB RAM, no NPU."
 2. A poster shows a bar chart comparing two laptops' storage, with the bars starting at 400 GB so one bar towers over the other. The numbers are 512 and 480. What is dishonest here, and what is the fix?
-3. What is alt text, who receives it, and what makes "battery icon: 14 hours of battery life" better than "image"?
+3. What is alt text, who receives it, and what makes "battery icon: up to 14 hours of battery life" better than "image"?
 
 ---
 

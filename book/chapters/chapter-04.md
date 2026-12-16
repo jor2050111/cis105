@@ -50,12 +50,11 @@ The diagram below shows the same six-step relay as a picture.
 
 ```mermaid
 flowchart TD
-    A[You press the power button] --> B[Firmware wakes and checks the hardware]
-    B --> C[Firmware finds the OS on the storage drive]
-    C --> D[The OS core loads into memory and takes over]
-    D --> E[The OS starts its drivers and background services]
-    E --> F[Sign-in screen appears]
-    F --> G[Your desktop is ready and the OS runs the show]
+    A[Power arrives and the firmware wakes] --> B[Firmware checks the hardware]
+    B --> C[Firmware finds the OS on the storage drive and loads its core into memory]
+    C --> D[The OS takes over and starts its drivers and background services]
+    D --> E[Sign-in screen appears]
+    E --> F[You sign in and the OS builds your desktop]
 ```
 
 Two practical facts fall out of the boot story. First, a computer that powers on but never reaches sign-in is failing somewhere in that relay, which narrows the search the way Chapter 1's six questions do. Second, "turn it off and on again" is not folklore. A restart re-runs the relay from a clean start, which is why it cures so much. The next subsection explains what the restart is cleaning up.
@@ -152,7 +151,7 @@ Chapter 1 introduced operating systems by name. This section turns the name list
 
 **Windows**, now at version 11, is Microsoft's OS and the default of office life. It runs on hardware from dozens of manufacturers at every price, which gives it the widest reach of any desktop platform and the largest catalog of business software. School labs, front desks, and many of the machines behind cash registers run Windows. When a job posting says "proficient with computers," Windows is usually the unstated assumption.
 
-**macOS** runs only on Apple's own computers, which is the trade at the heart of the platform: less hardware choice, tighter fit between the parts. Apple ships a new version every fall and names them by year now (the 2025 release is macOS Tahoe, version 26). In design, video, and audio fields the platform carries a deserved reputation, and it earns general office work just as well. One myth needs retiring on the way past: Macs get malware too. Fewer targets historically meant fewer attacks, not immunity, and Chapter 8 treats both platforms as targets.
+**macOS** runs only on Apple's own computers, which is the trade at the heart of the platform: less hardware choice, tighter fit between the parts. Apple ships a new version every fall and numbers each one for the year ahead (version 27 arrived in fall 2026). In design, video, and audio fields the platform carries a deserved reputation, and it earns general office work just as well. One myth needs retiring on the way past: Macs get malware too. Fewer targets historically meant fewer attacks, not immunity, and Chapter 8 treats both platforms as targets.
 
 **Linux** is the free, open-source OS that almost nobody's laptop runs and almost everything else does. Most of the Internet's servers, including the ones behind your coffee order in Chapter 1, run Linux. So do supercomputers, most smart TVs, and (under a layer you never see) every Android phone. On the desktop it remains a small, devoted world. In server rooms it is the world.
 
@@ -169,7 +168,7 @@ One more family belongs on the map because you met its members in Chapter 1. The
 
 ### Two Systems in Your Pocket
 
-Phones repeat the same split with new names. **iOS** (version 26, on the same year-based numbering Apple now uses across its systems) runs only on iPhones, with apps arriving through one curated store. **Android** (version 16) runs on phones from many makers at every price, with more freedom about where apps come from. One practical difference matters for Section 4.3: when Apple ships an update, nearly every supported iPhone can install it that day. Android updates flow through each phone's manufacturer, so how fast you get them, and for how many years, depends on the maker you chose. Both platforms now ship an AI assistant as a built-in resident, and the next section examines what those residents can see.
+Phones repeat the same split with new names. **iOS** (on the same year-based numbering Apple now uses across its systems) runs only on iPhones, with apps arriving through one curated store. **Android** (a new numbered version about once a year) runs on phones from many makers at every price, with more freedom about where apps come from. One practical difference matters for Section 4.3: when Apple ships an update, nearly every supported iPhone can install it that day. Android updates flow through each phone's manufacturer, so how fast you get them, and for how many years, depends on the maker you chose. Both platforms now ship an AI assistant as a built-in resident, and the next section examines what those residents can see.
 
 | | iOS | Android |
 | --- | --- | ------- |
@@ -271,7 +270,7 @@ An update is the OS repairing itself while it runs, and one word covers several 
 
 The row that carries the stakes is the first one. A **patch** is a fix for a security hole someone found, and the mechanism that makes patches urgent is not obvious. The day a patch ships, the hole it fixes becomes public knowledge. Attackers read patch notes too, and they immediately aim at the one group the patch cannot protect: machines that have not installed it yet. An unpatched computer is not merely "a little behind." It is advertising an open door that the rest of the world just closed.
 
-Updates end eventually. Every OS version has an **end of support** date, after which the maker stops shipping patches for it. The software keeps running. The doors just stop getting fixed. The working world watched this play out in October 2025, when Windows 10, then still running on hundreds of millions of machines, reached its end of support. Microsoft offered a one-year bridge of security-only updates, and that bridge closes in October 2026, leaving every remaining Windows 10 machine to face new holes unrepaired, forever. Businesses that had treated "upgrade the front-desk PC" as a someday task spent that year doing it on a deadline instead.
+Updates end eventually. Every OS version has an **end of support** date, after which the maker stops shipping patches for it. The software keeps running. The doors just stop getting fixed. The working world watched this play out in October 2025, when Windows 10, then still running on hundreds of millions of machines, reached its end of support. Microsoft offered home users a one-year bridge of security-only updates, then added a second year. That bridge closes in October 2027, leaving every home machine still on Windows 10 to face new holes unrepaired, forever. Businesses that had treated "upgrade the front-desk PC" as a someday task found themselves doing it on a deadline instead.
 
 Phones reach the same cliff sooner than most owners expect. A phone that still takes photos and still holds a charge can already be past its patch window, and it becomes the softest target its owner carries. That is why Section 4.2 told you to read support policies before buying: the support window, not the battery, decides a device's safe working life.
 
@@ -431,7 +430,7 @@ discount when booked alongside any Saguaro Hall event package.
 * The operating system does three jobs. It boots the machine: firmware wakes the hardware and hands over to the OS core. It juggles resources: multitasking shares the processor, and memory pressure, not age, explains most slowdowns. It runs your apps as the landlord between software and hardware. Restarting works because it resets all three.
 * User accounts make one machine serve many people safely. Daily work belongs in standard accounts, and the administrator account comes out only for deliberate changes, so a bad click inherits small powers instead of large ones.
 * A platform is the OS plus its hardware, and apps are built per platform. Desktops offer Windows, macOS, Linux, and ChromeOS. Pockets offer iOS and Android. Virtualization runs one system inside another, and a cloud desktop streams the whole OS from a data center. The checklist: list the required apps, read their official requirements, and let the apps decide the platform.
-* The OS's quiet residents keep it alive. Built-in utilities do the housekeeping (paid "cleaner" apps mostly re-sell what Settings already includes). Device drivers translate for each piece of hardware. Patches repair holes that become public the day the fix ships, so the update habit is a security habit. End of support means the repairs stop, as Windows 10's 2025-2026 wind-down showed the working world.
+* The OS's quiet residents keep it alive. Built-in utilities do the housekeeping (paid "cleaner" apps mostly re-sell what Settings already includes). Device drivers translate for each piece of hardware. Patches repair holes that become public the day the fix ships, so the update habit is a security habit. End of support means the repairs stop, as Windows 10 showed the working world in October 2025.
 * OS-level AI assistants see what the system lets them see, from the screen to your files, with AI PCs running much of it on the device. The decision is yours through permissions, and it has two questions: what does the feature need to see, and where does that data go?
 * Slides support a speaker. A pitch runs problem, offer, proof, ask, with price inside the offer. The slide carries the signal and speaker notes carry the script. PowerPoint builds a deck straight from a Word outline because Heading 1 and Heading 2 label structure, the same labeling idea as HTML tags and Word styles. Layouts assign each slide a job, and a theme decorates the whole deck in one decision.
 

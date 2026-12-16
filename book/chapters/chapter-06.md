@@ -196,13 +196,13 @@ A **backup** is a separate copy of your data, made so that losing the original i
 * on **2** different kinds of storage (say, your laptop's SSD and an external drive),
 * with **1** copy somewhere else entirely (the cloud, or a drive at a relative's house).
 
-Why three, two, one? Because failures come in flavors. A dead SSD takes one copy. A house fire or stolen bag takes everything in one place. And the mistakes that sync so loyally replicates (deletions, overwrites, and the ransomware Chapter 8 examines) are exactly what the offline, versioned copy survives. The rule sounds paranoid until you price the alternative: Amir's customer was one $60 external drive away from an entirely different week.
+Why three, two, one? Because failures come in flavors. A dead SSD takes one copy. A house fire or stolen bag takes everything in one place. And the mistakes that sync so loyally replicates (deletions, overwrites, and the ransomware Chapter 8 examines) are exactly what an offline, versioned copy (a backup drive you unplug) survives. The rule sounds paranoid until you price the alternative: Amir's customer was one external drive away from an entirely different week.
 
 The tools are already on your machine, which is the payoff Chapter 4 promised. File History on Windows and Time Machine on macOS back up to an external drive automatically, keeping versions, so yesterday's draft is recoverable after today's bad edit. Pair either with cloud sync for the offsite copy and a student's whole academic life meets the 3-2-1 bar for the cost of one drive.
 
 Choosing where a file lives stops being guesswork once you ask what the file is for. The decision tree below walks the question the way this section did: prose first, then the picture.
 
-Ask first: am I working on this file now? Current work belongs on the internal SSD, synced to the cloud so it follows you and survives a dead device. Ask next: is this an archive, big and finished? Archives belong on cheap capacity, an external or internal HDD, with a second copy elsewhere. And for anything that would hurt to lose, the answer is not a place but a pattern: 3-2-1, with one copy offline and elsewhere.
+Ask first: am I working on this file now? Current work belongs on the internal SSD, synced to the cloud so it follows you and survives a dead device. Ask next: is this an archive, big and finished? Archives belong on cheap capacity, an external or internal HDD, with a second copy elsewhere. And for anything that would hurt to lose, the answer is not a place but a pattern: 3-2-1, with one copy somewhere else entirely.
 
 ```mermaid
 flowchart TD
@@ -227,7 +227,7 @@ flowchart TD
 
 **Predict:** Pick the three files that would hurt most to lose (a project, a portfolio, a thesis draft). For each, commit a count in writing: in how many truly separate places does it exist right now?
 
-**Run:** Verify each count. A synced cloud copy counts as a second place. A copy on the same drive does not. Check whether any copy is offline and elsewhere.
+**Run:** Verify each count. A synced cloud copy counts as a second place. A copy on the same drive does not. Check whether any copy lives somewhere else entirely, such as the cloud or another building.
 
 **Explain:** In 1-2 sentences, report which file came closest to 3-2-1 and what single event (theft, dead drive, bad sync) could still take out everything you have.
 
@@ -249,7 +249,7 @@ flowchart TD
 
 ## 6.4 The Grid That Calculates
 
-Amir's whiteboard died of success: 54 devices, eight facts each, and no way to total, sort, or filter chalk. The tool built for exactly this is the one Chapter 3 promised you would meet: Excel, the spreadsheet program whose files (workbooks of worksheets) you have been able to name since Chapter 1. This section teaches the grid's core moves on Amir's real inventory file, and the Skills Lab hands you the whole thing.
+Amir's whiteboard died of success: 54 devices, eight facts each, and no way to total, sort, or filter marker ink. The tool built for exactly this is the one Chapter 3 promised you would meet: Excel, the spreadsheet program whose files (workbooks of worksheets) you have been able to name since Chapter 1. This section teaches the grid's core moves on Amir's real inventory file, and the Skills Lab hands you the whole thing.
 
 ### Cells, Addresses, and the Live Grid
 

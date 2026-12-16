@@ -535,7 +535,7 @@ machine language
 :   The processor's native instruction set, written as patterns of ones and zeros. Every program ends up here before it runs.
 
 macOS
-:   Apple's desktop operating system, which runs only on Apple computers. A new version ships every fall, named by year (the 2025 release is macOS Tahoe, version 26).
+:   Apple's desktop operating system, which runs only on Apple computers. A new version ships every fall, numbered for the year ahead (version 27 arrived in fall 2026).
 
 macro
 :   A recorded or written set of instructions that replays a task inside an Office app, turning minutes of identical clicks into one run.
@@ -761,7 +761,7 @@ ribbon
 :   The strip of tabs and buttons across the top of the Word window (and other Microsoft 365 apps) that organizes the program's tools by task.
 
 ROM (read-only memory)
-:   A small permanent chip holding the firmware a machine needs before any drive is readable. Unchangeable by design, so the machine can always wake.
+:   A small permanent chip holding the firmware a machine needs before any drive is readable. It keeps its contents without power, and only the maker's firmware updates change it.
 
 router
 :   The box that shares one incoming Internet connection among every device in a building, directing each packet to the machine it belongs to. Home Wi-Fi comes from its radio.
