@@ -49,7 +49,7 @@ The law is catching up to the brokers, unevenly. There is no single United State
 * **FERPA** protects education records. Once a student turns 18 or enters college, those rights belong to the student, which means your grades and records here are yours to control.
 * **HIPAA** protects health information held by providers, insurers, and their partners. The catch students miss: it covers your clinic, not your fitness app. The same heart-rate data that is protected in a hospital chart is ordinary commercial data in a wellness app's hands.
 * **COPPA** restricts collecting data from children under 13, which is why platforms ask for birthdays.
-* A growing list of states has passed broader privacy laws in the pattern Europe's **GDPR** set. These laws grant four rights: see what a company holds on you, correct it, delete it, and opt out of its sale. Companies increasingly offer those controls to everyone because separate versions per state cost more than one.
+* A growing list of states has passed broader privacy laws in the pattern Europe's **GDPR** set. Most of them grant four rights: see what a company holds on you, correct it, delete it, and opt out of its sale. Companies increasingly offer those controls to everyone because separate versions per state cost more than one.
 
 The practical upshot: privacy pages now contain working buttons. "Download your data" and "delete my account" requests are rights in a growing share of cases, not favors. Professionals use them, especially when leaving a service.
 
@@ -206,7 +206,7 @@ The last piece of citizenship is the oldest: people are on the other end of the 
 
 ### What the Machines Cost: Sustainable Computing
 
-Chapter 5 called refurbished the greener buy and promised the rest of the story. **E-waste**, discarded electronics, is the world's fastest-growing household waste stream, and the phones and laptops in it carry both recoverable metals and toxic materials that do not belong in landfills. **Green computing** is the practice of cutting computing's footprint, and a student-sized version fits in four habits:
+Chapter 5 called refurbished the greener buy and promised the rest of the story. **E-waste**, discarded electronics, is one of the world's fastest-growing waste streams, and the phones and laptops in it carry both recoverable metals and toxic materials that do not belong in landfills. **Green computing** is the practice of cutting computing's footprint, and a student-sized version fits in four habits:
 
 * **Use devices longer.** The greenest device is the one that never had to be manufactured.
 * **Buy refurbished where it serves.** Chapter 5's counter conversation was climate advice too.
@@ -229,7 +229,7 @@ Match the chart to the question, the way you match the tool to the task (Chapter
 
 Excel makes the mechanics almost free. Select the data including its headers, choose Insert > Recommended Charts, and pick. Every chart then needs its paperwork: a title that states the finding (not "Chart 1" but "Backups lag every other category"), labeled axes, and data labels where exact values matter. A chart with no labeled axes is an opinion in a costume.
 
-Now the honesty rule, on real numbers. The class results that ship in this chapter's data pack average 7.0 in Devices and 3.5 in Backups. In an honest column chart, with the value axis starting at zero, the Devices bar stands twice as tall as the Backups bar, because the number is twice as big. Now doctor the chart: set the axis to start at 3 instead of zero, and the same data shows a Devices bar nearly nine times the Backups bar. Nothing was edited but the frame, and the story went from "twice as strong" to "Backups barely exists." That trick, the truncated axis, is the most common chart lie in the wild, and it works in both directions. A vendor stretches a trivial gap into a cliff. A team shrinks a bad trend into a ripple.
+Now the honesty rule, on real numbers. The class results that ship in this chapter's data pack average 7.0 in Devices and 3.5 in Backups. In an honest column chart, with the value axis starting at zero, the Devices bar stands twice as tall as the Backups bar, because the number is twice as big. Now doctor the chart: set the axis to start at 3 instead of zero, and the same data shows a Devices bar at least eight times as tall as the Backups bar. Nothing was edited but the frame, and the story went from "twice as strong" to "Backups barely exists." That trick, the truncated axis, is the most common chart lie in the wild, and it works in both directions. A vendor stretches a trivial gap into a cliff. A team shrinks a bad trend into a ripple.
 
 Two rules keep your own charts honest, and Try It Yourself 8.6 makes you break both on purpose so you recognize the crime. Column and bar charts start their value axis at zero, no exceptions, because bars argue by length. And titles plus labels state the comparison plainly, so the picture and the numbers agree in public.
 
@@ -256,7 +256,7 @@ Two rules keep your own charts honest, and Try It Yourself 8.6 makes you break b
 * Your digital footprint is larger than what you posted, and data brokers assemble and resell it without holding an account you opened. The profile prices you, screens you, and arms the scams aimed at you. Private mode only cleans the local device. The legal patchwork (FERPA, HIPAA, COPPA, GDPR-style state laws) grants real rights: see, correct, delete, opt out. Use the two questions everywhere: what does it see, where does it go.
 * Attacks aim at people first. Phishing and its road-named variants (smishing, vishing, spear phishing) now arrive in flawless AI prose, so the living tells are situational: manufactured urgency, changed destinations, mismatched addresses, requests the real party would not make. Deepfakes and voice clones fall to out-of-band verification, not to squinting. Malware's four families (virus, trojan, spyware with its keylogger form, ransomware) are usually invited: attachments, unvetted downloads, fake updates. Every platform is a target.
 * Defense is a stack. Accounts first: a password manager ends reuse, passkeys end phishing, and MFA guards everything else, email before all. Devices next: automatic updates, device encryption, screen locks, least privilege, and the built-in antivirus and firewall left on. Then the human protocol: slow down, verify out-of-band, never surrender codes, watch your exposure. Beneath it all, the 3-2-1 backup, the one layer that undoes damage, and the wipe that clears a device before it leaves your hands.
-* Integrity is a technical skill. Copyright is automatic and licenses scale permission, plagiarism ends careers without a courtroom, and AI help follows the policy and gets disclosed, because disclosure beats detection. Devices carry a footprint (e-waste, and AI's energy bill), so use longer, buy refurbished, wipe, and recycle certified. Charts argue by length: value axes start at zero, titles state findings, and the truncated axis is a lie you now know how to catch.
+* Integrity is a technical skill. Copyright is automatic and licenses scale permission, plagiarism ends careers without a courtroom, and AI help follows the policy and gets disclosed, because disclosure beats detection. Devices carry a footprint (e-waste, and AI's energy bill), so use longer, buy refurbished, wipe, and recycle certified. Columns and bars argue by length: their value axes start at zero, titles state findings, and the truncated axis is a lie you now know how to catch.
 
 ### Key Terms
 
@@ -350,7 +350,7 @@ attached to this lab for the values that apply to you.
 ## Further Reading 📖
 
 * [CISA: Secure Our World](https://www.cisa.gov/secure-our-world) - The U.S. cybersecurity agency's plain-language home for the passwords, MFA, updates, and backup habits this chapter stacks.
-* [FTC: How to Recognize and Avoid Phishing Scams](https://consumer.ftc.gov/articles/how-recognize-and-avoid-phishing-scams) - The consumer-protection agency's current guidance, with real reported examples.
+* [FTC: How to Recognize and Avoid Phishing Scams](https://consumer.ftc.gov/articles/how-recognize-avoid-phishing-scams) - The consumer-protection agency's current guidance, with real reported examples.
 * [FIDO Alliance: Passkeys](https://fidoalliance.org/passkeys/) - The industry group behind passkeys explains how they work and where they are supported.
 * [EFF: Surveillance Self-Defense](https://ssd.eff.org/) - The Electronic Frontier Foundation's guides to reducing your data trail, tool by tool and situation by situation.
 * [EPA: Electronics Donation and Recycling](https://www.epa.gov/recycle/electronics-donation-and-recycling) - Where retired devices should go, and why, from the environmental agency.
