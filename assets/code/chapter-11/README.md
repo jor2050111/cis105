@@ -49,6 +49,9 @@ hired IT consultant (Sam Ortiz), and the front-desk staff.
 * All four statuses appear: Done 28, In Progress 5, Blocked 2, Not
   Started 19.
 * Priority: High 27, Medium 23, Low 4.
+* The five In Progress tasks split 2 in Development, 2 in Implementation,
+  and 1 in Design. The tie is why the chapter asks for two statuses as
+  evidence, not one count.
 * Total estimated effort is 246 hours. By phase: Investigation 43,
   Analysis 45, Design 42, Development 42, Implementation 40,
   Maintenance 34.

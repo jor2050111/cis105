@@ -38,7 +38,7 @@ T-136,Development,Load the historical bookings,Renee Salazar,Not Started,High,6,
 T-137,Implementation,Choose a conversion strategy,Darnell Brooks,Done,High,4,2026-06-23,2026-06-27,T-115,Parallel run chosen
 T-138,Implementation,Write the staff training guide,Renee Salazar,In Progress,Medium,6,2026-06-29,2026-07-04,T-132,
 T-139,Implementation,Train the front-desk staff,Renee Salazar,Not Started,High,5,2026-07-05,2026-07-09,T-138,
-T-140,Implementation,Run the old and new systems in parallel,Renee Salazar,In Progress,High,10,2026-07-11,2026-07-18,T-136,Two-week overlap with the old system
+T-140,Implementation,Run the old and new systems in parallel,Renee Salazar,In Progress,High,10,2026-07-11,2026-07-18,T-136,One-week overlap with the old system
 T-141,Implementation,Test the intake form with a real client,Renee Salazar,Not Started,Medium,3,2026-07-17,2026-07-20,T-133,
 T-142,Implementation,Cut over to the new base,Darnell Brooks,Not Started,High,4,2026-07-23,2026-07-27,T-140,Go-live
 T-143,Implementation,Decommission the old spreadsheet,Sam Ortiz,Not Started,Low,2,2026-07-29,2026-08-01,T-142,

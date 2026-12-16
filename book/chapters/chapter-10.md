@@ -30,14 +30,14 @@ By the end of this chapter, you will be able to:
 
 ## 10.1 From Cells to Records: How a Database Sees Data
 
-Chapter 9 handed you a 571-row sales export and taught you to summarize it. You already know its shape without naming it. Each row was one sale, and each column held one kind of fact. A database gives those parts names and adds one thing a spreadsheet does not enforce: rules about what each piece of data is allowed to be.
+Chapter 9 handed you a 571-row sales export and taught you to summarize it. You already know its shape without naming it. Each row was one sale, and each column held one kind of fact. A database gives those parts names and adds one thing a spreadsheet leaves optional: rules about what each piece of data is allowed to be.
 
 ### The Ladder from a Character to a Base
 
 Data stacks up in a fixed order, and every level has a name you will hear in job postings and app menus for the rest of your career.
 
 * A **character** is one letter, digit, or symbol. The `M` in Main Hall.
-* A **field** is a single named piece of data about one thing, and in a database it has a **field type** that fixes what it can hold. Saguaro Hall's Event Date field holds a date, its Guest Count field holds a number, its Contact Email field holds an email address. The type is the difference from a spreadsheet cell, which will hold anything you type. A date field rejects "next Tuesday." That refusal is a feature.
+* A **field** is a single named piece of data about one thing, and in a database it has a **field type** that fixes what it can hold. Saguaro Hall's Event Date field holds a date, its Guest Count field holds a number, its Contact Email field holds an email address. The type is the difference from a spreadsheet cell, which holds anything you type unless you set a rule. A number field will not keep "about forty." That refusal is a feature.
 * A **record** is everything the database knows about one thing, all its fields together. One booking, `SH-1005`, is a record: its date, space, organization, guest count, price, and status in a single row.
 * A **table** is a stack of records of the same kind. Saguaro Hall's Bookings table holds one record per booking, every row the same shape.
 * A **database** is an organized collection of related tables. Airtable calls one a **base**. Saguaro Hall's base will hold a Bookings table and a Customers table, connected.
@@ -67,7 +67,7 @@ Chapter 1 flagged one more difference and promised this chapter would examine it
 ### Quick Check 10.1 ✅
 
 1. Put the data hierarchy in order from smallest to largest, and give a Saguaro Hall example of each level: character, field, record, table, base.
-2. A classmate says "a field is just a spreadsheet cell." Name the one thing a database field has that a spreadsheet cell does not, and give an example of an entry it would refuse.
+2. A classmate says "a field is just a spreadsheet cell." Name the one thing every database field has that a spreadsheet cell has only if you set a rule, and give an example of an entry it would refuse.
 3. Explain the difference between the logical view and the physical view of a database, and state which one you manage.
 
 ---
@@ -86,7 +86,7 @@ New database builders reach for the wrong handle constantly, so be deliberate. A
 
 Here is the move that ends the drift. Instead of copying the customer onto every booking, store each customer once, in their own table, and have each booking **point** to the right customer. That pointer is a **foreign key**: a field in one table that holds the key of a record in another table. Airtable builds it for you with a field type called a **linked record**, and the connection it creates between two tables is a **relationship**.
 
-The difference between a copy and a pointer is the difference between Darnell's bad week and a clean base. A copy is frozen at the moment you typed it, and it goes stale in silence. A pointer always reads the live customer record, so you fix the phone number once, in the Customers table, and all six bookings show the correction instantly. Chapter 9 warned that a summary is only as honest as the transactions beneath it. This is the same truth one floor down: a booking is only as honest as the customer data it points to, and pointing beats copying every time.
+The difference between a copy and a pointer is the difference between Darnell's bad week and a clean base. A copy is frozen at the moment you typed it, and it goes stale in silence. A pointer always reads the live customer record, so you fix the phone number once, in the Customers table, and all six bookings lead to the corrected number. Chapter 9 warned that a summary is only as honest as the transactions beneath it. This is the same truth one floor down: a booking is only as honest as the customer data it points to, and pointing beats copying every time.
 
 Most business relationships have a shape worth naming: **one-to-many**. One customer has many bookings. One student has many enrollments. One product appears on many orders. The "one" side stores each fact once, and the "many" side points back. Organizing tables this way, so each fact lives in exactly one place, is called **normalization**. You do not need the full theory to use the habit: when a fact repeats, give it its own table and link to it.
 
@@ -116,7 +116,7 @@ You have met the parts and the relationships. Now meet the software that runs th
 
 ### The Software That Guards the Data
 
-A **database management system** (DBMS) is the software that stores a database, enforces its field types and keys, controls who may see it, and answers questions about it. Airtable is a DBMS with a friendly face. So is Microsoft Access, and so are the industrial engines running behind the apps you used today. The Bloom Ahead coffee app from Chapter 1 keeps its customer accounts and order history in a database, and a DBMS answers every "what did I order last time?" tap. Your learning platform, your bank's app, the airline's seat map: each is a screen sitting on a database, and a DBMS stands between the two. Chapter 9 said every AI tool this term sits on a database. So does nearly every other tool.
+A **database management system** (DBMS) is the software that stores a database, enforces its field types and keys, controls who may see it, and answers questions about it. Airtable is a DBMS with a friendly face and a relaxed grip: it holds field types, but it leaves checking for duplicate keys to you. Microsoft Access is a DBMS too, and so are the industrial engines running behind the apps you used today. The Bloom Ahead coffee app from Chapter 1 keeps its customer accounts and order history in a database, and a DBMS answers every "what did I order last time?" tap. Your learning platform, your bank's app, the airline's seat map: each is a screen sitting on a database, and a DBMS stands between the two. Chapter 9 said every AI tool this term sits on a database. So does nearly every other tool.
 
 ### A Query Is Just a Question
 
@@ -158,7 +158,9 @@ A database is a pile of other people's information, gathered in one place and ea
 
 Chapter 8 built a whole defense on one idea: give each account the least power that does its job, so a mistake or a bad click stays small. That principle scales straight into the database. Not everyone who touches Saguaro Hall's base should be able to do everything to it. Darnell's two weekend front-desk hires need to read the day's bookings, not export the entire customer list. A volunteer setting up chairs needs nothing at all.
 
-A DBMS enforces this through **access control**: rules that decide who may see or change which data. Airtable offers levels you can match to the job. A creator builds and restructures. An editor changes records. A commenter can only discuss. A read-only viewer looks but cannot touch. And a **form** lets an outsider submit one record, a booking request, without ever seeing the table behind it. Match each person to the least level that does their work, and Chapter 8's principle protects a database exactly the way it protected a laptop.
+A DBMS enforces this through **access control**: rules that decide who may see or change which data. Airtable offers levels you can match to the job. A creator builds and restructures. An editor changes records. A commenter can only discuss. A read-only collaborator looks but cannot touch.
+
+Be careful with that last one, because read-only does not mean "sees a little." In Airtable, a read-only collaborator can open every table in the base and download what is there. Two other tools show less. A shared view link shows one view, and any field you hide stays out of it. A **form** lets an outsider submit one record, a booking request, without ever seeing the table behind it. Match each person to the least level that does their work, and Chapter 8's principle protects a database exactly the way it protected a laptop.
 
 !!! tip "Tech in Your Field"
     Every major in this room will work inside a database built from these parts, and will answer for the data in it. Nursing and health sciences students will chart in electronic health records, where the same privacy law from Chapter 8 (HIPAA) governs who may open a patient's row. Business and entrepreneurship students will run customer relationship databases, and the contact list is the company's most valuable and most breachable asset. Public safety students will file into records systems where an access log shows who read what, and reading a file without cause is itself a violation. Education and counseling students will work in student information systems where a federal law (FERPA) fences off grades and notes. The tool changes by field, the parts do not, and in every one of them the person who understands access control is the person trusted with the keys.
@@ -173,11 +175,11 @@ Chapter 9 introduced the AI agent, software that reads a company's data and draf
 
 ### Try It Yourself 10.4: Assign the Least Power 🛠️
 
-**Predict:** Three people touch Saguaro Hall's base: Darnell (the manager), a weekend front-desk hire who checks in guests, and an event client who wants to request a date. Predict in writing which Airtable access level each should get: creator, editor, read-only viewer, or a form only.
+**Predict:** Three people touch Saguaro Hall's base: Darnell (the manager), a weekend front-desk hire who checks in guests, and an event client who wants to request a date. Predict in writing which Airtable access each should get: creator, editor, read-only collaborator, a shared link to one view, or a form only.
 
-**Run:** Open Airtable's Share menu, or its documentation on collaborator permissions, and read what each level can do. Check your three guesses against the real capabilities, and correct any that handed out too much power.
+**Run:** Open Airtable's Share menu, or its documentation on collaborator permissions, and read what each level can do. Look for one fact in particular: which tables a read-only collaborator can open and download. Check your three guesses against the real capabilities, and correct any that handed out too much power.
 
-**Explain:** In 1-2 sentences, justify the front-desk hire's level against the least-privilege principle, and name one thing that hire should not be able to do.
+**Explain:** In 1-2 sentences, justify the front-desk hire's access against the least-privilege principle, and name one thing that hire should not be able to do.
 
 ### Quick Check 10.4 ✅
 
@@ -194,7 +196,7 @@ Chapter 9 introduced the AI agent, software that reads a company's data and draf
 * Data stacks in a fixed hierarchy: character, field, record, table, and base. A field carries a type that a spreadsheet cell does not, so a database refuses values that do not fit. You work in the logical view, the friendly grid, while the database hides the physical storage. In the cloud, a base trades the saved file for a login, following you to any machine and letting several people work at once.
 * Repeated data drifts. A primary key is a unique, stable handle for a record, and a name or a phone number makes a poor one. A foreign key, built in Airtable as a linked record, points to a record in another table instead of copying it, so a fact fixed once is fixed everywhere. Storing each fact in one place is normalization, and it turns "which organizations booked twice?" into a question the base already answers.
 * A DBMS stores the data, enforces the rules, and answers questions. A query is a question, asked with filters, sorts, and groups (or written in SQL), not a feat of coding. A view is a saved lens: the records never change, and many people can hold different views at once. Real-time processing handles each event instantly, batch processing handles events on a schedule, and most businesses run both.
-* A database concentrates personal data, so Chapter 8's rules follow it. Access control gives each person the least power that does the job, from creator down to a form that reveals nothing. Data validation keeps garbage out at the door, and a connected base cannot drift the way a flat file does. Every AI tool sits on a database, and the quality of the base sets the ceiling on the quality of the answer.
+* A database concentrates personal data, so Chapter 8's rules follow it. Access control gives each person the least power that does the job, from creator, to a shared link that shows one view, to a form that reveals nothing. Read-only still opens every table. Data validation keeps garbage out at the door, and a connected base cannot drift the way a flat file does. Every AI tool sits on a database, and the quality of the base sets the ceiling on the quality of the answer.
 
 ### Key Terms
 
@@ -238,7 +240,7 @@ Answer from memory before checking back through the chapter.
 
 ### Part 2: Application (Aligns with Objectives 10.1 and 10.2)
 
-6. Add a second table to the base by importing `saguaro-customers.csv`. Rename it `Customers`, and make Organization its primary field. This is the one place each customer's details will live.
+6. Add a second table to the base by importing `saguaro-customers.csv`. Rename it `Customers`, and make Organization its primary field. Section 10.2 called a name a poor key, and it still is. It works here because this file lists each organization once and the link matches on that name. A base built to last would add a customer ID. This is the one place each customer's details will live.
 7. Build the relationship. In the Bookings table, change the Organization field's type to Link to another record, and point it at the Customers table. Airtable matches each booking's organization name to a customer and links them. Because the names match exactly, no duplicate customer records are created. Spot-check that the links resolved cleanly.
 8. See the relationship pay off. Open the City of Phoenix Parks and Rec record in the Customers table and confirm its six linked bookings appear together. This is the question a worksheet could not answer, now answered by the base.
 9. Retire the copies. In the Bookings table, delete the Contact Email and Contact Phone fields. Those facts now live once, in Customers, reached through the link. Confirm that `SH-1005`'s drifted phone is gone, because the number now exists in exactly one place.
@@ -249,8 +251,8 @@ Answer from memory before checking back through the chapter.
 11. Build the views Darnell runs his week on. Create a Grid view filtered to Status is Pending (record the count), a second Grid view grouped by Space, and a Calendar view on Event Date so the month's bookings show on a calendar.
 12. Add a Kanban view with Status as the stacking field, so bookings move through Confirmed, Pending, Completed, and Cancelled columns like cards. Note how a view rearranges the same records without changing them.
 13. Flag the over-capacity bookings. Filter one space at a time and look for a Guest Count larger than that space holds (the Meeting Room seats 40, the Courtyard 150, the Main Hall 300). Two bookings break the rule. Record their Booking IDs, and note each one's Status: one was Cancelled, and one was Completed. Decide which is the real warning.
-14. Set up honest intake. Create a Form view on the Bookings table for a client to request a date. Include only the fields an outsider should fill: event date, space, event type, guest count, and hours. Leave the linked Organization field off the form, because on a form a linked field lets an outsider search your customer list, the opposite of least privilege. Add one plain text field for the client to type their organization name instead. This is least privilege built into a screen.
-15. Write the access plan. In a short document, name the Airtable access level you would give each of three people: Darnell, a weekend front-desk hire, and an event client. Justify each in one sentence against the least-privilege principle.
+14. Set up honest intake. In the Bookings table's view sidebar, create a Form view for a client to request a date. (Airtable also offers a newer form builder. Either one works for this lab.) Include only the fields an outsider should fill: event date, space, event type, guest count, and hours. Leave the linked Organization field off the form, because on a form a linked field lets an outsider search your customer list, the opposite of least privilege. Add one plain text field for the client to type their organization name instead. This is least privilege built into a screen.
+15. Write the access plan. In a short document, name the Airtable access you would give each of three people: Darnell, a weekend front-desk hire, and an event client. Choose from a collaborator level, a shared link to one view, or a form. Check every table a level can open before you assign it. Justify each in one sentence against the least-privilege principle.
 16. Assemble your deliverable (see Submission) with your share link, three screenshots, and your written answers.
 
 ### Questions & Analysis 🤔
@@ -258,9 +260,9 @@ Answer from memory before checking back through the chapter.
 Answer both questions in your submission document. These answers carry significant rubric weight.
 
 1. The flat export copied each customer's phone onto every booking, and one copy, `SH-1005`, drifted to a wrong number. Using your connected base, explain why storing the phone once in the Customers table makes that class of error impossible. Name one other field in the original booking export that was needlessly copied and belonged in Customers. Close with the one-sentence rule you would give any team about where a fact should live.
-2. Darnell wants his two weekend front-desk hires to check the day's bookings but never see or export the full customer contact list, and he wants event clients to request their own dates. Assign each of the three roles (front-desk hire, event client, and Darnell himself) an Airtable access level or view, and justify each against the least-privilege principle from Chapter 8. Then name one privacy risk that remains even after your permissions are set correctly.
+2. Darnell wants his two weekend front-desk hires to check the day's bookings but never see or export the full customer contact list, and he wants event clients to request their own dates. Assign each of the three roles (front-desk hire, event client, and Darnell himself) a collaborator level, a shared link to one view, or a form. Justify each choice against the least-privilege principle from Chapter 8. Then name one privacy risk that remains even after your permissions are set correctly.
 
-**Submission:** Submit one PDF named `skills-lab-10a-lastname.pdf`. It contains, in order: a read-only share link to your `Bookings` grid view (Share, then a shared view link), then three screenshots, then your access plan, then your two Questions and Analysis answers. The three screenshots are the City of Phoenix Parks customer record showing its six linked bookings, one Part 3 view of your choice, and your Form. Because the base lives in the cloud, the link is the file, which is the Chapter 1 trade made concrete. Use your own last name in the file name.
+**Submission:** Submit one PDF named `skills-lab-10a-lastname.pdf`. It contains, in order: a read-only share link to your `Bookings` grid view, then three screenshots, then your access plan, then your two Questions and Analysis answers. To get the link, open that view and choose Share and sync, then Create link to view, then Copy link. The three screenshots are the City of Phoenix Parks customer record showing its six linked bookings, one Part 3 view of your choice, and your Form. Because the base lives in the cloud, the link is the file, which is the Chapter 1 trade made concrete. Use your own last name in the file name.
 
 ### Rubric: Skills Lab 10A
 
@@ -283,7 +285,7 @@ attached to this lab for the values that apply to you.
 
 3. **Apply:** A gym exports a flat sign-up sheet where each class row repeats the member's name, email, and membership level. Name the two tables you would split it into, state the primary key of each, and name the field that becomes the link between them.
 
-4. **Evaluate:** A new volunteer proposes emailing the full customer CSV to every staff member so "everyone has a copy just in case." Judge this plan against the least-privilege principle and the drift problem from this chapter. What are the risks, and what connected-base alternative would you recommend instead, naming the access levels involved?
+4. **Evaluate:** A new volunteer proposes emailing the full customer CSV to every staff member so "everyone has a copy just in case." Judge this plan against the least-privilege principle and the drift problem from this chapter. What are the risks, and what connected-base alternative would you recommend instead, naming the access each person would get?
 
 ---
 

@@ -158,7 +158,7 @@ TASKS = [
      "Renee Salazar", "Not Started", "High", 5, "T-138", ""),
     ("Implementation", "Run the old and new systems in parallel",
      "Renee Salazar", "In Progress", "High", 10, "T-136",
-     "Two-week overlap with the old system"),
+     "One-week overlap with the old system"),
     ("Implementation", "Test the intake form with a real client",
      "Renee Salazar", "Not Started", "Medium", 3, "T-133", ""),
     ("Implementation", "Cut over to the new base",

@@ -16,7 +16,7 @@ absolute reference
 :   A cell reference locked with dollar signs, such as $Q$1, so filling a formula cannot move it. The pattern for shared assumptions such as budgets and rates.
 
 access control
-:   Rules in a database or system that decide who may see or change which data. Airtable sets it per person, from creator down to a read-only viewer.
+:   Rules in a database or system that decide who may see or change which data. Airtable sets it per person, from creator down to a read-only collaborator. A shared view link or a form shows even less.
 
 administrator account
 :   A user account with the power to install software, change system settings, and create other accounts. Professionals save it for deliberate changes and do daily work in standard accounts.

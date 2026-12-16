@@ -1,6 +1,6 @@
 # Chapter 11: From Idea to Rollout: Planning Technology Solutions
 
-The booking mess from Chapter 10 had an obvious fix: build a database. Darnell Brooks nearly built it the fast way. On a slow Tuesday he opened Airtable, started dragging fields around, and had half a booking table before lunch. In 2026 that is how a lot of software begins, because the tools finally let anyone build. Then Renee Salazar, his office manager, asked three questions that stopped him cold. What exactly is the problem we are solving? Who has to switch to this, and when? And what happens to the fifty bookings already on the calendar the day we turn it on?
+The booking mess from Chapter 10 had an obvious fix: build a database. Darnell Brooks nearly built it the fast way. On a slow Tuesday he opened Airtable, started dragging fields around, and had half a booking table before lunch. In 2026 that is how a lot of software begins, because the tools finally let anyone build. Then Renee Salazar, his office manager, asked three questions that stopped him cold. What exactly is the problem we are solving? Who has to switch to this, and when? And what happens to the bookings already on the calendar the day we turn it on?
 
 Darnell did not have answers. He had a half-built table and a good feeling. That gap, between a tool you can build and a solution people can trust, is the whole subject of this chapter. Building was the easy part. Everything around the building is the harder part. Naming the real problem, weighing the options, designing before you type, testing against reality, and moving people over without dropping a booking: that is the work that decides whether the project helps or hurts.
 
@@ -55,11 +55,11 @@ Modern teams turn that loop quickly. Instead of one grand year-long march throug
 
 ### Try It Yourself 11.1: Read the Project's Pulse 🛠️
 
-**Predict:** The data pack file `project-tasks.csv` is the task list for Saguaro Hall's booking-system project, the one that built your Chapter 10 base. Before you open it, predict in writing which phase holds most of the project's active work, given that the base itself already exists in draft.
+**Predict:** The data pack file `project-tasks.csv` is the task list for Saguaro Hall's booking-system project, the one that built your Chapter 10 base. Before you open it, predict in writing which phase the project is working through now, given that the base itself already exists in draft.
 
-**Run:** Open the file. Look at the Phase and Status columns together. Which phases are mostly Done, which phase carries the most In Progress work, and which are still untouched?
+**Run:** Open the file. Look at the Phase and Status columns together. Which phases are mostly Done, and which are still untouched? Then count the In Progress tasks in each phase. Two phases tie for the most, so that count alone will not settle it.
 
-**Explain:** In 1-2 sentences, name the phase where most of the active work sits, and cite one task's status as your evidence. Notice whether any later-phase task has jumped ahead of its phase.
+**Explain:** In 1-2 sentences, name the phase you think the project is in, and cite two tasks' statuses as your evidence. Notice whether any later-phase task has jumped ahead of its phase.
 
 ### Quick Check 11.1 ✅
 
@@ -80,7 +80,7 @@ People almost never hand you a problem. They hand you a solution and call it a p
 Once the problem is named, analysis produces **requirements**: specific statements of what the solution must do. Saguaro Hall's short list came straight from its problems.
 
 * Store each customer's contact details once, in one place.
-* Prevent two bookings in the same space at the same time.
+* Catch two bookings in the same space at the same time before anyone confirms them.
 * Let a client request a date without seeing other clients' information.
 * Show staff the week's bookings without letting them export the customer list.
 * Cost little, because the venue runs lean.
@@ -96,7 +96,7 @@ Before committing, a team checks whether the project can succeed, and money is o
 * **Operational:** will it fit the way people work, and will they use it? A form the front desk finds fussy will be abandoned no matter how elegant.
 * **Schedule:** can it be done in the time available, before the next busy season?
 
-A project that fails any one of these is not ready, even if the other three are strong. The most common trap is a plan that is technically and economically sound but operationally doomed, because nobody asked the people who would have to use it every day.
+A project that fails any one of these is not ready, even if the other three are strong. A common trap is a plan that is technically and economically sound but operationally doomed, because nobody asked the people who would have to use it every day.
 
 ### Build, Buy, or Subscribe
 
@@ -148,9 +148,9 @@ Whatever a team builds, it writes down how the system works: the field types, th
 
 A system that opens without crashing is not a tested system. **Testing** checks the system against its requirements and against the messy cases real life produces. Good testing works from a list of cases, each tied to a requirement, and each with an expected result.
 
-* A booking with no date should be refused.
+* The request form should refuse a booking with no date.
 * A guest count larger than the space holds should raise a flag.
-* Two events in one space at one time should be blocked.
+* Two events in one space at one time should be caught before either is confirmed.
 * A client using the request form should never see another client's contact details.
 
 If the system passes a case, the requirement behind it holds. If it fails, you found the bug in a test instead of in front of a customer. The most honest test is **user acceptance testing**: put the front-desk staff in front of the system and watch whether they succeed, not whether the builder can. Chapter 12 will draw a sharp line between a system that runs and a system that is right, the difference between a crash and a quiet wrong answer. Testing is how you catch the second kind before a customer does.
@@ -167,11 +167,11 @@ The riskiest phase has the least code in it. **Conversion** is the move from the
 | Strategy | How it works | Risk | Cost | Fits when |
 | -------- | ------------ | ---- | ---- | --------- |
 | Direct | Old off, new on, same day | Highest | Lowest | The old system must go and losses are survivable |
-| Parallel | Both run together for a while | Lowest | Highest | A failure would be costly, as at Saguaro Hall |
+| Parallel | Both run together for a while | Lowest | Highest | A failure would be costly, as in payroll |
 | Phased | One piece switches at a time | Medium | Medium | The system splits into parts |
 | Pilot | One group goes first | Medium | Medium | You can learn from a small group before all |
 
-The choice is a judgment about how much a failure would cost. A venue that cannot afford to lose a single booking leans toward parallel, even though running two systems for two weeks is tedious. And every strategy shares one truth the phrase "systems project" hides: the hard part is the people. New software means new habits, and change management, training the staff and bringing them along, is where more projects fail than any technical step. You do not just switch a system. You switch everyone who uses it.
+The choice is a judgment about how much a failure would cost. A payroll office that cannot miss a single paycheck leans toward parallel, even though running two systems for two pay periods is tedious. And every strategy shares one truth the phrase "systems project" hides: the hard part is the people. New software means new habits, and change management, training the staff and bringing them along, is easy to skip and expensive to skip. You do not just switch a system. You switch everyone who uses it.
 
 !!! tip "Tech in Your Field"
     Every major in this room will live through a system conversion, usually more than one, and the painful ones are never painful for technical reasons. Nursing and health sciences students will survive a hospital cutting over to a new electronic health record, where a rushed conversion risks patient safety, so hospitals run parallel and train for months. Business and entrepreneurship students will switch point-of-sale or accounting systems and learn that the staff who resist are the ones nobody trained. Public safety students will move to new dispatch or records systems where a botched cutover is a genuine emergency. Education and counseling students will watch a campus change its learning platform, and feel firsthand how conversion strategy and training decide whether people curse the new tool or thank it. The technology rarely fails alone. The rollout does.
@@ -198,7 +198,7 @@ Launch day is not the finish line. It is the start of the longest phase, and the
 
 ### Maintenance Is Most of the Life
 
-Over a system's life, more time and money go to **maintenance** than to building it. Maintenance is the steady work of keeping a live system healthy: fixing what breaks, running audits, and adding the improvements users ask for once they depend on it. Saguaro Hall's project list ends with exactly this work. Schedule monthly data audits, set up a weekly backup export (the 3-2-1 habit from Chapter 6, now a routine), review who has access each quarter, and check for duplicate customer records. Each is small. Together they are the difference between a base that stays trustworthy and one that rots back into Chapter 10's mess.
+Over a long life, a system can cost more to keep running than it cost to build. That work is called **maintenance**, the steady job of keeping a live system healthy: fixing what breaks, running audits, and adding the improvements users ask for once they depend on it. Saguaro Hall's project list ends with exactly this work. Schedule monthly data audits, set up a weekly backup export (the 3-2-1 habit from Chapter 6, now a routine), review who has access each quarter, and check for duplicate customer records. Each is small. Together they are the difference between a base that stays trustworthy and one that rots back into Chapter 10's mess.
 
 And maintenance is where the loop closes. A request to "add a monthly revenue report" is not a chore. It is a new need, a small investigation, the cycle starting over on a system that is already running. The best teams expect this and plan for it, because a used system always grows.
 
@@ -234,7 +234,7 @@ Here is what fast building does not collapse. It does not decide whether the pro
 
 ### Quick Check 11.4 ✅
 
-1. Explain why maintenance usually costs more over a system's life than the original build, and name two maintenance tasks a live booking base needs.
+1. Explain why maintenance can cost more over a system's life than the original build, and name two maintenance tasks a live booking base needs.
 2. Airtable is a no-code tool and AI can draft code. Name one part of a systems project that neither one can do for you, and say why.
 3. Restate the book's through-line ("the role changes, the judgment stays") in the context of a project where the building is automated.
 
@@ -245,9 +245,9 @@ Here is what fast building does not collapse. It does not decide whether the pro
 ### Key Concepts
 
 * The systems life cycle carries a project through six phases in order: investigation, analysis, design, development, implementation, and maintenance. Each has a job: name the problem, pin down requirements, draw the blueprint, build or subscribe, convert and train, then keep it running. The phases feed each other, and the last loops back to the first, because a used system always grows.
-* The first phases produce clarity, not software. Needs analysis digs past the requested solution to the real problem, and requirements state exactly what the system must do. Feasibility checks four questions before committing: technical, economic, operational, and schedule. A project that fails any one is not ready, and the operational failure, software nobody will use, is the quietest and most common.
-* Once requirements are set, a team chooses to build, buy, or subscribe. In 2026 subscribing to software as a service is the smart default, and building custom earns its cost only when a real requirement forces it. Design comes before building, testing checks the system against requirements and real cases instead of "it runs," and conversion (direct, parallel, phased, or pilot) trades safety against cost. The hardest part of any conversion is the people, which is why training and change management decide more projects than technology does.
-* Maintenance is the longest and most expensive phase, and the point where the loop closes as new requests become new investigations. Low-code tools like Airtable and AI coding assistants have made building fast and cheap. That raises the value of the judgment they cannot replace: deciding what to build, whether to build it, and how to roll it out. The role changes, the judgment stays.
+* The first phases produce clarity, not software. Needs analysis digs past the requested solution to the real problem, and requirements state exactly what the system must do. Feasibility checks four questions before committing: technical, economic, operational, and schedule. A project that fails any one is not ready, and the operational failure, software nobody will use, is the easiest one to miss.
+* Once requirements are set, a team chooses to build, buy, or subscribe. In 2026 subscribing to software as a service is the smart default, and building custom earns its cost only when a real requirement forces it. Design comes before building, testing checks the system against requirements and real cases instead of "it runs," and conversion (direct, parallel, phased, or pilot) trades safety against cost. The hardest part of any conversion is the people, which is why training and change management belong in the plan from the start.
+* Maintenance is the longest phase, often a costly one, and the point where the loop closes as new requests become new investigations. Low-code tools like Airtable and AI coding assistants have made building fast and cheap. That raises the value of the judgment they cannot replace: deciding what to build, whether to build it, and how to roll it out. The role changes, the judgment stays.
 
 ### Key Terms
 
@@ -264,7 +264,7 @@ Answer from memory before checking back through the chapter.
 
 1. Recite the six phases of the systems life cycle in order, with the purpose of each.
 2. Explain the difference between a requested solution and the real problem, and name the phase that finds the difference.
-3. Name the four kinds of feasibility, and give the one most projects underestimate.
+3. Name the four kinds of feasibility, and give the one this chapter calls the easiest to miss.
 4. State the four conversion strategies and the trade-off that separates the safest from the cheapest.
 5. Explain why cheap, fast building tools make the planning phases more valuable, not less.
 
@@ -287,7 +287,7 @@ Answer from memory before checking back through the chapter.
 2. Make Task ID the primary field, and confirm the values run `T-101` through `T-154`, unique.
 3. Fix the field types Airtable guessed as text. Set Phase, Owner, Status, and Priority to Single select, Estimated Hours to Number, and Start Date and Due Date to Date.
 4. Build a Grid view grouped by Phase. Confirm you see all six phases (Investigation, Analysis, Design, Development, Implementation, Maintenance) with nine tasks each. Read how the Status column shifts from Done in the early phases to Not Started in the late ones.
-5. Record which phase holds most of the active (In Progress) work right now, and cite two task statuses as evidence.
+5. Count the In Progress tasks in each phase. Two phases tie for the most, so decide which phase the project is in, and cite two task statuses as evidence.
 
 ### Part 2: Application (Aligns with Objectives 11.2 and 11.3)
 
@@ -302,7 +302,7 @@ Answer from memory before checking back through the chapter.
 11. Hunt the impossible task. Somewhere in the tracker, one task is marked In Progress while the task it depends on is still Not Started. Use the Depends On column to find it (compare each In Progress task to the status of the task in its Depends On field). Record the two Task IDs and explain in one line why that pairing cannot be true.
 12. Total the remaining effort. Group by Phase and sum Estimated Hours, then note which phases still hold the most unfinished work.
 13. Write the status readout. In a short document addressed to Darnell, state where the project stands (the current phase and roughly how much is done). Then name the top three risks you found in the data: the overdue High-priority work, the at-risk task, and the blocked tasks. Give a clear go or no-go recommendation for cutting over now.
-14. Recommend a conversion strategy. In the same document, name which of the four strategies (direct, parallel, phased, pilot) Saguaro Hall should use, and defend it in two sentences against the venue's low tolerance for lost bookings.
+14. Judge the conversion strategy. The tracker shows the team already chose a parallel run (`T-137`). In the same document, say whether Saguaro Hall should keep that choice or switch to another of the four strategies (direct, phased, pilot). Defend your answer in two sentences against the venue's low tolerance for lost bookings.
 15. Assemble your deliverable (see Submission) with your share link, three screenshots, your status readout, and your two Questions and Analysis answers.
 
 ### Questions & Analysis 🤔
@@ -331,7 +331,7 @@ attached to this lab for the values that apply to you.
 
 1. **Remember:** Name the six phases of the systems life cycle in order, and give the one-sentence purpose of each.
 
-2. **Understand:** Explain why the operational kind of feasibility is the one projects most often get wrong, and what happens to a system that is technically sound but operationally infeasible.
+2. **Understand:** Explain why the operational kind of feasibility is the easiest one to miss, and what happens to a system that is technically sound but operationally infeasible.
 
 3. **Apply:** A neighborhood clinic is replacing its paper intake forms with a digital system and cannot afford to turn patients away during the switch. Name the conversion strategy that fits, and justify it in two sentences.
 

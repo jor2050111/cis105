@@ -89,6 +89,12 @@ import, so the bookings link matches on it.
   (175 guests in the 150-seat Courtyard) and `SH-1052` (52 guests in the
   40-seat Meeting Room): a feasibility flag students can spot.
 
+* One pair of active bookings shares a space and a date: `SH-1011` and
+  `SH-1034`, both Confirmed in the Meeting Room on 2026-07-13. The export
+  has no start time, so the file cannot say whether they overlap. The lab
+  does not ask about it, and a student who spots it has read the calendar
+  well.
+
 ## Reproducibility
 
 Seeded synthetic data, base seed 105. The generator is

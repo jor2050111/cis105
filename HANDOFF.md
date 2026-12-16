@@ -1,10 +1,31 @@
 # CIS105 Textbook: Session Handoff
 
-**Last updated:** 2026-09-08 (rubric point-scale sweep)
+**Last updated:** 2026-12-16 (fact corrections, chapters 1 to 12)
 **Repo:** https://github.com/jor2050111/cis105
 **Live site:** https://jor2050111.github.io/cis105/
 **Task list:** CLAUDE_CODE_TASK_LIST_ID=cis105 (pinned in
 `/Users/vega/Documents/code/textbooks/cis105/.claude/settings.json`)
+
+## What was done (2026-12-15 and 2026-12-16): fact corrections
+
+The slide storyboards turned up dated, contradicted, and unsourced lines
+in the book. Each was checked before the edit. Chapters 1 to 9 and 12
+landed 2026-12-15 (commits `80706d6` to `15c65e0`). Chapters 10 and 11
+landed 2026-12-16:
+
+* **Chapter 10:** a read-only Airtable collaborator can open every table
+  in a base and download it, so the chapter, Try It 10.4, lab step 15, and
+  question 2 now offer a shared link to one view. The share steps use
+  Airtable's current button names. Lab step 14 names the Form view path.
+* **Chapter 11:** two phases tie for In Progress work, so Try It 11.1 and
+  lab step 5 ask which phase the project is in. Lab step 14 asks students
+  to judge the parallel run the tracker already shows (`T-137`). The 11.3
+  example is now a payroll office. Two unsourced claims are softened.
+* **Data:** the `T-140` note reads one week, which matches its dates. No
+  count changed. The chapter 10 generator now pins the one shared slot,
+  `SH-1011` and `SH-1034`, and the README explains it.
+* **Not tested by hand:** the Airtable steps in both labs come from its
+  help pages. Click through them once in a free class account.
 
 ## What was done (2026-09-08): rubric point-scale sweep
 

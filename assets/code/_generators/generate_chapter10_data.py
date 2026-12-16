@@ -32,6 +32,9 @@ Engineered properties (each verified by an assert below):
   exactly, so every price is explainable and the total is reproducible.
 * Exactly two bookings exceed their space's capacity (a feasibility flag
   students can spot), and all four booking statuses appear.
+* Exactly one pair of active bookings (Confirmed or Pending) shares a
+  space and a date, SH-1011 and SH-1034. Not planted, but pinned here so
+  the README stays true.
 
 Rebuild:  python3 assets/code/_generators/generate_chapter10_data.py
 """
@@ -332,6 +335,15 @@ def verify(customers, bookings, drift_id):
     overflow = [b["Booking ID"] for b in bookings
                 if b["Guest Count"] > SPACES[b["Space"]]["capacity"]]
     assert len(overflow) == 2, "exactly two capacity overflows"
+
+    # One same-space, same-date pair among active bookings.
+    slots = {}
+    for b in bookings:
+        if b["Status"] in ("Confirmed", "Pending"):
+            slots.setdefault((b["Space"], b["Event Date"]),
+                             []).append(b["Booking ID"])
+    shared = [ids for ids in slots.values() if len(ids) > 1]
+    assert shared == [["SH-1011", "SH-1034"]], "one shared slot"
 
     # All four statuses present.
     statuses = {b["Status"] for b in bookings}
