@@ -88,10 +88,10 @@ The six-part model earns its keep the moment something goes wrong. When an app m
 
 Suppose the pickup shelf at Desert Bloom holds the wrong drink under your name. Walk it:
 
-* **People?** Maybe a barista grabbed the wrong cup. Human error is the most common failure in any system.
+* **People?** Maybe a barista grabbed the wrong cup. Human error plays a part in many system failures, but it is rarely the whole story.
 * **Procedures?** Maybe two orders for "Alex" hit the shelf and the labeling procedure only uses first names. The rule failed, not the person.
 * **Software?** Maybe the app sent your customization to the register as a blank line. A defect, and only the developers can fix it.
-* **Hardware?** Maybe the register screen froze and the barista worked from memory.
+* **Hardware?** Maybe the register screen went dead and the barista worked from memory.
 * **Data?** Maybe your saved "usual" order was outdated, so the system did exactly what its records asked.
 * **Connectivity?** Maybe the order arrived late or incomplete because the shop's connection dropped mid-sale.
 
@@ -129,7 +129,7 @@ Which one is best? Wrong question, and this course will train you out of asking 
 
 Laptop ads now lean on a new label: the **AI PC**. The name marks a real change in the hardware. A conventional computer already has a processor to run your programs and a graphics chip to draw the screen. An AI PC adds a third worker, the **NPU** (neural processing unit), a chip built specifically for running AI features directly on the device.
 
-Why put AI on the device instead of on the Internet? Speed and privacy. A live captioning feature or a background-blur effect works faster when no round trip to a distant server is needed, and your data never leaves the machine. Chapter 5 opens the case and looks at all three chips properly. For now, when you see "AI PC," read "a computer with a chip dedicated to AI work."
+Why put AI on the device instead of on the Internet? Speed and privacy. A live captioning feature or a background-blur effect works faster when no round trip to a distant server is needed, and that work can happen without your data leaving the machine. Chapter 5 opens the case and looks at all three chips properly. For now, when you see "AI PC," read "a computer with a chip dedicated to AI work."
 
 ### Computers You Never See
 
@@ -226,8 +226,10 @@ Files announce their family in their names. A **file extension** is the short co
 announcement-letter.docx    Word document
 fall-sales.xlsx             Excel workbook of worksheets
 staff-training.pptx         PowerPoint presentation
-customer-orders.csv         plain table of comma-separated values
+customer-orders.csv         comma-separated values, a plain table Excel opens as a worksheet
 ```
+
+If your file names show no extension, Windows may be hiding it. Open File Explorer and choose View > Show > File name extensions.
 
 One habit now, gratitude later: give files descriptive names. Six months from now, `draft2-final-FINAL.docx` tells you nothing. `bloom-ahead-launch-letter.docx` tells you everything.
 
@@ -304,7 +306,7 @@ Open Word and start a blank document. Almost everything you need lives on the **
 * **Home** holds the everyday tools: font, size, bold, alignment, spacing, and Find and Replace.
 * **Insert** adds things to the document: page breaks, tables, pictures, and today's date.
 * **Layout** controls the page itself: margins, orientation, and columns.
-* **Review** holds **Editor**, Word's built-in spelling and grammar checker, which marks suspected errors as you type.
+* **Review** holds **Editor**, Word's built-in spelling and grammar checker, which marks suspected errors as you type. Your version may label the button Spelling & Grammar.
 
 Word saves files in the `.docx` format you met in Section 1.3. When Word is signed in to a Microsoft 365 account, AutoSave can store the file in the cloud and save every change as you make it. Wherever you save, the rule is the same: name the file descriptively the first time.
 
@@ -368,7 +370,7 @@ Editing is where a draft becomes a document, and Word gives you three tools for 
 
 **Find and Replace** (press ++ctrl+h++ on Windows, or use Edit > Find > Replace on a Mac) changes every occurrence of a phrase at once. When a business renames a product, one Replace All beats fifty careful re-readings, and it never misses one.
 
-**Editor** (on the Review tab) flags spelling and grammar problems and suggests fixes. Run it on everything you write. Then, and this is the professional habit, read the text once aloud anyway. Editor catches words spelled wrong. It is far weaker against words spelled correctly but used wrongly, and a letter that confuses "exited" with "excited" ships embarrassment at connection speed.
+**Editor** (on the Review tab) flags spelling and grammar problems and suggests fixes. Run it on everything you write. Then, and this is the professional habit, read the text once aloud anyway, slowly, checking what each word means. Editor catches words spelled wrong. It is far weaker against words spelled correctly but used wrongly, and a letter that thanks its loyal "costumers" instead of its "customers" ships embarrassment at connection speed.
 
 When the letter is final, deliver a **PDF**, a file format that locks your layout so the document looks the same on every device. Use File > Save As (or File > Export) and choose PDF. Send the PDF, keep the `.docx`: the PDF is for readers, the Word file is for the next edit.
 
@@ -382,7 +384,7 @@ Before anything leaves your hands, run the same short inspection professionals r
 * Names spelled correctly, starting with the recipient's. A misspelled name loses the reader in the first line.
 * The date is current and the placeholder text is gone. Search for `[` to catch forgotten placeholders fast.
 * One font family, one size for body text, emphasis used once or twice at most.
-* Editor has run, and you have read the text aloud once for the errors Editor cannot see.
+* Editor has run, and you have read the text aloud once, checking meaning, for the errors Editor can miss.
 * The file name is descriptive and professional, because the reader sees it in the email attachment line.
 * The version you send is the format the reader needs, usually PDF.
 
@@ -394,7 +396,7 @@ Six lines of checking cost about two minutes. A public mistake costs more, and u
 
 **Run:** Open a blank Word document, type the sentence exactly, and open Editor from the Review tab. Read what it flags and what it proposes. Delete the practice text afterward.
 
-**Explain:** In 1-2 sentences, explain what this tells you about the division of labor between Editor and you. Which of the two catches meaning?
+**Explain:** In 1-2 sentences, explain what this tells you about the division of labor between Editor and you. Which of the two catches meaning? Reading aloud will not expose this one, because "their" and "they're" sound the same. You have to ask what the word means.
 
 ### Quick Check 1.4 ✅
 

@@ -36,20 +36,20 @@ Chapter 1 called connectivity one of the six parts of every information system. 
 
 The Internet did not start as a business. It started in 1969 as ARPANET, a U.S. research network connecting a handful of university computers. Email arrived in 1971 and became the network's first hit application. For twenty years the network belonged to researchers, and almost nobody else knew it existed.
 
-The turn came in 1991, when Tim Berners-Lee invented the **World Wide Web** (the web). The web is a system of linked pages, reached through the Internet, that anyone can read with a browser and anyone can publish to. The Internet is the road system. The web is one kind of traffic on it, alongside email, streaming, gaming, and the app connections you used in Chapter 1. Keep the two terms separate and you will already be more precise than most headlines.
+The turn came in 1991, when the **World Wide Web** (the web) opened to the public. Tim Berners-Lee had proposed it in 1989 at CERN, a physics lab in Switzerland, and had it running by the end of 1990. The web is a system of linked pages, reached through the Internet, that anyone can read with a browser and anyone can publish to. The Internet is the road system. The web is one kind of traffic on it, alongside email, streaming, gaming, and the app connections you used in Chapter 1. Keep the two terms separate and you will already be more precise than most headlines.
 
-After the web, growth went vertical. Browsers made the web visual in the mid-1990s. Broadband made it fast in the 2000s. Smartphones put it in every pocket after 2007, and today roughly two thirds of humanity is online.
+After the web, growth went vertical. Browsers made the web visual in the mid-1990s. Broadband made it fast in the 2000s. Smartphones put it in every pocket after 2007, and by 2025 about three quarters of humanity was online.
 
 | Year | Milestone |
 | ---- | --------- |
 | 1969 | ARPANET connects its first computers |
 | 1971 | The first network email is sent |
-| 1991 | Tim Berners-Lee publishes the first web page |
+| 1991 | The World Wide Web opens to the public |
 | mid-1990s | Graphical browsers open the web to the public |
 | 2007 | Smartphones put the web in every pocket |
 | mid-2020s | AI answer engines join search engines as the web's front door |
 
-That is why this chapter's title calls the Internet a utility. Like power and water, it is infrastructure daily life assumes, and businesses that lose it stop working.
+That is why this section's title calls the Internet a utility. Like power and water, it is infrastructure daily life assumes, and businesses that lose it stop working.
 
 ### Nobody Owns It
 
@@ -142,7 +142,7 @@ Notice what a search engine hands you: a list of pages, with the judging left to
 
 Beside the ranked list, something new now answers in full sentences. An **answer engine** is AI software that composes a direct, conversational answer to your question instead of a list of pages. Some live inside search engines as AI answer boxes. Others are standalone chat tools. Under the hood sits a **large language model** (LLM), an AI system trained on enormous amounts of text that generates fluent language by predicting, word by word, what should come next.
 
-That design explains both the magic and the danger. The magic: an LLM can synthesize a readable answer from patterns across millions of pages, which beats opening ten links when you need orientation fast. The danger: it composes. It does not look truth up in a table. When the patterns run thin, it can produce a **hallucination**, a confident, fluent statement that happens to be false. The tone does not change when the facts do, and an answer engine also carries no publication date guarantee: it may describe last year's web.
+That design explains both the magic and the danger. The magic: an LLM can synthesize a readable answer from patterns across millions of pages, which beats opening ten links when you need orientation fast. The danger: it composes. It does not look truth up in a table. When the patterns run thin, it can produce a **hallucination**, a confident, fluent statement that happens to be false. The tone does not change when the facts do, and an answer engine also carries no publication date guarantee. Some search the live web as they answer. Others may describe last year's web.
 
 So match the tool to the job, the habit this course keeps drilling:
 
@@ -150,7 +150,7 @@ So match the tool to the job, the habit this course keeps drilling:
 | --- | ------------- | ------------- |
 | Hands you | A ranked list of pages | A composed answer |
 | Judging the source | You can, the pages are right there | Harder, the answer may cite loosely or not at all |
-| Freshness | Pages can be checked for dates | The model may describe last year's web |
+| Freshness | Pages can be checked for dates | Harder to tell, it may or may not have searched today's web |
 | Best for | Finding the source itself | Orientation, brainstorming, summaries |
 | Worst failure | A polished page that ranks well and lies | A hallucination delivered in perfect confidence |
 
@@ -229,7 +229,7 @@ Newer channels did not replace email. They took slices of the job. **Messaging**
 | Video call | The topic needs discussion, tone, or screens shared live | Meetings that should have been an email |
 | Document or memo | The findings must stand on their own and be filed | Nobody reads it if a one-line message would do |
 
-The rule of thumb: the more formal, consequential, or permanent the content, the further right on the table you go. Announcing the bean launch date to staff is a message. Reporting which AI claims survived fact-checking is a memo.
+The rule of thumb: the more formal, consequential, or permanent the content, the more it belongs in an email or a memo. Announcing the bean launch date to staff is a message. Reporting which AI claims survived fact-checking is a memo.
 
 Video calls deserve one more minute, because every field now interviews, trains, and meets on camera:
 
@@ -300,7 +300,7 @@ Businesses also sell to each other (Desert Bloom buys beans, cups, and machine p
 
 ### The Safe Transaction
 
-Sending a card number across a public network sounds reckless until you see the safeguards. The web's answer is **HTTPS**, the secure version of the web's delivery rules. The padlock icon beside the URL means the connection uses **encryption**: your data is scrambled in transit so eavesdroppers see gibberish instead of your card number.
+Sending a card number across a public network sounds reckless until you see the safeguards. The web's answer is **HTTPS**, the secure version of the web's delivery rules. Many browsers mark it with a padlock icon beside the URL. Chrome swapped its padlock for a settings icon in 2023, so click whichever one you see to check the connection. A secure connection uses **encryption**: your data is scrambled in transit so eavesdroppers see gibberish instead of your card number.
 
 Read that carefully, because it is one of the most misunderstood icons on the Internet. The padlock certifies the connection, not the seller. A scam site can use HTTPS, and most now do. The padlock means nobody can listen in while you send your card number, including while you send it to a thief.
 
@@ -341,7 +341,7 @@ Notice what just happened: the verification method you learned for claims works 
 
 ### Key Concepts
 
-* The Internet is the global network and its physical infrastructure. The web is one service on it: linked pages, born in 1991, delivered by request. Together they grew from a 1969 research project into infrastructure daily life assumes.
+* The Internet is the global network and its physical infrastructure. The web is one service on it: linked pages, open to the public since 1991, delivered by request. Together they grew from a 1969 research project into infrastructure daily life assumes.
 * A page arrives in five steps: address typed, name translated to a server's number, request sent, files returned, page rendered by the browser from HTML, the labeling language every page is written in.
 * Search engines index and rank pages, leaving judgment to you. Answer engines, powered by large language models, compose fluent answers that can hallucinate. Both are useful. Neither is a verdict.
 * Lateral reading is the verification method: pause, isolate the claim, leave the page, favor accountable and primary sources, and deliver a verdict. Confirmed, refuted, and unverified are all professional answers.
