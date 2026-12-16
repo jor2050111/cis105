@@ -154,7 +154,7 @@ A task that passes is a macro candidate. A task that fails the first test (the s
 
 ### Recording: Excel Writes the First Draft
 
-The **macro recorder** watches the commands you perform and writes each one down as code. You turn it on, do the task once, and stop it. From then on the whole routine replays in about a second. Two facts about the recorder will save you confusion later. It records the commands you complete and the cells you select, not your mouse travel or your scrolling. And it records locations exactly as you touched them. A macro recorded on rows 1 through 64 will happily do the same thing to any sheet you run it on, and only to those rows.
+The **macro recorder** watches the commands you perform and writes each one down as code. You turn it on, do the task once, and stop it. From then on the whole routine replays in about a second. Two facts about the recorder will save you confusion later. It records the commands you complete and the cells you select, not your mouse travel. (Excel may also write a line when you scroll, and you can safely delete it.) And it records locations exactly as you touched them. A macro recorded on rows 1 through 64 will happily do the same thing to any sheet you run it on, and only to those rows.
 
 Recorded macros need a home that can hold code. A regular `.xlsx` workbook cannot store macros at all. Saving your work as a **macro-enabled workbook**, the `.xlsm` format, keeps the code with the file, and Excel will warn you if a save is about to strip your macros out. The lab makes this the first thing you do, so twenty minutes of work never vanishes on the first save.
 
@@ -181,7 +181,7 @@ Sub FormatHeader()
 End Sub
 ```
 
-Read it like the plain sentences it almost is. Select cells A1 through J1. Make the selection's font bold. Then a block about the selection's interior, its fill, where the recorder wrote down six settings when you only chose one: the color. That verbosity is the recorder's signature. It records every default the dialog touched, not just your decision. Lines that begin with an apostrophe are **comments**, notes for humans that the computer skips, and the recorder starts every macro with a few. Your job when editing is to add the comment that matters, the WHY, the same documentation standard your labs have graded all term.
+Read it like the plain sentences it almost is. Select cells A1 through J1. Make the selection's font bold. Then a block about the selection's interior, its fill, where the recorder wrote down five settings when you only chose one: the color. That verbosity is the recorder's signature. It records every default the dialog touched, not just your decision. Lines that begin with an apostrophe are **comments**, notes for humans that the computer skips, and the recorder starts every macro with a few. Your job when editing is to add the comment that matters, the WHY, the same documentation standard your labs have graded all term.
 
 Once you can read a macro, you can edit one, and this is where VBA stops being a recording and starts being a language. Cleaned by hand, the same macro says only what you meant:
 
@@ -356,7 +356,7 @@ Answer from memory before checking back through the chapter.
 15. Read before you run: open `ai-macro-draft.txt`, read Renee's prompt and the assistant's draft, and write a one-line prediction in your note of what the draft will report on October's export.
 16. Establish ground truth with tools you trust, before the draft runs. The booking count is your Part 1 status-bar count minus the header: 63. For the money, click an empty cell beside the data on `OctoberExport`, in column L (try `L10`), and enter `=SUM(J2:J64)`, using the last data row you confirmed. Keep column A clean: the repair you will make later measures the data by column A, and a stray value there would poison it. Write both numbers in your note (you are looking for 63 bookings and $83,910).
 17. Run the draft against your ground truth. First click the `OctoberExport` sheet tab, because the draft reads whatever sheet is active, the lesson from Part 1. In the VBE, choose Insert > Module, paste the draft's code into the new module, click inside `SummarizeExport`, and run it (++f5++ or Run > Run Sub). It finishes with no error message, and its summary block appears beside the data: 60 bookings, $78,510, labeled September. Compare both numbers to your ground truth and record all four in your note (its count and total, your count and total). The gap: three bookings and $5,400, on a readout headed for Darnell's desk.
-18. Diagnose it. Reread the draft's code and Renee's prompt, and write the root cause in one sentence: where did the ranges `A2:A61` and `J2:J61` come from, and what changed between September and October? Which of the two error kinds is this, given that nothing crashed?
+18. Diagnose it. Reread the draft's code and Renee's prompt, and write the root cause in one sentence that quotes the exact words in her prompt that caused the miss. Then name the three Booking IDs the draft skipped. Which of the two error kinds is this, given that nothing crashed?
 19. Repair it durably. A quick fix (typing 64 where 61 was) would break again in November, so make the repair that asks the sheet instead of assuming. Your repaired procedure should match this shape, with the label freed from any month:
 
     ```vba

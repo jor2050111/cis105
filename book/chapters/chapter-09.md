@@ -181,7 +181,7 @@ Drag Location to Rows and Line Total to Values, and Maya's first question is ans
 
 Three details make pivot output professional. Values default to SUM for numbers. Value Field Settings changes the math (COUNT for how many, AVERAGE for typical size) and sets the number format, so revenue reads as currency. Row labels sort A to Z by default, and More Sort Options under their header arrow re-sorts them by value, largest first. And the whole thing rebuilds when you drag differently: swap Location for Category and the same seconds produce June by product family. That swap is why analysts say "pivot": same data, new angle, no formulas written.
 
-Two behaviors of pivot tables surprise everyone once, so meet them here. First, a pivot table is a view. It changes nothing in your data, exactly like Chapter 6's filters. Double-click any number in it and Excel opens a new sheet holding the exact source rows behind that number. That is Section 9.2's drill down as a literal double-click. Second, a pivot table does not watch its source. Edit a value it summarizes (a line total, say) and the pivot holds its old answer until you right-click it and choose Refresh. The live-grid rule from Chapter 6 has this one exception, and analysts who forget it present stale numbers with fresh confidence.
+Two behaviors of pivot tables surprise everyone once, so meet them here. First, a pivot table is a view. It changes nothing in your data, exactly like Chapter 6's filters. Double-click any number in it and Excel opens a new sheet holding the exact source rows behind that number. That is Section 9.2's drill down as a literal double-click. Second, do not count on a pivot table to watch its source. Edit a value it summarizes (a line total, say) and many versions of Excel hold the old answer until you right-click the pivot and choose Refresh. Some newer versions can refresh a pivot for you, but the next computer to open your file may not. The live-grid rule from Chapter 6 has this one exception, and analysts who forget it present stale numbers with fresh confidence.
 
 ### Honest Denominators, One More Time
 
@@ -199,15 +199,15 @@ Pivots make totals effortless, and totals invite the Chapter 7 mistake at a new 
 
 **Predict:** Still in the device file, with your pivot showing average prices: you will raise Stone Tower's price by $100 in the source data. Commit a prediction in writing: does the Desktop average in the pivot change by itself?
 
-**Run:** Change the price, watch the pivot, then right-click the pivot and choose Refresh. Undo everything after (++ctrl+z++ or ++cmd+z++ works in reverse order).
+**Run:** Change the price, watch the pivot, then right-click the pivot and choose Refresh. (If the average moved before you touched Refresh, your version updates new pivots for you.) Undo everything after (++ctrl+z++ or ++cmd+z++ works in reverse order).
 
-**Explain:** In 1-2 sentences, state the rule this proves and the habit it demands before you ever present pivot numbers.
+**Explain:** In 1-2 sentences, state what your pivot did and the habit that keeps you safe in any version before you present pivot numbers.
 
 ### Quick Check 9.4 ✅
 
 1. Choose the tool for each job: sort, filter, pivot table, or a combination. The jobs: the single biggest sale in the file, June revenue for every category at every location in one view, and only the Campus merch rows.
 2. A teammate panics: "your pivot deleted the other columns!" Reassure them in two sentences using the view idea, and name the double-click that proves the source rows still exist.
-3. Your pivot says a category totals $995.75. A colleague corrects three of that category's line totals in the source sheet. State what the pivot shows now, why, and the exact move that fixes it.
+3. Your version of Excel waits for you to refresh a pivot. The pivot says a category totals $995.75, and then a colleague corrects three of that category's line totals in the source sheet. State what the pivot shows now, why, and the exact move that fixes it.
 
 ---
 
@@ -218,7 +218,7 @@ Pivots make totals effortless, and totals invite the Chapter 7 mistake at a new 
 * Information needs an altitude. Functions (operations, marketing, accounting, HR, IT) each ask their own questions of the same data. Management levels need less detail as decisions get bigger. Supervisors run the day on specifics, middle managers run the month on summaries, and top management runs the years on trends. Summarizing upward is attention arithmetic, not dumbing down.
 * Data climbs a ladder of systems. Transaction processing systems capture every event completely and never summarize. Management information systems turn transactions into routine summaries. Decision support systems host the what-ifs (a skilled spreadsheet is one). Business intelligence names the whole practice, and drilling down walks a summary back to its receipts. Summaries are only as honest as the transactions beneath them.
 * The modern front end is the dashboard, charts doing full-time work, and the AI agent, a large language model connected to company data that answers questions in plain language. Both inherit old obligations: dashboards obey chart ethics and deserve source questions, and agents hallucinate, so their answers are drafts to verify against the data. Department by department, software absorbed the recording and the judgment stayed human.
-* The pivot table is the self-serve summary rung: drag fields to Rows, Columns, Values, and Filters, and the grid groups and totals in seconds. It is a view: nothing in the source changes, and a double-click drills down to the rows behind any number. It does not refresh itself (right-click > Refresh before presenting). And its totals still need honest denominators: divide unequal groups by their day counts before comparing.
+* The pivot table is the self-serve summary rung: drag fields to Rows, Columns, Values, and Filters, and the grid groups and totals in seconds. It is a view: nothing in the source changes, and a double-click drills down to the rows behind any number. Not every version of Excel refreshes it for you, so right-click > Refresh before presenting. And its totals still need honest denominators: divide unequal groups by their day counts before comparing.
 
 ### Key Terms
 
@@ -266,7 +266,7 @@ Answer from memory before checking back through the chapter.
 7. Pivot the same data a second way: drag Location out of Rows and Category in. Sort the rows largest-first by revenue (the Row Labels arrow > More Sort Options, or right-click a value > Sort). Record the top category and its total, and notice what a Phoenix June does to the hot-versus-cold contest.
 8. Add Count of Order ID to Values alongside the revenue. Two columns now describe each category: how much money, and how many line items. Note the category that is small in count but large per line. Merch sells rarely and dearly, and your two value columns just proved it.
 9. Prove the view rule: double-click the Campus revenue number in your first pivot layout (rebuild it with Location in Rows if needed). Excel opens a sheet of exactly the Campus rows behind that number. That is drill down as a double-click. Delete the drill-down sheet after you look.
-10. Prove the refresh rule: in the `Sales` table, find any Merch line and raise its Line Total by $10, typing over the value (call it a corrected transaction). Watch the pivot hold its old totals, right-click the pivot and choose Refresh, and watch Merch move. Then undo your change (++ctrl+z++ or ++cmd+z++) and Refresh again.
+10. Prove the refresh rule: in the `Sales` table, find any Merch line and raise its Line Total by $10, typing over the value (call it a corrected transaction). Look at the pivot. If it still shows the old Merch total, right-click it, choose Refresh, and watch Merch move. If Merch already moved, your version refreshed it for you. Then undo your change (++ctrl+z++ or ++cmd+z++) and Refresh again.
 
 ### Part 3: Extension (Aligns with Objectives 9.2 and 9.1)
 

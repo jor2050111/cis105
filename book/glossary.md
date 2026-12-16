@@ -309,7 +309,7 @@ Ethernet
 :   The wired networking standard inside buildings: a cheap cable that gives a desk, printer, or console a fast, steady connection with nothing shared over the air.
 
 e-waste
-:   Discarded electronics, the world's fastest-growing household waste stream. Retired devices belong with certified recyclers, wiped first, not in drawers or landfills.
+:   Discarded electronics, one of the world's fastest-growing waste streams. Retired devices belong with certified recyclers, wiped first, not in drawers or landfills.
 
 Excel table
 :   A formatted, named block of worksheet data whose headers carry sort and filter arrows and stay locked to their columns. Created with Home > Format as Table.
@@ -661,7 +661,7 @@ pitch deck
 :   A short presentation built to sell an idea: a business, a project, or a budget request.
 
 pivot table
-:   A summary table the spreadsheet assembles for you: drag fields into Rows, Columns, Values, and Filters, and it groups and totals every row in seconds. A view of the data, refreshed on request. Excel spells it PivotTable.
+:   A summary table the spreadsheet assembles for you: drag fields into Rows, Columns, Values, and Filters, and it groups and totals every row in seconds. A view of the data that may need a refresh after the data changes. Excel spells it PivotTable.
 
 pixel
 :   One tiny dot of color in a display or image. Resolution counts them.
