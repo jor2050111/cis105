@@ -15,7 +15,7 @@ Starter files for Skills Lab 4A. Work at the extracted `cis105` root and load fi
 
 ## Cast notes
 
-Saguaro Hall is the community event venue in the course's recurring cast, managed by Darnell Brooks. The partner slide references Desert Bloom Coffee (Chapters 1-2), the campus bookstore (Chapter 3), and Cactus Wren Repair (introduced in Chapter 5).
+Saguaro Hall is the community event venue in the course's recurring cast, managed by Amari Brooks. The partner slide references Desert Bloom Coffee (Chapters 1-2), the campus bookstore (Chapter 3), and Cactus Wren Repair (introduced in Chapter 5).
 
 ## Source and license
 

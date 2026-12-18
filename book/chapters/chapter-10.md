@@ -1,10 +1,10 @@
 # Chapter 10: Where Data Lives: Tables, Records, and Relationships
 
-Darnell Brooks runs Saguaro Hall, the downtown Phoenix event venue you met in Chapter 4. This week a problem arrived that no update notice could explain. He went to call the City of Phoenix Parks contact, pulled their number off a recent booking, and reached a dead line. He tried again from an older booking, and a different number rang through. Same client, two phone numbers, both living in his own records. One of them is wrong, and the export from his booking system will not tell him which.
+Amari Brooks runs Saguaro Hall, the downtown Phoenix event venue you met in Chapter 4. This week a problem arrived that no update notice could explain. He went to call the City of Phoenix Parks contact, pulled their number off a recent booking, and reached a dead line. He tried again from an older booking, and a different number rang through. Same client, two phone numbers, both living in his own records. One of them is wrong, and the export from his booking system will not tell him which.
 
-Look at why this happened, because it is the whole chapter in one mistake. Darnell's booking system hands him a flat table: one row per booking, and every row repeats the client's name, email, and phone. The City of Phoenix Parks has booked Saguaro Hall six times, so their phone number sits in his file six times. Type it once by hand, on one booking, and now the file disagrees with itself. The data did not break. The design did. A fact that should live in one place was copied into six, and copies drift.
+Look at why this happened, because it is the whole chapter in one mistake. Amari's booking system hands him a flat table: one row per booking, and every row repeats the client's name, email, and phone. The City of Phoenix Parks has booked Saguaro Hall six times, so their phone number sits in his file six times. Type it once by hand, on one booking, and now the file disagrees with itself. The data did not break. The design did. A fact that should live in one place was copied into six, and copies drift.
 
-This chapter is about the place data lives when it is built to stay honest. Chapter 9 left you with hundreds of records, each one a set of fields holding exactly one fact, and promised to show you where records like that belong. Here it is: the database. You will learn how a database organizes data into fields, records, tables, and the relationships that let tables link without repeating themselves. Then the Skills Lab thread turns. Airtable arrives, and the bookings behind Saguaro Hall's calendar, a thread running since Chapter 4, become a connected base you design yourself. By the end, Darnell's phone problem cannot happen, because the phone will live in one place, and you will have built it.
+This chapter is about the place data lives when it is built to stay honest. Chapter 9 left you with hundreds of records, each one a set of fields holding exactly one fact, and promised to show you where records like that belong. Here it is: the database. You will learn how a database organizes data into fields, records, tables, and the relationships that let tables link without repeating themselves. Then the Skills Lab thread turns. Airtable arrives, and the bookings behind Saguaro Hall's calendar, a thread running since Chapter 4, become a connected base you design yourself. By the end, Amari's phone problem cannot happen, because the phone will live in one place, and you will have built it.
 
 ## Module Overview 🧭
 
@@ -74,19 +74,19 @@ Chapter 1 flagged one more difference and promised this chapter would examine it
 
 ## 10.2 Keys and the End of Duplication
 
-Now name Darnell's problem precisely and fix it for good. His flat export copies each customer's contact details onto every booking. The City of Phoenix Parks email and phone appear six times, once per booking, and the moment one copy changes, the copies disagree. Booking `SH-1005` says one thing, the client's five other bookings say another, and a confirmation call goes nowhere. Repeated data is not just wasteful. It rots.
+Now name Amari's problem precisely and fix it for good. His flat export copies each customer's contact details onto every booking. The City of Phoenix Parks email and phone appear six times, once per booking, and the moment one copy changes, the copies disagree. Booking `SH-1005` says one thing, the client's five other bookings say another, and a confirmation call goes nowhere. Repeated data is not just wasteful. It rots.
 
 ### The Key That Names a Record
 
 Before two tables can connect, each record needs a stable handle. A **primary key** is a field whose value is unique for every record and never changes, so it can stand in for the whole record. Saguaro Hall's Booking ID does this job: `SH-1005` points to exactly one booking, today and next year.
 
-New database builders reach for the wrong handle constantly, so be deliberate. A name is a bad key: two clients can share one, and people change their names. A row's position is worse, because sorting moves it. Even a phone number fails, as Darnell just learned, because it changes and can be mistyped. A good key is unique, stable, and meaningless enough that nothing makes it change. That is why systems mint IDs like `SH-1005` or `DB-1041` instead of trusting a name.
+New database builders reach for the wrong handle constantly, so be deliberate. A name is a bad key: two clients can share one, and people change their names. A row's position is worse, because sorting moves it. Even a phone number fails, as Amari just learned, because it changes and can be mistyped. A good key is unique, stable, and meaningless enough that nothing makes it change. That is why systems mint IDs like `SH-1005` or `DB-1041` instead of trusting a name.
 
 ### The Link That Replaces the Copy
 
 Here is the move that ends the drift. Instead of copying the customer onto every booking, store each customer once, in their own table, and have each booking **point** to the right customer. That pointer is a **foreign key**: a field in one table that holds the key of a record in another table. Airtable builds it for you with a field type called a **linked record**, and the connection it creates between two tables is a **relationship**.
 
-The difference between a copy and a pointer is the difference between Darnell's bad week and a clean base. A copy is frozen at the moment you typed it, and it goes stale in silence. A pointer always reads the live customer record, so you fix the phone number once, in the Customers table, and all six bookings lead to the corrected number. Chapter 9 warned that a summary is only as honest as the transactions beneath it. This is the same truth one floor down: a booking is only as honest as the customer data it points to, and pointing beats copying every time.
+The difference between a copy and a pointer is the difference between Amari's bad week and a clean base. A copy is frozen at the moment you typed it, and it goes stale in silence. A pointer always reads the live customer record, so you fix the phone number once, in the Customers table, and all six bookings lead to the corrected number. Chapter 9 warned that a summary is only as honest as the transactions beneath it. This is the same truth one floor down: a booking is only as honest as the customer data it points to, and pointing beats copying every time.
 
 Most business relationships have a shape worth naming: **one-to-many**. One customer has many bookings. One student has many enrollments. One product appears on many orders. The "one" side stores each fact once, and the "many" side points back. Organizing tables this way, so each fact lives in exactly one place, is called **normalization**. You do not need the full theory to use the habit: when a fact repeats, give it its own table and link to it.
 
@@ -104,8 +104,8 @@ Chapter 3 promised that a database answers questions like "which customers order
 
 ### Quick Check 10.2 ✅
 
-1. Darnell suggests using the client's organization name as the key that links bookings to customers. Give one reason a name makes a poor primary key, and name a better choice from the booking data.
-2. Explain the difference between copying a customer's phone onto a booking and pointing to it with a linked record. Which one prevents the drift Darnell hit, and why?
+1. Amari suggests using the client's organization name as the key that links bookings to customers. Give one reason a name makes a poor primary key, and name a better choice from the booking data.
+2. Explain the difference between copying a customer's phone onto a booking and pointing to it with a linked record. Which one prevents the drift Amari hit, and why?
 3. A field repeats the same supplier address on 40 product rows. Name the design fix in one sentence, using the words table and relationship.
 
 ---
@@ -126,7 +126,7 @@ The word **query** sounds like code, and it scares people off. It should not. A 
 
 Chapter 6 let you sort and filter a device sheet and called it the first taste of the database questions this chapter asks properly. Here is the proper version. A **view** is a saved lens on a table: a chosen filter, sort, grouping, and set of visible fields. The records underneath never change. Filter the Bookings table to Status is Pending and you see 12 bookings, but you deleted nothing. Clear the filter and all 60 return. This is Chapter 6's rule, promoted: the data does not change, only your window onto it.
 
-A database beats a spreadsheet here in a way that matters at work. Many people can hold different views of the same table at the same time. Darnell keeps a Pending view for follow-ups, the events coordinator keeps a view grouped by space, and a client sees only a calendar. One set of records, many lenses, all live. Airtable's free plan gives you several view types to build from: Grid, Calendar, Kanban, Gallery, and Form. You will build four of them in the lab.
+A database beats a spreadsheet here in a way that matters at work. Many people can hold different views of the same table at the same time. Amari keeps a Pending view for follow-ups, the events coordinator keeps a view grouped by space, and a client sees only a calendar. One set of records, many lenses, all live. Airtable's free plan gives you several view types to build from: Grid, Calendar, Kanban, Gallery, and Form. You will build four of them in the lab.
 
 ### Now, or on a Schedule
 
@@ -156,7 +156,7 @@ A database is a pile of other people's information, gathered in one place and ea
 
 ### Least Power, One Floor Down
 
-Chapter 8 built a whole defense on one idea: give each account the least power that does its job, so a mistake or a bad click stays small. That principle scales straight into the database. Not everyone who touches Saguaro Hall's base should be able to do everything to it. Darnell's two weekend front-desk hires need to read the day's bookings, not export the entire customer list. A volunteer setting up chairs needs nothing at all.
+Chapter 8 built a whole defense on one idea: give each account the least power that does its job, so a mistake or a bad click stays small. That principle scales straight into the database. Not everyone who touches Saguaro Hall's base should be able to do everything to it. Amari's two weekend front-desk hires need to read the day's bookings, not export the entire customer list. A volunteer setting up chairs needs nothing at all.
 
 A DBMS enforces this through **access control**: rules that decide who may see or change which data. Airtable offers levels you can match to the job. A creator builds and restructures. An editor changes records. A commenter can only discuss. A read-only collaborator looks but cannot touch.
 
@@ -171,11 +171,11 @@ Chapter 9 gave you a phrase: garbage in, garbage up the ladder. **Data validatio
 
 ### The Base Under the Robot
 
-Chapter 9 introduced the AI agent, software that reads a company's data and drafts answers in plain language. Now you can see what it stands on. An agent is only as good as the database beneath it. Point one at a clean, connected base with honest types and clear relationships, and it can answer "which client should we call back first?" well. Point the same agent at Darnell's flat export, with its drifted phones and its facts copied six ways, and it will answer with confidence and be wrong, because it inherited the mess. Every AI tool this term sits on a database. The quality of the base decides the quality of the answer, which means the design work in this chapter is the groundwork the smartest tool cannot skip.
+Chapter 9 introduced the AI agent, software that reads a company's data and drafts answers in plain language. Now you can see what it stands on. An agent is only as good as the database beneath it. Point one at a clean, connected base with honest types and clear relationships, and it can answer "which client should we call back first?" well. Point the same agent at Amari's flat export, with its drifted phones and its facts copied six ways, and it will answer with confidence and be wrong, because it inherited the mess. Every AI tool this term sits on a database. The quality of the base decides the quality of the answer, which means the design work in this chapter is the groundwork the smartest tool cannot skip.
 
 ### Try It Yourself 10.4: Assign the Least Power 🛠️
 
-**Predict:** Three people touch Saguaro Hall's base: Darnell (the manager), a weekend front-desk hire who checks in guests, and an event client who wants to request a date. Predict in writing which Airtable access each should get: creator, editor, read-only collaborator, a shared link to one view, or a form only.
+**Predict:** Three people touch Saguaro Hall's base: Amari (the manager), a weekend front-desk hire who checks in guests, and an event client who wants to request a date. Predict in writing which Airtable access each should get: creator, editor, read-only collaborator, a shared link to one view, or a form only.
 
 **Run:** Open Airtable's Share menu, or its documentation on collaborator permissions, and read what each level can do. Look for one fact in particular: which tables a read-only collaborator can open and download. Check your three guesses against the real capabilities, and correct any that handed out too much power.
 
@@ -221,11 +221,11 @@ Answer from memory before checking back through the chapter.
 
 ## 10.6 Skills Lab 10A: From CSV to Connected Base
 
-**Goal:** Turn Saguaro Hall's flat booking export into a connected two-table base where each fact lives once, then use it to answer Darnell's real questions and defend who is allowed to see what.
+**Goal:** Turn Saguaro Hall's flat booking export into a connected two-table base where each fact lives once, then use it to answer Amari's real questions and defend who is allowed to see what.
 
 **Dataset or starter files:** Two provided files in `assets/code/chapter-10/` from the course data pack. `saguaro-bookings.csv` holds 60 event bookings across 13 fields. `saguaro-customers.csv` holds 24 organizations, the clean contact list the bookings will link to. The folder README is the data dictionary. Download the data pack from Canvas, extract it, and import the files from the extracted `cis105` root. You will import the provided files, never retype them.
 
-**Scenario:** Darnell's booking system exports a flat table that copies every customer's contact details onto every booking, which is how one client's phone number came to disagree with itself. You will rebuild his data as a connected base: bookings in one table, customers in another, joined by a relationship, so a fact fixed once is fixed everywhere. Then you will build the views he needs and decide who gets which keys.
+**Scenario:** Amari's booking system exports a flat table that copies every customer's contact details onto every booking, which is how one client's phone number came to disagree with itself. You will rebuild his data as a connected base: bookings in one table, customers in another, joined by a relationship, so a fact fixed once is fixed everywhere. Then you will build the views he needs and decide who gets which keys.
 
 !!! note
     This lab uses Airtable, this course's database tool, in any modern browser. Creating an Airtable account is free and needs no credit card, the same way your Microsoft 365 account is free through the college. Everything below stays inside Airtable's free plan. Nothing here requires a paid feature or an AI subscription.
@@ -248,11 +248,11 @@ Answer from memory before checking back through the chapter.
 
 ### Part 3: Extension (Aligns with Objectives 10.2 and 10.3)
 
-11. Build the views Darnell runs his week on. Create a Grid view filtered to Status is Pending (record the count), a second Grid view grouped by Space, and a Calendar view on Event Date so the month's bookings show on a calendar.
+11. Build the views Amari runs his week on. Create a Grid view filtered to Status is Pending (record the count), a second Grid view grouped by Space, and a Calendar view on Event Date so the month's bookings show on a calendar.
 12. Add a Kanban view with Status as the stacking field, so bookings move through Confirmed, Pending, Completed, and Cancelled columns like cards. Note how a view rearranges the same records without changing them.
 13. Flag the over-capacity bookings. Filter one space at a time and look for a Guest Count larger than that space holds (the Meeting Room seats 40, the Courtyard 150, the Main Hall 300). Two bookings break the rule. Record their Booking IDs, and note each one's Status: one was Cancelled, and one was Completed. Decide which is the real warning.
 14. Set up honest intake. In the Bookings table's view sidebar, create a Form view for a client to request a date. (Airtable also offers a newer form builder. Either one works for this lab.) Include only the fields an outsider should fill: event date, space, event type, guest count, and hours. Leave the linked Organization field off the form, because on a form a linked field lets an outsider search your customer list, the opposite of least privilege. Add one plain text field for the client to type their organization name instead. This is least privilege built into a screen.
-15. Write the access plan. In a short document, name the Airtable access you would give each of three people: Darnell, a weekend front-desk hire, and an event client. Choose from a collaborator level, a shared link to one view, or a form. Check every table a level can open before you assign it. Justify each in one sentence against the least-privilege principle.
+15. Write the access plan. In a short document, name the Airtable access you would give each of three people: Amari, a weekend front-desk hire, and an event client. Choose from a collaborator level, a shared link to one view, or a form. Check every table a level can open before you assign it. Justify each in one sentence against the least-privilege principle.
 16. Assemble your deliverable (see Submission) with your share link, three screenshots, and your written answers.
 
 ### Questions & Analysis 🤔
@@ -260,7 +260,7 @@ Answer from memory before checking back through the chapter.
 Answer both questions in your submission document. These answers carry significant rubric weight.
 
 1. The flat export copied each customer's phone onto every booking, and one copy, `SH-1005`, drifted to a wrong number. Using your connected base, explain why storing the phone once in the Customers table makes that class of error impossible. Name one other field in the original booking export that was needlessly copied and belonged in Customers. Close with the one-sentence rule you would give any team about where a fact should live.
-2. Darnell wants his two weekend front-desk hires to check the day's bookings but never see or export the full customer contact list, and he wants event clients to request their own dates. Assign each of the three roles (front-desk hire, event client, and Darnell himself) a collaborator level, a shared link to one view, or a form. Justify each choice against the least-privilege principle from Chapter 8. Then name one privacy risk that remains even after your permissions are set correctly.
+2. Amari wants his two weekend front-desk hires to check the day's bookings but never see or export the full customer contact list, and he wants event clients to request their own dates. Assign each of the three roles (front-desk hire, event client, and Amari himself) a collaborator level, a shared link to one view, or a form. Justify each choice against the least-privilege principle from Chapter 8. Then name one privacy risk that remains even after your permissions are set correctly.
 
 **Submission:** Submit one PDF named `skills-lab-10a-lastname.pdf`. It contains, in order: a read-only share link to your `Bookings` grid view, then three screenshots, then your access plan, then your two Questions and Analysis answers. To get the link, open that view and choose Share and sync, then Create link to view, then Copy link. The three screenshots are the City of Phoenix Parks customer record showing its six linked bookings, one Part 3 view of your choice, and your Form. Because the base lives in the cloud, the link is the file, which is the Chapter 1 trade made concrete. Use your own last name in the file name.
 

@@ -1,6 +1,6 @@
 # Chapter 4: What Makes Your Device Run: Operating Systems and Utilities
 
-Darnell Brooks manages Saguaro Hall, a community event venue in downtown Phoenix. On the morning of a 200-guest quinceañera, his front-desk computer decides it is time to talk. An update notice fills the screen. The booking calendar sits behind it, a client is on the phone, and Darnell asks the question half the working world has asked: "Can I just make these go away forever?" It sounds like a small preference. It is a decision about the most important software he owns, and by the end of this chapter you will be able to give him a better answer than "click Later."
+Amari Brooks manages Saguaro Hall, a community event venue in downtown Phoenix. On the morning of a 200-guest quinceañera, his front-desk computer decides it is time to talk. An update notice fills the screen. The booking calendar sits behind it, a client is on the phone, and Amari asks the question half the working world has asked: "Can I just make these go away forever?" It sounds like a small preference. It is a decision about the most important software he owns, and by the end of this chapter you will be able to give him a better answer than "click Later."
 
 Chapter 1 sorted all software into two layers and promised each layer its own chapter. Chapter 3 covered the top layer, the applications you choose. This chapter goes underneath, to the **operating system** (OS), the program that starts the machine, manages its hardware, and launches everything else. You never open the OS the way you open Word. Yet it decides which apps you can run, how many run at once, and how long your machine stays safe. Lately it also decides what an AI assistant built into the computer is allowed to see. Every major in this room inherits those decisions the moment they touch a work machine.
 
@@ -100,7 +100,7 @@ The landlord also keeps a guest register. A **user account** is the OS's record 
 
 Accounts come in ranks, and the ranks are a safety feature. An **administrator account** can install software, change system settings, and create other accounts. A standard account can use the machine but not rewire it. The professional pattern puts daily work in standard accounts and saves the administrator sign-in for deliberate changes, because malware that lands in a standard account inherits that account's limits.
 
-Run the pattern on Saguaro Hall's front desk. Two part-time staff check guests in, pull up bookings, and print contracts. None of that needs the power to install software, so their accounts should be standard ones. Darnell keeps the one administrator account for himself, for update approvals and new software. Now a bad click by a Saturday hire cannot install anything. The six-questions habit gets a head start too: when something changed on the machine, the list of accounts that could have changed it has one name on it. Chapter 8 builds a whole defense on this idea of least necessary power.
+Run the pattern on Saguaro Hall's front desk. Two part-time staff check guests in, pull up bookings, and print contracts. None of that needs the power to install software, so their accounts should be standard ones. Amari keeps the one administrator account for himself, for update approvals and new software. Now a bad click by a Saturday hire cannot install anything. The six-questions habit gets a head start too: when something changed on the machine, the list of accounts that could have changed it has one name on it. Chapter 8 builds a whole defense on this idea of least necessary power.
 
 ### Reading the Gauges
 
@@ -139,7 +139,7 @@ Each of the OS's jobs also has a signature failure, and matching symptom to job 
 
 1. Put these boot events in order from memory: the OS core loads into memory, firmware checks the hardware, the sign-in screen appears, drivers and services start, power reaches the firmware chip.
 2. A classmate's laptop crawls every Friday afternoon but runs fine Monday morning after the weekend shutdown. Using this section's resource story, explain the pattern in two sentences.
-3. Saguaro Hall hires two part-time staff for the front desk. Explain why they should get standard accounts while only Darnell's account can install software, and name the OS job that makes the separation possible.
+3. Saguaro Hall hires two part-time staff for the front desk. Explain why they should get standard accounts while only Amari's account can install software, and name the OS job that makes the separation possible.
 
 ---
 
@@ -274,11 +274,11 @@ Updates end eventually. Every OS version has an **end of support** date, after w
 
 Phones reach the same cliff sooner than most owners expect. A phone that still takes photos and still holds a charge can already be past its patch window, and it becomes the softest target its owner carries. That is why Section 4.2 told you to read support policies before buying: the support window, not the battery, decides a device's safe working life.
 
-So here is the answer this chapter owes Darnell, in policy form:
+So here is the answer this chapter owes Amari, in policy form:
 
 * **Leave automatic updates on**, on the computer and the phone. The interruptions are the cost. The unpatched gap is the risk, and the risk compounds.
 * **Restart when asked**, because many patches only finish installing during the reboot the machine has been requesting for a week.
-* **Time it, do not skip it.** Both major systems let you set active hours or schedule the restart for tonight. "Later today" is a fine answer. "Never" is not one of the options, whatever the button seems to promise. (That is the real answer to the notice that ambushed Darnell in this chapter's opening: schedule it for closing time, and stop meeting it at 9 a.m.)
+* **Time it, do not skip it.** Both major systems let you set active hours or schedule the restart for tonight. "Later today" is a fine answer. "Never" is not one of the options, whatever the button seems to promise. (That is the real answer to the notice that ambushed Amari in this chapter's opening: schedule it for closing time, and stop meeting it at 9 a.m.)
 * **Know your end-of-support dates.** When the OS on a machine you rely on has one coming, the replacement plan starts then, not after.
 
 The one legitimate exception proves the rule: businesses running critical systems sometimes hold a new update briefly and test it on one machine first, because a rare bad update can break a workflow. Notice what that exception is: a plan for installing updates carefully. It is never a plan for skipping them.
@@ -319,14 +319,14 @@ There is no universally right answer, and that is the point. A student's laptop 
 ### Quick Check 4.3 ✅
 
 1. A patch shipped yesterday. Rank these three machines by risk: one that installed it, one that has not yet, and one running a version past its end of support. Defend your top pick.
-2. A pop-up on the venue's computer counts "312 critical errors" and offers a free scan. Using this section and Chapter 2's verification habit, write the two-step response you would give Darnell.
+2. A pop-up on the venue's computer counts "312 critical errors" and offers a free scan. Using this section and Chapter 2's verification habit, write the two-step response you would give Amari.
 3. A friend enables an assistant feature that summarizes whatever is on screen, reasoning "it is built into the OS, so it must be private." Repair that reasoning in one sentence using the two questions.
 
 ---
 
 ## 4.4 From Outline to Stage: Slides That Support a Speaker
 
-The Skills Lab thread now changes tools. You spent three chapters making documents that readers process alone, at their own speed. A presentation is the opposite instrument: a live audience, your voice carrying the content, and slides on a screen behind you. Darnell has five minutes at a Phoenix small-business showcase to pitch Saguaro Hall to the room, and his approved outline is in your data pack. This section teaches what makes slides work, and the fastest professional route from an outline to a deck.
+The Skills Lab thread now changes tools. You spent three chapters making documents that readers process alone, at their own speed. A presentation is the opposite instrument: a live audience, your voice carrying the content, and slides on a screen behind you. Amari has five minutes at a Phoenix small-business showcase to pitch Saguaro Hall to the room, and his approved outline is in your data pack. This section teaches what makes slides work, and the fastest professional route from an outline to a deck.
 
 ### What a Slide Is For
 
@@ -349,7 +349,7 @@ theater, classroom, open floor: our staff rearranges it for
 you, same-day."
 ```
 
-Notice what the notes did in that example. They are not a copy of the bullet, and they are not an essay. They are the spoken sentence, written the way a person talks, with the detail the slide dropped. The lab will ask you to write notes "in Darnell's voice," and this is the assignment. Read your slide, then write what Darnell would say while it is on screen, in two or three speakable sentences.
+Notice what the notes did in that example. They are not a copy of the bullet, and they are not an essay. They are the spoken sentence, written the way a person talks, with the detail the slide dropped. The lab will ask you to write notes "in Amari's voice," and this is the assignment. Read your slide, then write what Amari would say while it is on screen, in two or three speakable sentences.
 
 ### The Shape of a Pitch
 
@@ -461,7 +461,7 @@ Answer from memory before checking back through the chapter.
 
 **Dataset or starter files:** Two provided files in `assets/code/chapter-04/` from the course data pack, carrying identical content: `pitch-outline.docx` (import this on Windows) and `pitch-outline.rtf` (PowerPoint for Mac imports outlines only from this format). The outline uses Heading 1 for slide titles and Heading 2 for bullets, the Chapter 3 styles you already know. Download the data pack from Canvas, extract it, and work at the extracted `cis105` root. You will import the provided content, never retype it.
 
-**Scenario:** Darnell Brooks, general manager of Saguaro Hall, has five minutes at a Phoenix small-business showcase to convince event planners and local owners to book the venue. He has approved the outline's content, so the words are settled. Structure, pacing, theme, and speaker notes are yours. The outline ships with three deliberate flaws for you to find and fix: professionals inherit outlines, not perfection.
+**Scenario:** Amari Brooks, general manager of Saguaro Hall, has five minutes at a Phoenix small-business showcase to convince event planners and local owners to book the venue. He has approved the outline's content, so the words are settled. Structure, pacing, theme, and speaker notes are yours. The outline ships with three deliberate flaws for you to find and fix: professionals inherit outlines, not perfection.
 
 !!! note
     This lab requires desktop PowerPoint (free through your college's Microsoft 365). PowerPoint for the web cannot import an outline, and one Part 3 step uses Presenter View, which also works best installed.
@@ -480,14 +480,14 @@ Answer from memory before checking back through the chapter.
 7. Fix the overloaded slide. "Why Saguaro Hall Works" carries nine bullets, which is a document pretending to be a slide. Split it into two slides with titles you write yourself, grouping the bullets by a logic you can defend. Record your two new titles and your grouping rule for Questions & Analysis.
 8. Fix the script. One bullet on "What a Booking Includes" is a full spoken sentence. Find it, move it to that slide's notes pane, and replace it on the slide with a bullet of eight words or fewer, using Section 4.4's working test.
 9. Run one Designer pass (Design tab > Designer) on any two slides, if your setup offers it. Accept a suggestion only if it serves the pitch, and reject freely: Chapter 3's rule (the tool drafts, you decide) applies to layout suggestions too.
-10. Proof the deck with the Chapter 1 inspection, adapted to slides. Check every name (Saguaro Hall, Darnell Brooks, the partner businesses), consistent capitalization in titles, and one theme throughout. Finish with a read-aloud pass of every slide.
+10. Proof the deck with the Chapter 1 inspection, adapted to slides. Check every name (Saguaro Hall, Amari Brooks, the partner businesses), consistent capitalization in titles, and one theme throughout. Finish with a read-aloud pass of every slide.
 
 ### Part 3: Extension (Aligns with Objectives 4.1 and 4.2)
 
-11. Write speaker notes for three content slides of your choice: 2-3 sentences each, in Darnell's voice, saying what the slide does not. (The partners slide is a strong pick: the names on it are the story of a venue rooted in its neighborhood.)
+11. Write speaker notes for three content slides of your choice: 2-3 sentences each, in Amari's voice, saying what the slide does not. (The partners slide is a strong pick: the names on it are the story of a venue rooted in its neighborhood.)
 12. Choose one audience in the showcase room: a nonprofit director, a business owner planning a launch, or a wedding planner. Add ONE new slide aimed at that audience, placed where it lands hardest in the pitch spine, built from facts already in the outline. Give it the layout its job needs.
 13. Rehearse once with Presenter View (Slide Show tab > From Beginning, with Presenter View on). Confirm your notes appear on your screen only. This is Objective 4.1's lesson made visible: one machine is driving two displays with two different views, and the OS is juggling both.
-14. Plan the deck's travels. The showcase's house machine could be Windows or a Mac, and a partner may ask for a copy afterward. In the notes pane of the "Book Your Date" slide, state in two sentences which files Darnell should carry (the `.pptx`, the PDF, or both) and why. Use Section 4.2's app-decides logic, plus one limitation this lab already taught you about PowerPoint for the web.
+14. Plan the deck's travels. The showcase's house machine could be Windows or a Mac, and a partner may ask for a copy afterward. In the notes pane of the "Book Your Date" slide, state in two sentences which files Amari should carry (the `.pptx`, the PDF, or both) and why. Use Section 4.2's app-decides logic, plus one limitation this lab already taught you about PowerPoint for the web.
 15. Export the finished deck as `skills-lab-4a-lastname.pdf` (File > Save As or File > Export, choose PDF). Do this before the next step so the PDF stays a clean leave-behind: PDF export captures slides, not notes.
 16. Add a final slide titled "Questions & Analysis" using the Section Header layout. Type your answers to the two questions below into that slide's NOTES pane, not onto the slide itself. You are practicing the split you just learned, and your instructor reads the notes pane.
 
@@ -496,7 +496,7 @@ Answer from memory before checking back through the chapter.
 Answer both questions in the notes pane of your final slide. These answers carry significant rubric weight.
 
 1. Trace the labeled-structure idea across its three appearances in this course: HTML tags (Chapter 2), Word styles (Chapter 3), and today's outline import. Then cite your own deck as evidence: the slide count the import produced, and your two new titles from the overloaded-slide split. Explain the grouping rule you chose and why the import could not have made that call.
-2. Darnell asks whether next year's pitch could be "done entirely by the AI in PowerPoint." Pick two decisions you made in Part 2 or Part 3: the reorder, the split, the notes demotion, or your audience slide. For each, explain what a copilot could have drafted and what required knowing the room. End with the update policy you would set on the venue's presentation laptop so the deck opens safely a year from now.
+2. Amari asks whether next year's pitch could be "done entirely by the AI in PowerPoint." Pick two decisions you made in Part 2 or Part 3: the reorder, the split, the notes demotion, or your audience slide. For each, explain what a copilot could have drafted and what required knowing the room. End with the update policy you would set on the venue's presentation laptop so the deck opens safely a year from now.
 
 **Submission:** Submit two files: your presentation `skills-lab-4a-lastname.pptx` (deck, speaker notes, and the final Questions & Analysis slide with answers in its notes pane) and the exported `skills-lab-4a-lastname.pdf` (slides only). Both files use your own last name.
 
@@ -517,11 +517,11 @@ attached to this lab for the values that apply to you.
 
 1. **Remember:** Name the operating system's three jobs and the two smaller system-software families that work alongside it, with one sentence on what each family does.
 
-2. **Understand:** Darnell wants to silence update notices on the venue's computers permanently. In 2-3 sentences, explain what a patch is, why the risk of skipping one grows the day it ships, and what end of support would eventually mean for a machine he never updates.
+2. **Understand:** Amari wants to silence update notices on the venue's computers permanently. In 2-3 sentences, explain what a patch is, why the risk of skipping one grows the day it ships, and what end of support would eventually mean for a machine he never updates.
 
 3. **Apply:** A photography student is choosing a laptop. Their editing suite's requirements page lists Windows 11 and macOS only, their budget is tight, and their campus lab runs Windows. Walk the three-step platform checklist for them and state the decision it produces, including which platforms fell out and at which step.
 
-4. **Analyze:** Saguaro Hall could replace its front-desk PC with a cloud desktop subscription. Break the change down using Chapter 1's six parts. Which parts of the information system move to the data center? Which stay at the front desk? Which single part becomes the new point of failure? End with one question Darnell should ask before signing.
+4. **Analyze:** Saguaro Hall could replace its front-desk PC with a cloud desktop subscription. Break the change down using Chapter 1's six parts. Which parts of the information system move to the data center? Which stay at the front desk? Which single part becomes the new point of failure? End with one question Amari should ask before signing.
 
 ---
 

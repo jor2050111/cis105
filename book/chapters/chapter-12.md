@@ -4,7 +4,7 @@ On the first business day of November, Renee Salazar sat down to a ritual. Sagua
 
 That question is programming's front door. A computer is a machine built to follow instructions, and until now you have delivered every instruction by hand, one click at a time. This chapter shows you how to hand the computer the whole list. You will not become a software developer in one chapter, and you do not need to. You need the 2026 version of computer fluency: the ability to automate a repetitive task, read the code that automation produces, and judge whether to trust it. Every major in this room has a version of Renee's ritual waiting for it.
 
-There is one more reason this chapter closes the book. Renee also asked an AI assistant to help, and it wrote her a working macro in seconds. That macro runs without a single error message, and it hands Darnell a wrong number for October. The last skill this course teaches is the one Chapter 1 promised: the tools now draft, build, and automate, and the judgment about whether to trust what they produce stays with you. By the end of the Skills Lab, you will have recorded your first macro, read the code it wrote, and caught the AI draft's quiet mistake before it reached the boss.
+There is one more reason this chapter closes the book. Renee also asked an AI assistant to help, and it wrote her a working macro in seconds. That macro runs without a single error message, and it hands Amari a wrong number for October. The last skill this course teaches is the one Chapter 1 promised: the tools now draft, build, and automate, and the judgment about whether to trust what they produce stays with you. By the end of the Skills Lab, you will have recorded your first macro, read the code it wrote, and caught the AI draft's quiet mistake before it reached the boss.
 
 ## Module Overview 🧭
 
@@ -148,7 +148,7 @@ A **macro** is a recorded or written set of instructions that replays inside an 
 
 * **Same steps, same order, every time?** Her formatting routine has not changed since the base went live.
 * **Often enough to matter?** Twelve times a year, twenty minutes each: four hours of clicking annually.
-* **A cost when it is done wrong?** A missed step means a misread readout on Darnell's desk.
+* **A cost when it is done wrong?** A missed step means a misread readout on Amari's desk.
 
 A task that passes is a macro candidate. A task that fails the first test (the steps change with judgment calls each time) is not, and forcing automation onto judgment work is how you automate a mistake. This is Chapter 9's tool-selection habit and CLO IX applied to your own workload: the decision comes before the technology.
 
@@ -237,7 +237,7 @@ An **AI coding assistant** is an AI tool that writes, explains, and edits code f
 
 ### Fluent Is Not Correct
 
-You already know why, because you met this exact failure in Chapter 2. An answer engine can produce a hallucination: fluent, confident, wrong. A coding assistant inherits the same trait, with one upgrade in danger. Drafted code can fail loudly, with a crash you catch in seconds, and when it does, you fix it and move on. The failures that matter are the ones that survive that first run: fluent code built on a wrong assumption, which runs clean and produces a plausible number. A crash cannot reach Darnell's desk. A plausible number can.
+You already know why, because you met this exact failure in Chapter 2. An answer engine can produce a hallucination: fluent, confident, wrong. A coding assistant inherits the same trait, with one upgrade in danger. Drafted code can fail loudly, with a crash you catch in seconds, and when it does, you fix it and move on. The failures that matter are the ones that survive that first run: fluent code built on a wrong assumption, which runs clean and produces a plausible number. A crash cannot reach Amari's desk. A plausible number can.
 
 The most common failure is not exotic. The assistant builds exactly what the prompt describes, and the prompt describes the world as it was. Renee told her assistant in September that the export's data runs from row 2 to row 61, which was true, in September. The draft it returned hardcodes that assumption into every line:
 
@@ -322,7 +322,7 @@ Answer from memory before checking back through the chapter.
 
 ## 12.6 Skills Lab 12A: Record It, Read It, Rewrite It: Your First Macro
 
-**Goal:** Take over Renee's monthly readout: record the formatting macro yourself, read and improve the code Excel writes, then verify the AI-drafted summary macro and repair its quiet mistake before Darnell reads October's number.
+**Goal:** Take over Renee's monthly readout: record the formatting macro yourself, read and improve the code Excel writes, then verify the AI-drafted summary macro and repair its quiet mistake before Amari reads October's number.
 
 **Dataset or starter files:** Two provided files in `assets/code/chapter-12/` from the course data pack. `booking-export.xlsx` is October 2026's raw booking export from the Saguaro Hall base: one worksheet named `OctoberExport`, 63 bookings by 10 columns, sorted by event date. It carries no cancellations and no customer contact details, because the export view filtered both out before download (the least-privilege habit from Chapters 8 and 10). `ai-macro-draft.txt` holds Renee's September prompt and the macro an AI assistant drafted from it, unchanged. The folder README is the data dictionary. Download the data pack from Canvas, extract it, and work at the extracted `cis105` root. You will load the provided files, never retype the data.
 
@@ -355,7 +355,7 @@ Answer from memory before checking back through the chapter.
 
 15. Read before you run: open `ai-macro-draft.txt`, read Renee's prompt and the assistant's draft, and write a one-line prediction in your note of what the draft will report on October's export.
 16. Establish ground truth with tools you trust, before the draft runs. The booking count is your Part 1 status-bar count minus the header: 63. For the money, click an empty cell beside the data on `OctoberExport`, in column L (try `L10`), and enter `=SUM(J2:J64)`, using the last data row you confirmed. Keep column A clean: the repair you will make later measures the data by column A, and a stray value there would poison it. Write both numbers in your note (you are looking for 63 bookings and $83,910).
-17. Run the draft against your ground truth. First click the `OctoberExport` sheet tab, because the draft reads whatever sheet is active, the lesson from Part 1. In the VBE, choose Insert > Module, paste the draft's code into the new module, click inside `SummarizeExport`, and run it (++f5++ or Run > Run Sub). It finishes with no error message, and its summary block appears beside the data: 60 bookings, $78,510, labeled September. Compare both numbers to your ground truth and record all four in your note (its count and total, your count and total). The gap: three bookings and $5,400, on a readout headed for Darnell's desk.
+17. Run the draft against your ground truth. First click the `OctoberExport` sheet tab, because the draft reads whatever sheet is active, the lesson from Part 1. In the VBE, choose Insert > Module, paste the draft's code into the new module, click inside `SummarizeExport`, and run it (++f5++ or Run > Run Sub). It finishes with no error message, and its summary block appears beside the data: 60 bookings, $78,510, labeled September. Compare both numbers to your ground truth and record all four in your note (its count and total, your count and total). The gap: three bookings and $5,400, on a readout headed for Amari's desk.
 18. Diagnose it. Reread the draft's code and Renee's prompt, and write the root cause in one sentence that quotes the exact words in her prompt that caused the miss. Then name the three Booking IDs the draft skipped. Which of the two error kinds is this, given that nothing crashed?
 19. Repair it durably. A quick fix (typing 64 where 61 was) would break again in November, so make the repair that asks the sheet instead of assuming. Your repaired procedure should match this shape, with the label freed from any month:
 
@@ -390,7 +390,7 @@ Answer from memory before checking back through the chapter.
 
 Answer both questions on your `Questions & Analysis` worksheet. These answers carry significant rubric weight.
 
-1. The AI draft ran without a single error message and still handed Darnell a wrong October. Use your own Part 2 and Part 3 evidence: how the broken-quote error announced itself, versus the draft's 60 and $78,510 against your 63 and $83,910. Explain the difference between a syntax error and a logic error, and why the quiet kind is the one that reaches a decision-maker. Close by naming the verification move that caught the draft, and one earlier place in this course you used the same known-answer habit.
+1. The AI draft ran without a single error message and still handed Amari a wrong October. Use your own Part 2 and Part 3 evidence: how the broken-quote error announced itself, versus the draft's 60 and $78,510 against your 63 and $83,910. Explain the difference between a syntax error and a logic error, and why the quiet kind is the one that reaches a decision-maker. Close by naming the verification move that caught the draft, and one earlier place in this course you used the same known-answer habit.
 2. Renee's ritual passed the automation test, and yours is out there. Name one repetitive computer task from your own field, job, or major, and run it through the three-part test from Section 12.3. Then decide what you would do: record it, ask an AI assistant to draft something bigger, or leave it manual. Defend the decision in 2-3 sentences, including who verifies the output and what a quiet wrong answer would cost in that setting.
 
 **Submission:** Submit one file: your macro-enabled workbook `skills-lab-12a-lastname.xlsm`. It contains the formatted `OctoberExport` sheet with the corrected summary block, your `RawBackup` and `SecondRun` sheets, and the `Questions & Analysis` worksheet. Its VBA project holds your commented `FormatExport` (including your `IMPROVEMENT` step) and the repaired `SummarizeExport`. The file name uses your own last name.

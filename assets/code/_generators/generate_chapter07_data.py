@@ -1,6 +1,6 @@
 """Generate assets/code/chapter-07/internet-plans.xlsx (Skills Lab 7A).
 
-The Phoenix-area Internet plan comparison sheet Darnell Brooks uses to
+The Phoenix-area Internet plan comparison sheet Amari Brooks uses to
 replace Saguaro Hall's failing connection: 54 rows by 10 columns across
 nine fictional providers and six technologies. The rows are designed by
 hand (a plan sheet is a market, not a random draw), and this script is

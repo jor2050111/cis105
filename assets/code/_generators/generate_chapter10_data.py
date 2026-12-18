@@ -2,7 +2,7 @@
 Connected Base).
 
 Two CSV files describe Saguaro Hall, the downtown Phoenix event venue
-run by Darnell Brooks (introduced in Chapter 4):
+run by Amari Brooks (introduced in Chapter 4):
 
 * saguaro-bookings.csv    the flat "before": one row per event booking,
                           with the customer's email and phone COPIED onto
@@ -87,7 +87,7 @@ CUSTOMER_HEADERS = ["Organization", "Contact Name", "Email", "Phone",
 # Booking counts sum to 60. The recurring course cast (Desert Bloom
 # Coffee, Cactus Wren Repair, the college bookstore) appears as clients.
 ORGS = [
-    ("City of Phoenix Parks and Rec", "Priya Raman",
+    ("City of Phoenix Parks and Rec", "Noa Raman",
      "events@phoenixparks.gov", "602-555-0110", 2019,
      "Civic partner, standard rate", 6, "Courtyard",
      ["Community Meeting", "Market", "Fundraiser"], (60, 140)),
@@ -99,7 +99,7 @@ ORGS = [
      "activities@valleverde.edu", "602-555-0132", 2021,
      "Nonprofit rate applies", 4, "Main Hall",
      ["Fundraiser", "Concert"], (120, 280)),
-    ("Roosevelt Row Arts", "Marcus Bell",
+    ("Roosevelt Row Arts", "Jules Bell",
      "book@rooseveltrow.org", "602-555-0143", 2019,
      "Arts district partner", 4, "Courtyard",
      ["Market", "Concert", "Networking"], (80, 150)),

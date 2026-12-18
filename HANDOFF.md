@@ -1,10 +1,33 @@
 # CIS105 Textbook: Session Handoff
 
-**Last updated:** 2026-12-16 (fact corrections, chapters 1 to 12)
+**Last updated:** 2026-12-18 (invented names changed by one scripted sweep. Before that: 2026-12-16, fact corrections, chapters 1 to 12)
 **Repo:** https://github.com/jor2050111/cis105
 **Live site:** https://jor2050111.github.io/cis105/
 **Task list:** CLAUDE_CODE_TASK_LIST_ID=cis105 (pinned in
 `/Users/vega/Documents/code/textbooks/cis105/.claude/settings.json`)
+
+## What was done (2026-12-18): invented names changed
+
+Mr. Vega ruled on 2026-12-18 that invented people never carry the names
+AI models reach for by default (claude-config `rules/preferences.md`,
+"People in Examples and Pictures"). He approved the new names the same
+day. One scripted sweep changed the book, the data pack, the decks, and
+the slide storyboards together.
+
+| Was | Now | Where |
+| --- | --- | --- |
+| Darnell Brooks | Amari Brooks | Saguaro Hall's general manager: chapters 4, 7, 9, 10, 11, 12 |
+| Priya Raman | Noa Raman | A customer contact in `saguaro-customers.csv` |
+| Marcus Bell | Jules Bell | A customer contact in `saguaro-customers.csv` |
+
+* Older sections of this file keep the old name. They are a record.
+* The chapter 10 and 11 generators carry the new names, and a rerun
+  gives the same CSV files byte for byte. `pitch-outline.docx` and
+  `pitch-outline.rtf` changed in place, one line each.
+* `check_sentence_length.py` reads the same before and after on chapters
+  4, 7, 9, 10, 11, and 12.
+* The sweep script and its config: co-professor,
+  `01-teaching/2027-spring/people-audit/tools/`.
 
 ## What was done (2026-12-15 and 2026-12-16): fact corrections
 

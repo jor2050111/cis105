@@ -19,7 +19,7 @@ stored once.
 
 ## The scenario
 
-Saguaro Hall is the downtown Phoenix event venue run by Darnell Brooks
+Saguaro Hall is the downtown Phoenix event venue run by Amari Brooks
 (Chapter 4). Its booking system is a web app, and this export is the
 flat table it produced. The lab turns that flat export into a
 **connected base**: two linked tables that store each fact once.

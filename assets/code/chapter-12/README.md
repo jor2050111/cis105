@@ -22,7 +22,7 @@ Saguaro Hall's booking base (built in Chapter 10, rolled out in
 Chapter 11) went live after its parallel run, and October 2026 was its
 first full month. On the first business day of November, Renee Salazar
 downloads the month's bookings from an Airtable export view and formats
-the same revenue readout for Darnell Brooks she formats every month.
+the same revenue readout for Amari Brooks she formats every month.
 The export view does two jobs before she ever clicks Download: it
 filters out cancellations and leaves the customer contact columns
 behind (the least-privilege habit from Chapters 8 and 10), and it sorts

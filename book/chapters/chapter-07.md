@@ -1,8 +1,8 @@
 # Chapter 7: Networks Everywhere: From Wi-Fi to Satellite Internet
 
-Saturday night at Saguaro Hall, and the room is full. Three hundred guests are watching a panel on stage, and eighty more bought tickets to watch from home. Twenty minutes in, the home viewers start posting the same word: frozen. Darnell Brooks checks the Wi-Fi and sees full bars. The bars do not help him, because the bars were never the problem. The venue's Internet plan carries 100 megabits per second downhill into the building and only 10 uphill out of it, and a livestream is an uphill job. The stream dies on a road everyone assumed was wide open.
+Saturday night at Saguaro Hall, and the room is full. Three hundred guests are watching a panel on stage, and eighty more bought tickets to watch from home. Twenty minutes in, the home viewers start posting the same word: frozen. Amari Brooks checks the Wi-Fi and sees full bars. The bars do not help him, because the bars were never the problem. The venue's Internet plan carries 100 megabits per second downhill into the building and only 10 uphill out of it, and a livestream is an uphill job. The stream dies on a road everyone assumed was wide open.
 
-Monday morning, Darnell does what professionals do after a bad Saturday: he turns the problem into a comparison. Fifty-four Internet plans serve his block, across fiber, cable, 5G home service, DSL, and two kinds of satellite. Somewhere in that pile is the right plan, hiding behind sticker prices, equipment fees, and speed numbers that do not mean what most buyers think they mean. Chapter 6 promised you would choose an Internet plan with formulas instead of vibes. This is that chapter.
+Monday morning, Amari does what professionals do after a bad Saturday: he turns the problem into a comparison. Fifty-four Internet plans serve his block, across fiber, cable, 5G home service, DSL, and two kinds of satellite. Somewhere in that pile is the right plan, hiding behind sticker prices, equipment fees, and speed numbers that do not mean what most buyers think they mean. Chapter 6 promised you would choose an Internet plan with formulas instead of vibes. This is that chapter.
 
 Here is the route. First, the roads themselves: the wired and wireless channels that carry data, and why each one has a shape. Second, the on-ramp you rent from a provider, and the numbers on the plan that decide what your connection can do. Third, networks at every scale, from the earbuds in your pocket to the planet-wide network of networks, plus the first habits that keep yours safe. Finally, the Excel thread picks up where Chapter 6 left it. You will meet cell references that fill themselves, one dollar sign that changes everything, and an IF function that turns 54 rows of marketing into a shortlist.
 
@@ -34,7 +34,7 @@ A **network** is two or more devices connected so they can share data and resour
 
 ### The Wired Roads
 
-Wired channels move data through something you could trip over. The champion is **fiber-optic cable**, hair-thin strands of glass carrying data as pulses of light. Fiber is the fastest road in common use, and it has a trait few other home connections match: it is usually **symmetric**, meaning uploads run as fast as downloads. Remember Darnell's Saturday. Symmetry is not a luxury spec. It is the difference between watching streams and sending one.
+Wired channels move data through something you could trip over. The champion is **fiber-optic cable**, hair-thin strands of glass carrying data as pulses of light. Fiber is the fastest road in common use, and it has a trait few other home connections match: it is usually **symmetric**, meaning uploads run as fast as downloads. Remember Amari's Saturday. Symmetry is not a luxury spec. It is the difference between watching streams and sending one.
 
 Most of the Internet's long-distance traffic rides fiber, including the undersea cables that link continents. The question in any neighborhood is only how close the glass gets to you. Cable Internet runs the last stretch over the copper coaxial line that once carried cable TV: fast downhill, much slower uphill, and shared with the neighbors. **DSL** runs over old telephone wiring: available almost everywhere phones ever reached, and slow by modern standards. Inside buildings, an **Ethernet** cable is the workhorse: a cheap cord that gives a desk, a printer, or a game console a fast, steady link no one has to share the air with.
 
@@ -42,7 +42,7 @@ Most of the Internet's long-distance traffic rides fiber, including the undersea
 
 Wireless channels move data by radio, and each one trades range against speed and power.
 
-**Wi-Fi** is wireless networking for one building: your router speaks radio to every device within roughly a house-sized bubble. Here is the misconception this chapter exists to retire: Wi-Fi is not the Internet. Wi-Fi is the last hundred feet. Full bars grade the trip from your couch to the router, and say nothing about the road beyond it. Darnell had full bars over a 10 Mbps uphill road, which is like a six-lane driveway feeding a dirt path.
+**Wi-Fi** is wireless networking for one building: your router speaks radio to every device within roughly a house-sized bubble. Here is the misconception this chapter exists to retire: Wi-Fi is not the Internet. Wi-Fi is the last hundred feet. Full bars grade the trip from your couch to the router, and say nothing about the road beyond it. Amari had full bars over a 10 Mbps uphill road, which is like a six-lane driveway feeding a dirt path.
 
 **Bluetooth** is shorter-range radio for a personal bubble: earbuds, watches, keyboards, and car dashboards, all within about 30 feet, sipping power slowly enough to live on a coin-sized battery. A **cellular network** covers cities and highways from towers, and **5G**, the current generation, is fast enough that carriers now sell it as home Internet. That product, sold as 5G home Internet, is a **fixed wireless access** plan: a receiver in your window replaces a cable into your wall. Its honest fine print is that you share the tower, so speeds breathe with the neighborhood's demand.
 
@@ -109,7 +109,7 @@ Now the plan sheet. Every Internet plan describes itself with a handful of numbe
 
 Every plan quotes two bandwidth numbers, and the second one is the forgotten one. Download is the road into your building: streaming, browsing, updates. Upload is the road out: video calls, cloud backups, posting content, and livestreams. Most wired plans other than fiber are built lopsided because homes historically consumed more than they sent. Then working life moved onto video calls, and Chapter 6's cloud sync started pushing your files uphill all day. Chapter 6's storage table said cloud speed "depends on your connection." This is the dependency: sync rides your upload, and a thin upload makes the cloud feel slow no matter what you pay for download.
 
-**Latency** is the delay before data starts moving: the round-trip time for a packet, measured in milliseconds (ms). Bandwidth is how wide the road is. Latency is how long the first car takes to arrive. Streaming a movie forgives high latency because the player buffers ahead. A video call does not, because conversation cannot buffer. Neither can gaming, or the hybrid Q&A session that made Darnell's Saturday miserable. This is why those GEO satellite plans, whatever their bandwidth, cannot host a natural conversation: half a second of physics sits between every question and its answer.
+**Latency** is the delay before data starts moving: the round-trip time for a packet, measured in milliseconds (ms). Bandwidth is how wide the road is. Latency is how long the first car takes to arrive. Streaming a movie forgives high latency because the player buffers ahead. A video call does not, because conversation cannot buffer. Neither can gaming, or the hybrid Q&A session that made Amari's Saturday miserable. This is why those GEO satellite plans, whatever their bandwidth, cannot host a natural conversation: half a second of physics sits between every question and its answer.
 
 One more number hides in the fine print: the **data cap**, a monthly limit on how much you can move before the provider slows or charges you. Caps show up most on satellite and some 5G home plans. A capped plan can be a fine deal for light use and a monthly cliff for a family of streamers, which is why the cap column belongs in any honest comparison.
 
@@ -198,7 +198,7 @@ Update the router's software on schedule, too. Chapter 4's patching rule did not
 
 ## 7.4 Formulas That Decide: References and the IF Function
 
-Chapter 6 taught the grid to total a column. This section teaches it to reason: to compute a new fact for every row, and then to pass judgment on each one. These two moves, filled formulas and the IF function, are what turn Darnell's 54-plan pile into a decision.
+Chapter 6 taught the grid to total a column. This section teaches it to reason: to compute a new fact for every row, and then to pass judgment on each one. These two moves, filled formulas and the IF function, are what turn Amari's 54-plan pile into a decision.
 
 Open the lab file for this chapter, `assets/code/chapter-07/internet-plans.xlsx`, and look at the columns: each plan's download, upload, latency, advertised price, equipment fee, and data cap. Everything below runs on that sheet.
 
@@ -216,7 +216,7 @@ That adjusting behavior has a name. A **relative reference** like `H2` means "th
 
 ### The Dollar Sign That Locks: Absolute References
 
-Sometimes a formula needs one foot planted. Suppose Darnell wants each plan's cost over a planning horizon, and he keeps the horizon in one cell, Q1, set to 12 months. The obvious formula in L2 is `=K2*Q1`, and it works, for exactly one row. Fill it down and disaster arrives quietly: L3 becomes `=K3*Q2`, and Q2 is not the horizon. The reference to Q1 slid downhill with the fill, because relative references always do.
+Sometimes a formula needs one foot planted. Suppose Amari wants each plan's cost over a planning horizon, and he keeps the horizon in one cell, Q1, set to 12 months. The obvious formula in L2 is `=K2*Q1`, and it works, for exactly one row. Fill it down and disaster arrives quietly: L3 becomes `=K3*Q2`, and Q2 is not the horizon. The reference to Q1 slid downhill with the fill, because relative references always do.
 
 The fix is the **absolute reference**: dollar signs that pin a reference so filling cannot move it.
 
@@ -264,7 +264,7 @@ That formula is Saguaro Hall's Saturday, translated: download at least 300, uplo
 
 1. A treasurer builds `=B2*C1` where C1 holds the club's dues rate, then fills it down 30 rows and gets zeros everywhere below row 2. Diagnose the bug in one sentence and write the corrected formula.
 2. Write the IF formula that shows "Call-ready" when the latency in G2 is 100 or less and "Laggy" otherwise. Then state what a plan with latency of exactly 100 shows, and why.
-3. Chapter 6 sorted and filtered to find answers. This section computed new columns instead. For Darnell's 54-plan decision, explain in one sentence why he needs both.
+3. Chapter 6 sorted and filtered to find answers. This section computed new columns instead. For Amari's 54-plan decision, explain in one sentence why he needs both.
 
 ---
 
@@ -304,7 +304,7 @@ Answer from memory before checking back through the chapter.
 
 **Dataset or starter files:** One provided file in `assets/code/chapter-07/` from the course data pack. `internet-plans.xlsx` holds 54 Internet plans on a worksheet named `InternetPlans`: provider, technology, plan name, download, upload, latency, advertised price, equipment fee, and data cap. The folder README is the data dictionary. Download the data pack from Canvas, extract it, and work at the extracted `cis105` root. You will load the provided file, never retype it.
 
-**Scenario:** After the Saturday stream failure, Darnell Brooks wants a plan that can host a hybrid event without flinching. His requirements: download at least 300 Mbps, upload at least 30 Mbps, latency at most 100 ms, and no data cap. Among plans that clear all four bars, the lowest true monthly cost wins. The venue's current plan is in the sheet (IP-120), so your workbook will also show him exactly what he is escaping.
+**Scenario:** After the Saturday stream failure, Amari Brooks wants a plan that can host a hybrid event without flinching. His requirements: download at least 300 Mbps, upload at least 30 Mbps, latency at most 100 ms, and no data cap. Among plans that clear all four bars, the lowest true monthly cost wins. The venue's current plan is in the sheet (IP-120), so your workbook will also show him exactly what he is escaping.
 
 !!! note
     Excel for the web can complete this lab (open the file from OneDrive). The fill handle, absolute references, and IF all work in the browser. Desktop Excel remains smoother, and Chapter 12's macro work will require it.
@@ -331,7 +331,7 @@ Answer from memory before checking back through the chapter.
 12. Add the venue verdict. In O1 type `Meets Venue Needs`. In O2 write the IF with AND from Section 7.4: download at least 300, upload at least 30, latency at most 100, and a Data Cap equal to `Unlimited`. Confirm the table filled the whole column for you. Filter it to Yes and count the qualifiers (the status bar or a COUNTIF both work).
 13. Crown the winner. With the filter still on, sort by True Monthly Cost, smallest first, and identify the cheapest qualifying plan. Compare it honestly to the runner-up: what does the next $10 per month buy? Then spare one glance for a near-miss: IP-135 (Surge 500) undercuts most of your qualifiers and clears every bar except one. Find the column that killed it, and notice that caps disqualify plans that look perfect everywhere else.
 14. Clear all filters and confirm all 54 rows return.
-15. Write the recommendation. In R2, write Darnell a two-sentence recommendation naming the winning plan and its true monthly cost. State in plain terms what it fixes about IP-120: compare their uploads, and name the channel difference behind them. Wrap the text (Home > Wrap Text) and widen the cell so it reads cleanly.
+15. Write the recommendation. In R2, write Amari a two-sentence recommendation naming the winning plan and its true monthly cost. State in plain terms what it fixes about IP-120: compare their uploads, and name the channel difference behind them. Wrap the text (Home > Wrap Text) and widen the cell so it reads cleanly.
 16. Add a new worksheet named `Questions & Analysis` (the + beside the sheet tab). Answer the two questions below in cells A1 and A3 with Wrap Text on.
 
 ### Questions & Analysis 🤔
@@ -339,7 +339,7 @@ Answer from memory before checking back through the chapter.
 Answer both questions on your `Questions & Analysis` worksheet. These answers carry significant rubric weight.
 
 1. Your two Part 3 sorts crowned different plans: the lowest sticker price and the lowest true monthly cost. Name both plans with their IDs and your computed K-column values, and explain how a $30 plan loses to a $40 plan. Then explain why even the true-cost champion cannot serve Saguaro Hall, citing the specific columns that disqualify it. End with the one-sentence rule you would give any buyer about advertised prices.
-2. Your venue filter left a shortlist, and your sort crowned the cheapest qualifier, a plan that clears the 300 Mbps download bar with nothing to spare. The next plan up costs $10 more per month for far more headroom. Make the call: which one do you sign, and why, in terms of what a room full of connected guests does to a network? Then name one factor that matters to this decision that no column in the sheet measures, and say how Darnell could check it before signing.
+2. Your venue filter left a shortlist, and your sort crowned the cheapest qualifier, a plan that clears the 300 Mbps download bar with nothing to spare. The next plan up costs $10 more per month for far more headroom. Make the call: which one do you sign, and why, in terms of what a room full of connected guests does to a network? Then name one factor that matters to this decision that no column in the sheet measures, and say how Amari could check it before signing.
 
 **Submission:** Submit one file: your workbook `skills-lab-7a-lastname.xlsx` with the computed columns K through O, the assumptions block, the `Plans` table, your recommendation in R2, and the `Questions & Analysis` worksheet. The file name uses your own last name.
 
@@ -364,7 +364,7 @@ attached to this lab for the values that apply to you.
 
 3. **Apply:** A student apartment weighs two plans: 300 Mbps cable at $50 plus a $14 equipment fee, or 150 Mbps fiber at $60 with no fee. Compute both true monthly costs, then choose for a household of three streamers, one of whom uploads gameplay videos nightly. Defend the choice with the numbers that decided it.
 
-4. **Evaluate:** Darnell's neighbor looks at your finished lab workbook and says the venue should buy the 2,000 Mbps plan "because your own sheet shows it has the best cost per Mbps." Judge the advice. Use the difference between a good denominator and a good decision, and name what the venue's requirements say the extra 1,700 Mbps would be worth.
+4. **Evaluate:** Amari's neighbor looks at your finished lab workbook and says the venue should buy the 2,000 Mbps plan "because your own sheet shows it has the best cost per Mbps." Judge the advice. Use the difference between a good denominator and a good decision, and name what the venue's requirements say the extra 1,700 Mbps would be worth.
 
 ---
 

@@ -75,7 +75,7 @@ Information does not climb from the register to Maya's desk on its own. A ladder
 
 ### The Bottom Rung: Capturing Every Event
 
-A **transaction processing system** (TPS) records the events a business runs on, one at a time, in full, as they happen: every sale, every payment, every booking. Desert Bloom's point-of-sale system is one. So is Bloom Ahead's ordering pipeline, the campus bookstore's register, and the reservation system where Darnell Brooks books Saguaro Hall's event dates. A TPS has one virtue above all others: it never sums up. Order DB-1041, an iced latte, quantity two, Campus, Tuesday morning, $10.50, exists forever as exactly that. Chapter 10 will show you the database where records like that live. This chapter cares about what happens to them next.
+A **transaction processing system** (TPS) records the events a business runs on, one at a time, in full, as they happen: every sale, every payment, every booking. Desert Bloom's point-of-sale system is one. So is Bloom Ahead's ordering pipeline, the campus bookstore's register, and the reservation system where Amari Brooks books Saguaro Hall's event dates. A TPS has one virtue above all others: it never sums up. Order DB-1041, an iced latte, quantity two, Campus, Tuesday morning, $10.50, exists forever as exactly that. Chapter 10 will show you the database where records like that live. This chapter cares about what happens to them next.
 
 The TPS is also where data quality is won or lost, which is why businesses obsess over barcode scans (Chapter 6: a scan cannot mistype) and dropdown menus instead of free typing. A summary can only be as honest as the transactions beneath it. Garbage in, garbage up the ladder.
 

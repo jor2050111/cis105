@@ -1,10 +1,10 @@
 # Chapter 11: From Idea to Rollout: Planning Technology Solutions
 
-The booking mess from Chapter 10 had an obvious fix: build a database. Darnell Brooks nearly built it the fast way. On a slow Tuesday he opened Airtable, started dragging fields around, and had half a booking table before lunch. In 2026 that is how a lot of software begins, because the tools finally let anyone build. Then Renee Salazar, his office manager, asked three questions that stopped him cold. What exactly is the problem we are solving? Who has to switch to this, and when? And what happens to the bookings already on the calendar the day we turn it on?
+The booking mess from Chapter 10 had an obvious fix: build a database. Amari Brooks nearly built it the fast way. On a slow Tuesday he opened Airtable, started dragging fields around, and had half a booking table before lunch. In 2026 that is how a lot of software begins, because the tools finally let anyone build. Then Renee Salazar, his office manager, asked three questions that stopped him cold. What exactly is the problem we are solving? Who has to switch to this, and when? And what happens to the bookings already on the calendar the day we turn it on?
 
-Darnell did not have answers. He had a half-built table and a good feeling. That gap, between a tool you can build and a solution people can trust, is the whole subject of this chapter. Building was the easy part. Everything around the building is the harder part. Naming the real problem, weighing the options, designing before you type, testing against reality, and moving people over without dropping a booking: that is the work that decides whether the project helps or hurts.
+Amari did not have answers. He had a half-built table and a good feeling. That gap, between a tool you can build and a solution people can trust, is the whole subject of this chapter. Building was the easy part. Everything around the building is the harder part. Naming the real problem, weighing the options, designing before you type, testing against reality, and moving people over without dropping a booking: that is the work that decides whether the project helps or hurts.
 
-That work has a shape professionals have used for decades, and it did not disappear when building got easy. If anything, cheap building made it more valuable, because now the scarce skill is not typing the app. It is knowing what to build, whether it is worth it, and how to roll it out without chaos. This chapter walks the six phases that carry a technology solution from a vague complaint to a running system, using the exact project that produced your Chapter 10 base. Then the Skills Lab hands you that project as a tracker, already behind schedule, and asks the question Darnell has to answer: is this ready to go live?
+That work has a shape professionals have used for decades, and it did not disappear when building got easy. If anything, cheap building made it more valuable, because now the scarce skill is not typing the app. It is knowing what to build, whether it is worth it, and how to roll it out without chaos. This chapter walks the six phases that carry a technology solution from a vague complaint to a running system, using the exact project that produced your Chapter 10 base. Then the Skills Lab hands you that project as a tracker, already behind schedule, and asks the question Amari has to answer: is this ready to go live?
 
 ## Module Overview 🧭
 
@@ -75,7 +75,7 @@ The first two phases, investigation and analysis, are where projects are quietly
 
 ### The Problem Beneath the Request
 
-People almost never hand you a problem. They hand you a solution and call it a problem. Darnell said "I need a booking app." That is a requested solution. The actual problem, found by asking what goes wrong today, was that bookings double-booked the Main Hall and client contact details drifted out of sync. **Needs analysis** is the work of digging past the requested solution to the real problem underneath, because building the wrong fix well is still building the wrong fix.
+People almost never hand you a problem. They hand you a solution and call it a problem. Amari said "I need a booking app." That is a requested solution. The actual problem, found by asking what goes wrong today, was that bookings double-booked the Main Hall and client contact details drifted out of sync. **Needs analysis** is the work of digging past the requested solution to the real problem underneath, because building the wrong fix well is still building the wrong fix.
 
 Once the problem is named, analysis produces **requirements**: specific statements of what the solution must do. Saguaro Hall's short list came straight from its problems.
 
@@ -124,7 +124,7 @@ In 2026 the smart default has shifted toward subscribe, because a subscription g
 
 ### Quick Check 11.2 ✅
 
-1. Explain the difference between a requested solution and the real problem, using Darnell's "I need a booking app" as your example.
+1. Explain the difference between a requested solution and the real problem, using Amari's "I need a booking app" as your example.
 2. Name the four kinds of feasibility, and give a one-line Saguaro Hall example of each.
 3. A shop owner insists on building a custom loyalty app from scratch. Name one requirement that would justify building, and one reason subscribing to an existing tool is usually the safer default.
 
@@ -186,7 +186,7 @@ The choice is a judgment about how much a failure would cost. A payroll office t
 
 ### Quick Check 11.3 ✅
 
-1. Explain the difference between testing that a system "runs" and user acceptance testing, and say which one Darnell's front-desk staff should perform.
+1. Explain the difference between testing that a system "runs" and user acceptance testing, and say which one Amari's front-desk staff should perform.
 2. Match each conversion strategy to its main trade-off: direct, parallel, phased, and pilot.
 3. A manager says the project is done because the software works. Name the human-side work that is still ahead, and the phase it belongs to.
 
@@ -272,11 +272,11 @@ Answer from memory before checking back through the chapter.
 
 ## 11.6 Skills Lab 11A: Track the Project: Views, Filters, and Reports
 
-**Goal:** Run Saguaro Hall's booking-system rollout as a project tracker in Airtable. Read the project's health from its own data, and give Darnell a go or no-go recommendation with a conversion strategy he can defend.
+**Goal:** Run Saguaro Hall's booking-system rollout as a project tracker in Airtable. Read the project's health from its own data, and give Amari a go or no-go recommendation with a conversion strategy he can defend.
 
 **Dataset or starter files:** One provided file in `assets/code/chapter-11/` from the course data pack. `project-tasks.csv` holds 54 tasks across 11 fields, the full life cycle of the project that produced your Chapter 10 base. The folder README is the data dictionary. Download the data pack from Canvas, extract it, and import the file from the extracted `cis105` root. You will import the provided file, never retype it.
 
-**Scenario:** The project is mid-Development and behind schedule, and Darnell has to decide whether to cut over to the new base or wait. The tracker holds the evidence: what is done, what is overdue, what is blocked, and one task that is quietly impossible. Your job is to build the views that surface all of it, then write the readout that tells Darnell what the data says.
+**Scenario:** The project is mid-Development and behind schedule, and Amari has to decide whether to cut over to the new base or wait. The tracker holds the evidence: what is done, what is overdue, what is blocked, and one task that is quietly impossible. Your job is to build the views that surface all of it, then write the readout that tells Amari what the data says.
 
 !!! note
     This lab uses Airtable, this course's database tool, in any modern browser, on the free plan. Creating an Airtable account is free and needs no credit card. Nothing here requires a paid feature or an AI subscription. This lab reuses the Airtable skills from Chapter 10, so the import and field-typing steps will feel familiar.
@@ -301,7 +301,7 @@ Answer from memory before checking back through the chapter.
 
 11. Hunt the impossible task. Somewhere in the tracker, one task is marked In Progress while the task it depends on is still Not Started. Use the Depends On column to find it (compare each In Progress task to the status of the task in its Depends On field). Record the two Task IDs and explain in one line why that pairing cannot be true.
 12. Total the remaining effort. Group by Phase and sum Estimated Hours, then note which phases still hold the most unfinished work.
-13. Write the status readout. In a short document addressed to Darnell, state where the project stands (the current phase and roughly how much is done). Then name the top three risks you found in the data: the overdue High-priority work, the at-risk task, and the blocked tasks. Give a clear go or no-go recommendation for cutting over now.
+13. Write the status readout. In a short document addressed to Amari, state where the project stands (the current phase and roughly how much is done). Then name the top three risks you found in the data: the overdue High-priority work, the at-risk task, and the blocked tasks. Give a clear go or no-go recommendation for cutting over now.
 14. Judge the conversion strategy. The tracker shows the team already chose a parallel run (`T-137`). In the same document, say whether Saguaro Hall should keep that choice or switch to another of the four strategies (direct, phased, pilot). Defend your answer in two sentences against the venue's low tolerance for lost bookings.
 15. Assemble your deliverable (see Submission) with your share link, three screenshots, your status readout, and your two Questions and Analysis answers.
 

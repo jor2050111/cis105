@@ -28,7 +28,7 @@ which is what makes the tracker worth reading.
 | A | Task ID | Single line text | `T-101` through `T-154`, unique (the primary key) |
 | B | Phase | Single select | One of the six life-cycle phases |
 | C | Task Name | Single line text | What the task is |
-| D | Owner | Single select | Darnell Brooks, Renee Salazar, or Sam Ortiz |
+| D | Owner | Single select | Amari Brooks, Renee Salazar, or Sam Ortiz |
 | E | Status | Single select | Not Started, In Progress, Blocked, or Done |
 | F | Priority | Single select | High, Medium, or Low |
 | G | Estimated Hours | Number | Planned effort |
@@ -39,7 +39,7 @@ which is what makes the tracker worth reading.
 
 The six phases, in order: Investigation, Analysis, Design, Development,
 Implementation, Maintenance. The project team is the venue manager
-(Darnell Brooks, the sponsor), the office manager (Renee Salazar), a
+(Amari Brooks, the sponsor), the office manager (Renee Salazar), a
 hired IT consultant (Sam Ortiz), and the front-desk staff.
 
 ## Engineered properties the chapter and lab rely on
