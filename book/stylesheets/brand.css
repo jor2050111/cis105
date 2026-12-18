@@ -214,11 +214,17 @@ html .md-footer .md-footer-meta.md-typeset a:focus {
 /* Canvas Blue (#0374b5) reaches 5.0:1 on white but only 4.1:1 on the tinted
    admonition bodies, which axe flagged (2026-10-22). Inside admonitions and
    details, light scheme, links use the darker Canvas Blue hover tone
-   (6.0:1 on the tint) and hover to navy 700. */
+   (6.0:1 on the tint) and hover to navy 700. Blockquote links measured
+   4.2:1 and the active left-nav link 4.0:1 on their tints (2026-12-16),
+   so both take the same darker tone. */
+[data-md-color-scheme="default"] .md-nav__link--active,
+[data-md-color-scheme="default"] .md-nav__link--active .md-ellipsis,
+[data-md-color-scheme="default"] .md-typeset blockquote a:not(.md-button),
 [data-md-color-scheme="default"] .md-typeset .admonition a:not(.md-button),
 [data-md-color-scheme="default"] .md-typeset details a:not(.md-button) {
   color: var(--canvas-blue-hover);
 }
+[data-md-color-scheme="default"] .md-typeset blockquote a:not(.md-button):hover,
 [data-md-color-scheme="default"] .md-typeset .admonition a:not(.md-button):hover,
 [data-md-color-scheme="default"] .md-typeset details a:not(.md-button):hover {
   color: var(--navy-700);
